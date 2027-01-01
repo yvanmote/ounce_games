@@ -1,0 +1,30 @@
+{
+    "games": [
+        {
+            "id": "queens-domain",
+            "title": "Queen's Domain",
+            "releaseDate": "30/10/2026",
+            "developers": [],
+            "publishers": ["Future Friends Games"],
+            "size": 1288490189,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Queen-s-Domain-3211820.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "quest-of-dungeons",
+            "title": "Quest of Dungeons",
+            "releaseDate": "27/08/2026",
+            "developers": [],
+            "publishers": ["Flyhigh Works"],
+            "size": 119537664,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Quest-of-Dungeons-3179317.html"
+            },
+            "gameTypes": ["digital"]
+        }
+    ]
+}

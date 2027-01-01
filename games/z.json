@@ -1,0 +1,17 @@
+{
+    "games": [
+        {
+            "id": "zero-parades-directors-cut",
+            "title": "Zero Parades: Director's Cut",
+            "releaseDate": "03/11/2026",
+            "developers": ["ZA/UM"],
+            "publishers": ["ZA/UM"],
+            "size": 20401094656,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/ZERO-PARADES-Director-s-Cut-3231362.html"
+            },
+            "gameTypes": ["digital"]
+        }
+    ]
+}

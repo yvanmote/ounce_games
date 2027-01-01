@@ -1,0 +1,77 @@
+{
+    "games": [
+        {
+            "id": "ultimate-sheep-raccoon",
+            "title": "Ultimate Sheep Raccoon",
+            "releaseDate": "09/12/2025",
+            "developers": ["Clever Endeavour Games"],
+            "publishers": ["Clever Endeavour Games"],
+            "size": 4187593114,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Ultimate-Sheep-Raccoon-2977597.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "unbeatable-breakout-edition",
+            "title": "Unbeatable – Breakout Edition",
+            "releaseDate": "03/2027",
+            "developers": ["D-Cell Games"],
+            "publishers": ["Playstack"],
+            "size": null,
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "under-par-golf-architect",
+            "title": "Under Par Golf Architect",
+            "releaseDate": "16/04/2026",
+            "developers": ["Broken Arms Games"],
+            "publishers": ["Broken Arms Games"],
+            "size": 879755264,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Under-Par-Golf-Architect-3051280.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "underward-lastboss-genius-gyaru-doctor",
+            "title": "Underward: Lastboss, Genius Gyaru Doctor",
+            "releaseDate": "15/01/2026",
+            "developers": [],
+            "publishers": ["Intense"],
+            "size": 10093173146,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/UNDERWARD-LASTBOSS-Genius-Gyaru-Doctor-3005913.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "unrailed-2-back-on-track-nintendo-switch-2-edition",
+            "title": "Unrailed 2: Back on Track – Nintendo Switch 2 Edition",
+            "releaseDate": "11/06/2026",
+            "developers": ["Indoor Astronaut"],
+            "publishers": ["Indoor Astronaut"],
+            "size": 2362232013,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Unrailed-2-Back-on-Track-Nintendo-Switch-2-Edition-3100812.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "urban-myth-dissolution-center-nintendo-switch-2-edition",
+            "title": "Urban Myth Dissolution Center – Nintendo Switch 2 Edition",
+            "releaseDate": "28/10/2026",
+            "developers": [],
+            "publishers": ["Shueisha Games"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Urban-Myth-Dissolution-Center-Nintendo-Switch-2-Edition-3231374.html"
+            },
+            "gameTypes": ["digital"]
+        }
+    ]
+}

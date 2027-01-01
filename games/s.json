@@ -1,0 +1,1359 @@
+{
+    "games": [
+        {
+            "id": "sai-kyo-oh-clash-battle-kings",
+            "title": "Sai-Kyo-Oh! Clash Battle Kings",
+            "releaseDate": "26/11/2026",
+            "developers": [],
+            "publishers": ["Nippon Columbia"],
+            "size": 1717986918,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/SAI-KYO-OH-Clash-Battle-Kings-3240751.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "sail-forth-nintendo-switch-2-edition",
+            "title": "Sail Forth – Nintendo Switch 2 Edition",
+            "releaseDate": "26/01/2026",
+            "developers": ["The Quantum Astrophysicists Guild"],
+            "publishers": ["The Quantum Astrophysicists Guild"],
+            "size": 1008730112,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Sail-Forth-Nintendo-Switch-2-Edition-3012419.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "saru-wars-2-player-co-op-mouse-action",
+            "title": "Saru Wars: 2-Player Co-op Mouse Action",
+            "releaseDate": "03/12/2026",
+            "developers": [],
+            "publishers": ["Gift Ten Industry"],
+            "size": 144703488,
+            "sizeApproximate": true,
+            "localizedTitles": {
+                "fr": "Saru Wars : Action coop à la souris pour 2 joueurs"
+            },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/SARU-WARS-Action-coop-a-la-souris-pour-2-joueurs-3252197.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "sayonara-wild-hearts-nintendo-switch-2-edition",
+            "title": "Sayonara Wild Hearts – Nintendo Switch 2 Edition",
+            "releaseDate": "23/04/2026",
+            "developers": [],
+            "publishers": ["Annapurna Interactive"],
+            "size": 1288490189,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-a-telecharger-sur-Nintendo-Switch/Sayonara-Wild-Hearts-Nintendo-Switch-2-Edition-3080717.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "schrodingers-call",
+            "title": "Schrödinger's Call",
+            "releaseDate": "28/10/2026",
+            "developers": [],
+            "publishers": ["Shueisha Games"],
+            "size": 3758096384,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Schro-dinger-s-Call-3230766.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "scott-pilgrim-ex",
+            "title": "Scott Pilgrim EX",
+            "releaseDate": "03/03/2026",
+            "developers": ["Tribute Games"],
+            "publishers": ["Tribute Games"],
+            "size": 1503238554,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Scott-Pilgrim-EX-3027035.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "screenbound",
+            "title": "Screenbound",
+            "releaseDate": "03/2027",
+            "developers": [],
+            "publishers": [],
+            "size": null,
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "scritchy-scratchy",
+            "title": "Scritchy Scratchy",
+            "releaseDate": "28/09/2026",
+            "developers": ["Funday Games"],
+            "publishers": ["Funday Games"],
+            "size": 340787200,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Scritchy-Scratchy-3194277.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "sea-of-stars",
+            "title": "Sea of Stars",
+            "releaseDate": "08/06/2026",
+            "developers": ["Sabotage Studio"],
+            "publishers": ["Sabotage Studio"],
+            "size": 5690831667,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Sea-of-Stars-3116648.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "sea-of-stars-sunset-edition",
+            "title": "Sea of Stars: Sunset Edition",
+            "releaseDate": "02/04/2027",
+            "developers": ["Sabotage Studio"],
+            "publishers": ["Sabotage Studio", "iam8bit"],
+            "size": 5690831667,
+            "sizeApproximate": true,
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "sektori",
+            "title": "Sektori",
+            "releaseDate": "14/05/2026",
+            "developers": ["Kimmo Factor"],
+            "publishers": ["Kimmo Factor"],
+            "size": 3006477107,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Sektori-3080786.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "shadow-labyrinth-nintendo-switch-2-edition",
+            "title": "Shadow Labyrinth – Nintendo Switch 2 Edition",
+            "releaseDate": "18/07/2025",
+            "developers": ["Bandai Namco Studios"],
+            "publishers": ["Bandai Namco Entertainment"],
+            "size": 8692695040,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Shadow-Labyrinth-Nintendo-Switch-2-Edition-2848854.html"
+            },
+            "gameTypes": ["codeInABox"]
+        },
+        {
+            "id": "shadow-of-the-tomb-raider-definitive-edition",
+            "title": "Shadow of the Tomb Raider: Definitive Edition",
+            "releaseDate": "22/10/2026",
+            "developers": ["Eidos-Montréal"],
+            "publishers": ["Aspyr"],
+            "size": 23300197581,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Shadow-Of-The-Tomb-Raider-Definitive-Edition-3226757.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "shadow-tactics-blades-of-the-shogun",
+            "title": "Shadow Tactics: Blades of the Shogun",
+            "releaseDate": "18/03/2026",
+            "developers": [],
+            "publishers": ["Daedalic Entertainment"],
+            "size": 9341553869,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Shadow-Tactics-Blades-of-the-Shogun-3016795.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "shadow-tactics-blades-of-the-shogun-aikos-choice",
+            "title": "Shadow Tactics: Blades of the Shogun – Aiko's Choice",
+            "releaseDate": "18/03/2026",
+            "developers": [],
+            "publishers": ["Daedalic Entertainment"],
+            "size": 5153960755,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Shadow-Tactics-Blades-of-the-Shogun-Aiko-s-Choice-3016812.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "shadow-tactics-blades-of-the-shogun-ultimate-bundle",
+            "title": "Shadow Tactics: Blades of the Shogun Ultimate Bundle",
+            "releaseDate": "18/03/2026",
+            "developers": [],
+            "publishers": ["Daedalic Entertainment"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Shadow-Tactics-Blades-of-the-Shogun-Ultimate-Bundle-3016827.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "shape-of-dreams",
+            "title": "Shape of Dreams",
+            "releaseDate": "17/09/2026",
+            "developers": [],
+            "publishers": ["Neowiz"],
+            "size": 3113851290,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Shape-of-Dreams-3201505.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "shapehero-factory",
+            "title": "ShapeHero Factory",
+            "releaseDate": "18/09/2025",
+            "developers": [],
+            "publishers": ["Asobism"],
+            "size": 1181116006,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/ShapeHero-Factory-2920936.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "shelterra-the-skyworld-nintendo-switch-2-edition",
+            "title": "Shelterra the Skyworld – Nintendo Switch 2 Edition",
+            "releaseDate": "05/11/2026",
+            "developers": [],
+            "publishers": ["Kemco"],
+            "size": 877658112,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Shelterra-the-Skyworld-Nintendo-Switch-2-Edition-3232196.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "shenmue-iii-enhanced",
+            "title": "Shenmue III Enhanced",
+            "releaseDate": "31/03/2027",
+            "developers": ["Ys Net"],
+            "publishers": ["ININ Games"],
+            "size": null,
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "shikhondo-blue-pieta",
+            "title": "Shikhondo: Blue Pieta",
+            "releaseDate": "10/12/2026",
+            "developers": [],
+            "publishers": ["CFK"],
+            "size": 1610612736,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Shikhondo-Blue-Pieta-3241973.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "shin-chan-double-pack",
+            "title": "Shin chan: Me and the Professor on Summer Vacation & Shiro and the Coal Town – Double Pack",
+            "releaseDate": "04/03/2027",
+            "developers": ["Neos Corporation"],
+            "publishers": ["Neos Corporation", "Clear River Games"],
+            "size": null,
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "shine-post-be-your-idol",
+            "title": "Shine Post: Be Your Idol!",
+            "releaseDate": "05/06/2025",
+            "developers": ["Konami"],
+            "publishers": ["Konami"],
+            "size": null,
+            "gameCodes": { "jp": "LP-AAFDA" },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "shinobi-art-of-vengeance",
+            "title": "Shinobi: Art of Vengeance",
+            "releaseDate": "24/09/2026",
+            "developers": ["Lizardcube"],
+            "publishers": ["Sega"],
+            "size": 12872318976,
+            "gameCodes": { "eu": "LP-ABS2A" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/SHINOBI-Art-of-Vengeance-3124965.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "shinobi-art-of-vengeance-deluxe-edition",
+            "title": "Shinobi: Art of Vengeance – Deluxe Edition",
+            "releaseDate": "24/09/2026",
+            "developers": ["Lizardcube"],
+            "publishers": ["Sega"],
+            "size": 12872318976,
+            "gameCodes": { "eu": "LP-ABS2A" },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "shrek-2-remastered",
+            "title": "Shrek 2 Remastered",
+            "releaseDate": "10/11/2026",
+            "developers": [],
+            "publishers": ["Aspyr"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Shrek-2-Remastered-3225566.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "shuten-order-nintendo-switch-2-edition",
+            "title": "Shuten Order – Nintendo Switch 2 Edition",
+            "releaseDate": "27/11/2025",
+            "retailReleaseDate": "23/04/2026",
+            "developers": ["Too Kyo Games", "Neilo"],
+            "publishers": ["DMM Games", "Spike Chunsoft"],
+            "size": 30789337088,
+            "gameCodes": { "jp": "LN-BKRYA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/SHUTEN-ORDER-Nintendo-Switch-2-Edition-2974442.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "sid-meiers-civilization-vii-nintendo-switch-2-edition",
+            "title": "Sid Meier's Civilization VII – Nintendo Switch 2 Edition",
+            "releaseDate": "05/06/2025",
+            "developers": ["Firaxis Games"],
+            "publishers": ["2K"],
+            "size": 24255660032,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Sid-Meier-s-Civilization-VII-Nintendo-Switch-2-Edition-2799402.html"
+            },
+            "gameTypes": ["codeInABox"]
+        },
+        {
+            "id": "silver-pines",
+            "title": "Silver Pines",
+            "releaseDate": "08/10/2026",
+            "developers": [],
+            "publishers": ["Team17"],
+            "size": 5905580032,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Silver-Pines-3210891.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "simogo-legacy-collection-nintendo-switch-2-edition",
+            "title": "Simogo Legacy Collection – Nintendo Switch 2 Edition",
+            "releaseDate": "02/12/2025",
+            "developers": ["Simogo"],
+            "publishers": ["Simogo"],
+            "size": 1932735283,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Simogo-Legacy-Collection-Nintendo-Switch-2-Edition-2961967.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "sin-reloaded-nintendo-switch-2-edition",
+            "title": "SiN Reloaded – Nintendo Switch 2 Edition",
+            "releaseDate": "24/09/2026",
+            "developers": [],
+            "publishers": ["Atari"],
+            "size": 7623566950,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/SiN-Reloaded-Nintendo-Switch-2-Edition-3203153.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "skate-story",
+            "title": "Skate Story",
+            "releaseDate": "08/12/2025",
+            "developers": [],
+            "publishers": ["Devolver Digital"],
+            "size": 9341553869,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Skate-Story-2958015.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "skatesterre",
+            "title": "Skatesterre",
+            "releaseDate": "13/08/2026",
+            "developers": [],
+            "publishers": ["Headup Games"],
+            "size": 1395864371,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Skatesterre-3144147.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "skyship-quest-story-nintendo-switch-2-edition",
+            "title": "Skyship Quest Story – Nintendo Switch 2 Edition",
+            "releaseDate": "30/04/2026",
+            "developers": ["Kairosoft"],
+            "publishers": ["Kairosoft"],
+            "size": 231735296,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Skyship-Quest-Story-Nintendo-Switch-2-Edition-3091277.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "smalland-2-lost-realms",
+            "title": "Smalland 2: Lost Realms",
+            "releaseDate": "2027",
+            "developers": ["Merge Games"],
+            "publishers": ["Maximum Entertainment"],
+            "size": null,
+            "localizedTitles": {
+                "fr": "Smalland 2 : Les royaumes perdus"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "smalland-survive-the-wilds",
+            "title": "Smalland: Survive the Wilds",
+            "releaseDate": "14/05/2026",
+            "retailReleaseDate": "13/10/2026",
+            "developers": ["Merge Games"],
+            "publishers": ["Maximum Entertainment"],
+            "size": 13958643712,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Smalland-Survive-the-Wilds-3093356.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "sniper-dan",
+            "title": "Sniper Dan",
+            "releaseDate": "17/09/2026",
+            "developers": [],
+            "publishers": ["PQube"],
+            "size": 1610612736,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Sniper-Dan-3199805.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "sno-ultimate-freeriding",
+            "title": "SNØ: Ultimate Freeriding",
+            "releaseDate": "28/10/2026",
+            "developers": [],
+            "publishers": ["Amata"],
+            "size": 296747008,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/SN-Ultimate-Freeriding-3216776.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "snoopy-and-the-great-mystery-club",
+            "title": "Snoopy & The Great Mystery Club",
+            "releaseDate": "17/03/2026",
+            "developers": [],
+            "publishers": ["GameMill Entertainment"],
+            "size": 2576980378,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Snoopy-The-Great-Mystery-Club-3009480.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "snowrunner",
+            "title": "SnowRunner",
+            "releaseDate": "09/06/2026",
+            "retailReleaseDate": "25/06/2026",
+            "developers": ["Saber Interactive"],
+            "publishers": ["Focus Home Interactive"],
+            "size": 50626297856,
+            "gameCodes": { "jp": "LP-ABUQA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/SnowRunner-3109167.html"
+            },
+            "gameTypes": ["gameKeyCard"],
+            "regionalEditions": {
+                "jp": { "releaseDate": "25/06/2026", "retailReleaseDate": "16/07/2026" }
+            }
+        },
+        {
+            "id": "solarpunk",
+            "title": "Solarpunk",
+            "releaseDate": "08/06/2026",
+            "retailReleaseDate": "29/09/2026",
+            "developers": ["Cyberware"],
+            "publishers": ["Rokaplay"],
+            "size": 639631360,
+            "gameCodes": { "jp": "LB-ABW9A" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Solarpunk-3104696.html"
+            },
+            "gameTypes": ["physical"],
+            "regionalEditions": {
+                "jp": { "retailReleaseDate": "01/10/2026" }
+            }
+        },
+        {
+            "id": "soma-nintendo-switch-2-edition",
+            "title": "Soma – Nintendo Switch 2 Edition",
+            "releaseDate": "23/07/2026",
+            "developers": [],
+            "publishers": ["Abylight"],
+            "size": 15032385536,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-a-telecharger-sur-Nintendo-Switch/SOMA-Nintendo-Switch-2-Edition-3146678.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "sombras-negative-frames",
+            "title": "Sombras: Negative Frames",
+            "releaseDate": "21/12/2026",
+            "developers": [],
+            "publishers": ["Entalto Publishing"],
+            "size": 1932735283,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/SOMBRAS-negative-frames-3272635.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "sonic-frontiers-definitive-edition",
+            "title": "Sonic Frontiers Definitive Edition",
+            "releaseDate": "23/06/2026",
+            "developers": ["Sonic Team"],
+            "publishers": ["Sega"],
+            "size": 28492955648,
+            "localizedTitles": {
+                "fr": "Sonic Frontiers – Édition définitive"
+            },
+            "gameCodes": { "jp": "LP-ABGZA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Sonic-Frontiers-Edition-definitive-3127150.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "sonic-pico-park",
+            "title": "Sonic Pico Park",
+            "releaseDate": "12/11/2026",
+            "developers": [],
+            "publishers": ["Pico Park"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/SONIC-PICO-PARK-3237752.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "sonic-racing-crossworlds-nintendo-switch-2-edition",
+            "title": "Sonic Racing: CrossWorlds – Nintendo Switch 2 Edition",
+            "releaseDate": "04/12/2025",
+            "retailReleaseDate": "26/03/2026",
+            "developers": ["Sonic Team"],
+            "publishers": ["Sega"],
+            "size": 28870443008,
+            "gameCodes": { "jp": "LN-A8QFA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Sonic-Racing-CrossWorlds-Nintendo-Switch-2-Edition-2979727.html"
+            },
+            "gameTypes": ["physical"],
+            "regionalEditions": {
+                "jp": { "retailReleaseDate": "10/04/2026" }
+            }
+        },
+        {
+            "id": "sonic-x-shadow-generations",
+            "title": "Sonic X Shadow Generations",
+            "releaseDate": "05/06/2025",
+            "developers": ["Sonic Team"],
+            "publishers": ["Sega"],
+            "size": 23784849408,
+            "gameCodes": { "jp": "LP-AAHPA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/SONIC-X-SHADOW-GENERATIONS-2807539.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "south-of-midnight-weavers-edition",
+            "title": "South of Midnight Weaver's Edition",
+            "releaseDate": "31/03/2026",
+            "developers": ["Compulsion Games"],
+            "publishers": ["Compulsion Games"],
+            "size": 58304181043,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/South-of-Midnight-Weaver-s-Edition-3044225.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "sp-l-r-ite",
+            "title": "Sp(L/R)ite",
+            "releaseDate": "24/09/2026",
+            "developers": [],
+            "publishers": ["Waku Waku Games"],
+            "size": 5046586573,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Sp-L-R-ite-3201053.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "space-warlord-baby-trading-simulator",
+            "title": "Space Warlord Baby Trading Simulator",
+            "releaseDate": "09/07/2026",
+            "developers": ["Strange Scaffold"],
+            "publishers": ["Strange Scaffold"],
+            "size": 359661568,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Space-Warlord-Baby-Trading-Simulator-3137667.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "spirit-crossing",
+            "title": "Spirit Crossing",
+            "releaseDate": "16/11/2026",
+            "developers": [],
+            "publishers": ["Spry Fox"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Spirit-Crossing-3226349.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "spirit-valor-nintendo-switch-2-edition",
+            "title": "Spirit Valor – Nintendo Switch 2 Edition",
+            "releaseDate": "17/09/2026",
+            "developers": ["Kemco"],
+            "publishers": ["Kemco"],
+            "size": 1073741824,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Spirit-Valor-Nintendo-Switch-2-Edition-3201320.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "splatoon-raiders",
+            "title": "Splatoon Raiders",
+            "releaseDate": "23/07/2026",
+            "developers": ["Nintendo EPD"],
+            "publishers": ["Nintendo"],
+            "size": 14125367296,
+            "gameCodes": { "jp": "LB-AADLA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Splatoon-Raiders-2846969.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "split-fiction",
+            "title": "Split Fiction",
+            "releaseDate": "05/06/2025",
+            "developers": ["Hazelight Studios"],
+            "publishers": ["Electronic Arts"],
+            "size": 74335649792,
+            "gameCodes": { "eu": "LP-AAFNA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/SPLIT-FICTION-2792072.html"
+            },
+            "gameTypes": ["gameKeyCard", "codeInABox"]
+        },
+        {
+            "id": "spongebob-squarepants-titans-of-the-tide",
+            "title": "SpongeBob SquarePants: Titans of the Tide",
+            "releaseDate": "18/11/2025",
+            "developers": ["Purple Lamp Studios"],
+            "publishers": ["THQ Nordic"],
+            "size": 8939110400,
+            "localizedTitles": {
+                "fr": "Bob l'éponge : Les Titans des marées"
+            },
+            "gameCodes": { "jp": "LP-AA53B" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Bob-l-eponge-les-Titans-des-marees-2949435.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "spongebob-squarepants-titans-of-the-tide-ghostly-edition",
+            "title": "SpongeBob SquarePants: Titans of the Tide – Ghostly Edition",
+            "releaseDate": "18/11/2025",
+            "developers": ["Purple Lamp Studios"],
+            "publishers": ["THQ Nordic"],
+            "size": 8939110400,
+            "localizedTitles": {
+                "fr": "Bob l'éponge : Les Titans des marées – Ghostly Edition"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "spooky-spirit-shooting-gallery",
+            "title": "Spooky Spirit Shooting Gallery",
+            "releaseDate": "05/08/2026",
+            "developers": [],
+            "publishers": ["Nippon Columbia"],
+            "size": 1031798784,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Spooky-Spirit-Shooting-Gallery-for-Nintendo-Switch-2-3145904.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "sports-camp-a-35-game-adventure",
+            "title": "Sports Camp: A 35-Game Adventure",
+            "releaseDate": "20/08/2026",
+            "developers": [],
+            "publishers": ["Plug In Digital"],
+            "size": 3006477107,
+            "sizeApproximate": true,
+            "localizedTitles": {
+                "fr": "Sports Camp : une aventure en 35 jeux"
+            },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Sports-Camp-une-aventure-en-35-jeux-3179449.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "sprawl-zero",
+            "title": "Sprawl Zero",
+            "releaseDate": "08/09/2026",
+            "developers": [],
+            "publishers": ["Kwalee"],
+            "size": 5583457485,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/SPRAWL-zero-3172120.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "spyder-agent-8",
+            "title": "Spyder: Agent 8",
+            "releaseDate": "11/02/2027",
+            "developers": [],
+            "publishers": ["PQube"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Spyder-Agent-8-3221534.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "spyro-a-realm-beyond",
+            "title": "Spyro: A Realm Beyond",
+            "releaseDate": "02/04/2027",
+            "developers": ["Toys for Bob"],
+            "publishers": ["Activision"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Spyro-A-Realm-Beyond-3115567.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "squirrel-with-a-gun",
+            "title": "Squirrel with a Gun",
+            "releaseDate": "18/11/2025",
+            "retailReleaseDate": "13/10/2026",
+            "developers": ["Dee Dee Creations"],
+            "publishers": ["Maximum Entertainment", "Just For Games"],
+            "size": 5448400896,
+            "gameCodes": { "jp": "LP-AA95A" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Squirrel-with-a-Gun-2968343.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "stage-tour",
+            "title": "Stage Tour",
+            "releaseDate": "10/12/2026",
+            "developers": ["RedOctane Games"],
+            "publishers": ["RedOctane Games"],
+            "size": 19327352832,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/STAGE-TOUR-3263376.html"
+            },
+            "gameTypes": ["codeInABox"]
+        },
+        {
+            "id": "stage-tour-plus-kramer-guitar-controller",
+            "title": "Stage Tour + Kramer Guitar Controller",
+            "releaseDate": "10/12/2026",
+            "developers": [],
+            "publishers": [],
+            "size": null,
+            "localizedTitles": {
+                "fr": "Stage Tour + Manette Guitare Kramer"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "star-fox",
+            "title": "Star Fox",
+            "releaseDate": "25/06/2026",
+            "developers": ["Velan Studios"],
+            "publishers": ["Nintendo"],
+            "size": 16769875968,
+            "gameCodes": { "jp": "LB-ABGWA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Star-Fox-3094728.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "star-ocean-the-second-story-r",
+            "title": "Star Ocean The Second Story R",
+            "releaseDate": "16/07/2026",
+            "developers": [],
+            "publishers": ["Square Enix"],
+            "size": 17287243366,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/STAR-OCEAN-THE-SECOND-STORY-R-3140876.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "star-trek-voyager-across-the-unknown",
+            "title": "Star Trek: Voyager – Across the Unknown",
+            "releaseDate": "18/02/2026",
+            "developers": [],
+            "publishers": ["Daedalic Entertainment"],
+            "size": 11596411699,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Star-Trek-Voyager-Across-the-Unknown-3002557.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "star-wars-outlaws-gold-edition",
+            "title": "Star Wars Outlaws Gold Edition",
+            "releaseDate": "04/09/2025",
+            "developers": ["Massive Entertainment"],
+            "publishers": ["Ubisoft"],
+            "size": 20862468096,
+            "gameCodes": { "jp": "LP-AAHFA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Star-Wars-Outlaws-Gold-Edition-2883415.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "starbites-nintendo-switch-2-edition",
+            "title": "Starbites – Nintendo Switch 2 Edition",
+            "releaseDate": "14/07/2026",
+            "developers": ["Ikinagames"],
+            "publishers": ["NIS America"],
+            "size": 22443720704,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/STARBITES-Nintendo-Switch-2-Edition-3139943.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "stardew-valley-nintendo-switch-2-edition",
+            "title": "Stardew Valley – Nintendo Switch 2 Edition",
+            "releaseDate": "25/12/2025",
+            "retailReleaseDate": "05/02/2027",
+            "developers": ["ConcernedApe"],
+            "publishers": ["ConcernedApe"],
+            "size": 2408579072,
+            "gameCodes": { "jp": "LN-ACPGA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Stardew-Valley-Nintendo-Switch-2-Edition-3044087.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "stardust-wish-of-witch",
+            "title": "Stardust: Wish of Witch",
+            "releaseDate": "14/12/2026",
+            "retailReleaseDate": "04/03/2027",
+            "developers": [],
+            "publishers": ["Silver Lining Interactive"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/STARDUST-Wish-of-Witch-3251334.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "starsand-island",
+            "title": "Starsand Island",
+            "releaseDate": "18/08/2026",
+            "retailReleaseDate": "12/11/2026",
+            "developers": ["Seed Sparkle Lab"],
+            "publishers": ["Seed Sparkle Lab"],
+            "size": 10630044058,
+            "sizeApproximate": true,
+            "gameCodes": { "jp": "LB-ABB2B" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Starsand-Island-3173808.html"
+            },
+            "gameTypes": ["physical"],
+            "regionalEditions": {
+                "jp": { "retailReleaseDate": "20/08/2026" }
+            }
+        },
+        {
+            "id": "starseeker-astroneer-expeditions",
+            "title": "Starseeker: Astroneer Expeditions",
+            "releaseDate": "11/06/2026",
+            "developers": [],
+            "publishers": ["Devolver Digital"],
+            "size": 4402341478,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/STARSEEKER-Astroneer-Expeditions-3120164.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "starship-troopers-ultimate-bug-war",
+            "title": "Starship Troopers: Ultimate Bug War!",
+            "releaseDate": "16/03/2026",
+            "retailReleaseDate": "04/08/2026",
+            "developers": ["Auroch Digital"],
+            "publishers": ["Dotemu", "Just For Games"],
+            "size": 11124342784,
+            "gameCodes": { "jp": "LP-ABPDB" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Starship-Troopers-Ultimate-Bug-War--3046458.html"
+            },
+            "gameTypes": ["gameKeyCard"],
+            "regionalEditions": {
+                "jp": { "releaseDate": "02/04/2026" }
+            }
+        },
+        {
+            "id": "station-manager-nintendo-switch-2-edition",
+            "title": "Station Manager – Nintendo Switch 2 Edition",
+            "releaseDate": "12/11/2026",
+            "developers": ["Kairosoft"],
+            "publishers": ["Kairosoft"],
+            "size": 450887680,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Station-Manager-Nintendo-Switch-2-Edition-3240773.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "station-to-station",
+            "title": "Station to Station",
+            "releaseDate": "26/11/2026",
+            "developers": ["Galaxy Grove"],
+            "publishers": ["Engine Software"],
+            "size": 3328599654,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Station-to-Station-3242210.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "steins-gate-re-boot",
+            "title": "Steins;Gate Re:Boot",
+            "releaseDate": "29/10/2026",
+            "developers": ["MAGES."],
+            "publishers": ["Spike Chunsoft"],
+            "size": 10844792422,
+            "sizeApproximate": true,
+            "gameCodes": { "jp": "LB-AB55A" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/STEINS-GATE-RE-BOOT-3156218.html"
+            },
+            "gameTypes": ["physical"],
+            "regionalEditions": {
+                "jp": { "releaseDate": "20/08/2026" }
+            }
+        },
+        {
+            "id": "stellar-blade-complete-edition",
+            "title": "Stellar Blade Complete Edition",
+            "releaseDate": "05/11/2026",
+            "retailReleaseDate": "06/11/2026",
+            "developers": ["Shift Up"],
+            "publishers": ["Shift Up"],
+            "size": 27262976000,
+            "sizeApproximate": true,
+            "gameCodes": { "jp": "LB-AB86A" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Stellar-Blade-Complete-Edition-3183514.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "stellar-blade-complete-edition-steelbook-edition",
+            "title": "Stellar Blade Complete Edition – Steelbook Edition",
+            "releaseDate": "05/11/2026",
+            "retailReleaseDate": "06/11/2026",
+            "developers": ["Shift Up"],
+            "publishers": ["Shift Up"],
+            "size": 27262976000,
+            "sizeApproximate": true,
+            "gameCodes": { "jp": "LB-AB86A" },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "step-theater",
+            "title": "Step Theater",
+            "releaseDate": "02/12/2026",
+            "developers": [],
+            "publishers": ["NB Games"],
+            "size": 1503238554,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/STEP-THEATER-3246509.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "storm-lancers-nintendo-switch-2-edition",
+            "title": "Storm Lancers – Nintendo Switch 2 Edition",
+            "releaseDate": "22/01/2026",
+            "developers": [],
+            "publishers": ["ProbablyMonsters"],
+            "size": 1717986918,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Storm-Lancers-Nintendo-Switch-2-Edition-3010053.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "story-of-seasons-grand-bazaar-nintendo-switch-2-edition",
+            "title": "Story of Seasons: Grand Bazaar – Nintendo Switch 2 Edition",
+            "releaseDate": "27/08/2025",
+            "developers": ["Marvelous"],
+            "publishers": ["Marvelous"],
+            "size": 8444182528,
+            "gameCodes": { "jp": "LN-BG4TA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Story-of-Seasons-Grand-Bazaar-Nintendo-Switch-2-Edition-2807329.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "story-of-seasons-grand-bazaar-nintendo-switch-2-edition-limited-edition",
+            "title": "Story of Seasons: Grand Bazaar – Nintendo Switch 2 Edition – Limited Edition",
+            "releaseDate": "27/08/2025",
+            "developers": ["Marvelous"],
+            "publishers": ["Marvelous"],
+            "size": 8444182528,
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "stray",
+            "title": "Stray",
+            "releaseDate": "28/05/2026",
+            "developers": ["BlueTwelve Studio"],
+            "publishers": ["Annapurna Interactive"],
+            "size": 8610906112,
+            "gameCodes": { "jp": "LP-ABZQA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Stray-3109651.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "street-fighter-6",
+            "title": "Street Fighter 6",
+            "releaseDate": "05/06/2025",
+            "developers": ["Capcom"],
+            "publishers": ["Capcom", "Nintendo"],
+            "size": 66407366656,
+            "gameCodes": { "jp": "LP-AAAGA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Street-Fighter-6-2792834.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "subnautica-below-zero-nintendo-switch-2-edition",
+            "title": "Subnautica: Below Zero – Nintendo Switch 2 Edition",
+            "releaseDate": "17/02/2026",
+            "developers": ["Unknown Worlds Entertainment"],
+            "publishers": ["Unknown Worlds Entertainment"],
+            "size": 13314398618,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Subnautica-Below-Zero-Nintendo-Switch-2-Edition-3029195.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "subnautica-nintendo-switch-2-edition",
+            "title": "Subnautica – Nintendo Switch 2 Edition",
+            "releaseDate": "17/02/2026",
+            "developers": ["Unknown Worlds Entertainment"],
+            "publishers": ["Unknown Worlds Entertainment"],
+            "size": 11703785882,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Subnautica-Nintendo-Switch-2-Edition-3029193.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "sugardew-island-nintendo-switch-2-edition",
+            "title": "Sugardew Island – Nintendo Switch 2 Edition",
+            "releaseDate": "10/12/2026",
+            "developers": [],
+            "publishers": ["Rokaplay"],
+            "size": 2254857830,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Sugardew-Island-Nintendo-Switch-2-Edition-3243665.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "suika-game-planet",
+            "title": "Suika Game Planet",
+            "releaseDate": "05/01/2026",
+            "developers": [],
+            "publishers": ["Aladdin X"],
+            "size": 1001390080,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Suika-Game-Planet-2998254.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "suikoden-i-and-ii-hd-remaster-gate-rune-and-dunan-unification-wars",
+            "title": "Suikoden I & II HD Remaster: Gate Rune and Dunan Unification Wars",
+            "releaseDate": "05/06/2025",
+            "developers": ["Konami"],
+            "publishers": ["Konami"],
+            "size": null,
+            "gameCodes": { "jp": "LP-AAFRA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Suikoden-I-II-HD-Remaster-for-Nintendo-Switch-2-Gate-Rune-and-Dunan-Unification-Wars-2808569.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "sulfur",
+            "title": "Sulfur",
+            "releaseDate": "28/10/2026",
+            "developers": ["Perfect Random"],
+            "publishers": ["Perfect Random"],
+            "size": 2147483648,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/SULFUR-3217474.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "sumikkogurashi-welcome-to-poka-poka-onsen",
+            "title": "Sumikkogurashi: Welcome to Poka Poka Onsen",
+            "releaseDate": "19/11/2026",
+            "developers": [],
+            "publishers": ["Nippon Columbia"],
+            "size": 677380096,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Sumikkogurashi-Welcome-to-Poka-Poka-Onsen-3230957.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "super-bomberman-collection-nintendo-switch-2-edition",
+            "title": "Super Bomberman Collection – Nintendo Switch 2 Edition",
+            "releaseDate": "05/02/2026",
+            "retailReleaseDate": "30/10/2026",
+            "developers": ["Red Art Studios"],
+            "publishers": ["Konami", "Red Art Games"],
+            "size": 3221225472,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/SUPER-BOMBERMAN-COLLECTION-Nintendo-Switch-2-Edition-3016685.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "super-mario-bros-wonder-nintendo-switch-2-edition-plus-meetup-in-bellabel-park",
+            "title": "Super Mario Bros. Wonder – Nintendo Switch 2 Edition + Meetup in Bellabel Park",
+            "releaseDate": "26/03/2026",
+            "developers": ["Nintendo EPD"],
+            "publishers": ["Nintendo"],
+            "size": 9507438592,
+            "localizedTitles": {
+                "fr": "Super Mario Bros. Wonder – Nintendo Switch 2 Edition + Rendez-vous au parc Bellabel"
+            },
+            "gameCodes": { "jp": "LN-AQMXA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Super-Mario-Bros-Wonder-Nintendo-Switch-2-Edition-Rendez-vous-au-parc-Bellabel-2915162.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "super-mario-party-jamboree-nintendo-switch-2-edition-plus-jamboree-tv",
+            "title": "Super Mario Party Jamboree – Nintendo Switch 2 Edition + Jamboree TV",
+            "releaseDate": "24/07/2025",
+            "developers": ["Nintendo Cube"],
+            "publishers": ["Nintendo"],
+            "size": 13709082624,
+            "gameCodes": { "jp": "LN-A7HLA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Super-Mario-Party-Jamboree-Nintendo-Switch-2-Edition-Jamboree-TV-2785806.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "super-meat-boy-3d",
+            "title": "Super Meat Boy 3D",
+            "releaseDate": "31/03/2026",
+            "developers": ["Sluggerfly"],
+            "publishers": ["Headup Games", "Meridiem Games"],
+            "size": 4903141376,
+            "gameCodes": { "jp": "LB-ABXMA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Super-Meat-Boy-3D-3047923.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "super-meat-boy-3d-special-edition",
+            "title": "Super Meat Boy 3D – Special Edition",
+            "releaseDate": "31/03/2026",
+            "retailReleaseDate": "30/06/2026",
+            "developers": ["Sluggerfly"],
+            "publishers": ["Headup Games", "Meridiem Games"],
+            "size": 4903141376,
+            "localizedTitles": {
+                "fr": "Super Meat Boy 3D – Édition Spéciale"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "supermarket-simulator",
+            "title": "Supermarket Simulator",
+            "releaseDate": "12/11/2026",
+            "developers": [],
+            "publishers": ["Silver Lining Interactive"],
+            "size": 2791728742,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Supermarket-Simulator-3227145.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "supermarket-simulator-fully-stocked-edition",
+            "title": "Supermarket Simulator – Fully Stocked Edition",
+            "releaseDate": "04/12/2026",
+            "developers": ["Nokta Games"],
+            "publishers": ["Nokta Games"],
+            "size": null,
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "survival-kids",
+            "title": "Survival Kids",
+            "releaseDate": "05/06/2025",
+            "developers": ["Unity Technologies"],
+            "publishers": ["Konami"],
+            "size": 2835349504,
+            "gameCodes": { "jp": "LP-AACYA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Survival-Kids-2807680.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "sushi-bar-moebius",
+            "title": "Sushi Bar Moebius",
+            "releaseDate": "26/02/2026",
+            "developers": [],
+            "publishers": ["G-Mode"],
+            "size": 204472320,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/SUSHI-BAR-MOEBIUS-for-Nintendo-Switch-2-3039018.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "sword-of-the-sea",
+            "title": "Sword of the Sea",
+            "releaseDate": "29/10/2026",
+            "developers": [],
+            "publishers": ["Fictions"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Sword-of-the-Sea-3227420.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "system-shock",
+            "title": "System Shock",
+            "releaseDate": "18/12/2025",
+            "developers": ["Nightdive Studios"],
+            "publishers": ["Atari"],
+            "size": 15529410560,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/System-Shock-2983574.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "system-shock-2-25th-anniversary-remaster-nintendo-switch-2-edition",
+            "title": "System Shock 2: 25th Anniversary Remaster – Nintendo Switch 2 Edition",
+            "releaseDate": "03/06/2026",
+            "developers": [],
+            "publishers": ["Atari"],
+            "size": 5153960755,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/System-Shock-2-25th-Anniversary-Remaster-Nintendo-Switch-2-Edition-3113694.html"
+            },
+            "gameTypes": ["digital"]
+        }
+    ]
+}

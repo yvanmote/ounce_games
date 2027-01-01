@@ -1,0 +1,493 @@
+{
+    "games": [
+        {
+            "id": "pac-man-world-2-re-pac",
+            "title": "Pac-Man World 2 Re-Pac",
+            "releaseDate": "26/09/2025",
+            "developers": ["Now Production"],
+            "publishers": ["Bandai Namco Entertainment"],
+            "size": 6930038784,
+            "gameCodes": { "jp": "LP-AAWLA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/PAC-MAN-WORLD-2-Re-PAC-2881495.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "palia-nintendo-switch-2-edition",
+            "title": "Palia – Nintendo Switch 2 Edition",
+            "releaseDate": "08/12/2026",
+            "developers": ["Singularity 6"],
+            "publishers": ["Singularity 6"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Palia-3256989.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "parasocial",
+            "title": "Parasocial",
+            "releaseDate": "12/11/2026",
+            "developers": [],
+            "publishers": ["Regista"],
+            "size": 5261334938,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/PARASOCIAL-3242012.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "parcel-simulator",
+            "title": "Parcel Simulator",
+            "releaseDate": "09/12/2026",
+            "developers": [],
+            "publishers": ["Fellow Traveller"],
+            "size": 2362232013,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Parcel-Simulator-3243995.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "parkasaurus-dinoluxe-edition",
+            "title": "Parkasaurus: Dinoluxe Edition",
+            "releaseDate": "05/08/2026",
+            "developers": [],
+            "publishers": ["Atari"],
+            "size": 2576980378,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Parkasaurus-Dinoluxe-Edition-3145987.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "party-party-time-3-nintendo-switch-2-edition",
+            "title": "Party Party Time 3 – Nintendo Switch 2 Edition",
+            "releaseDate": "18/09/2026",
+            "developers": [],
+            "publishers": ["SAT-BOX"],
+            "size": 1181116006,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Party-Party-Time-3-Nintendo-Switch-2-Edition-3202766.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "pastry-panic",
+            "title": "Pastry Panic!",
+            "releaseDate": null,
+            "developers": ["Megatent"],
+            "publishers": ["Nicalis"],
+            "size": null,
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "paw-patrol-dino-world",
+            "title": "Paw Patrol: Dino World",
+            "releaseDate": "02/10/2026",
+            "developers": ["3DClouds"],
+            "publishers": ["Outright Games"],
+            "size": 3679453184,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/PAW-Patrol-la-Pat-Patrouille-Mission-Dino-3136105.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "peak",
+            "title": "PEAK",
+            "releaseDate": "22/10/2026",
+            "developers": [],
+            "publishers": ["Landfall"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/PEAK-3226769.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "people-of-note",
+            "title": "People of Note",
+            "releaseDate": "07/04/2026",
+            "developers": [],
+            "publishers": ["Annapurna Interactive"],
+            "size": 14280766259,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/People-of-Note-3049298.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "persona-3-reload",
+            "title": "Persona 3 Reload",
+            "releaseDate": "23/10/2025",
+            "developers": ["Atlus"],
+            "publishers": ["Sega"],
+            "size": 23318233088,
+            "gameCodes": { "jp": "LP-AAUZA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Persona-3-Reload-2882297.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "petal-runner",
+            "title": "Petal Runner",
+            "releaseDate": "08/03/2027",
+            "developers": [],
+            "publishers": ["iam8bit"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Petal-Runner-3227350.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "pga-tour-2k25",
+            "title": "PGA Tour 2K25",
+            "releaseDate": "06/02/2026",
+            "developers": ["HB Studios"],
+            "publishers": ["2K"],
+            "size": 26437746688,
+            "gameCodes": { "eu": "LP-ABCHA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/PGA-TOUR-2K25-3022192.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "picross-s-climax",
+            "title": "Picross S Climax",
+            "releaseDate": "10/12/2026",
+            "developers": ["Jupiter"],
+            "publishers": ["Jupiter"],
+            "size": 671088640,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/PICROSS-S-CLIMAX-3253836.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "pikmin-4-nintendo-switch-2-edition-plus-dandori-academy",
+            "title": "Pikmin 4 – Nintendo Switch 2 Edition + Dandori Academy",
+            "releaseDate": "12/11/2026",
+            "developers": ["Nintendo EPD"],
+            "publishers": ["Nintendo"],
+            "size": 12133282611,
+            "sizeApproximate": true,
+            "localizedTitles": {
+                "fr": "Pikmin 4 – Nintendo Switch 2 Edition + Académie Dandori"
+            },
+            "gameCodes": { "jp": "LN-AMPYA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Pikmin-4-Nintendo-Switch-2-Edition-Academie-Dandori-3188744.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "pikuniku-2",
+            "title": "Pikuniku 2",
+            "releaseDate": "2027",
+            "developers": [],
+            "publishers": ["Devolver Digital"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Pikuniku-2-3110623.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "pipistrello-and-the-cursed-yoyo-nintendo-switch-2-edition",
+            "title": "Pipistrello and the Cursed Yoyo – Nintendo Switch 2 Edition",
+            "releaseDate": "20/08/2026",
+            "developers": [],
+            "publishers": ["PM Studios"],
+            "size": 960495616,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Pipistrello-and-the-Cursed-Yoyo-Nintendo-Switch-2-Edition-3178835.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "pit-panic",
+            "title": "Pit Panic",
+            "releaseDate": "21/07/2026",
+            "developers": ["Flying Rat Studio"],
+            "publishers": ["Flying Rat Studio"],
+            "size": 2147483648,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Pit-Panic-3139935.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "planet-of-lana-ii-kindred-spirits-edition",
+            "title": "Planet of Lana II – Kindred Spirits Edition",
+            "releaseDate": "05/03/2026",
+            "retailReleaseDate": "12/11/2026",
+            "developers": ["Wishfully"],
+            "publishers": ["Thunderful", "Microids"],
+            "size": 12348030976,
+            "sizeApproximate": true,
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "planet-of-lana-ii-nintendo-switch-2-edition",
+            "title": "Planet of Lana II – Nintendo Switch 2 Edition",
+            "releaseDate": "05/03/2026",
+            "developers": [],
+            "publishers": ["Thunderful"],
+            "size": 12348030976,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Planet-of-Lana-II-Nintendo-Switch-2-Edition-3043028.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "plants-vs-zombies-replanted",
+            "title": "Plants vs. Zombies: Replanted",
+            "releaseDate": "23/10/2025",
+            "developers": [],
+            "publishers": ["Electronic Arts"],
+            "size": 3435973837,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Plants-vs-Zombies-Replanted-2880385.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "pokemon-legends-z-a-nintendo-switch-2-edition",
+            "title": "Pokémon Legends: Z-A – Nintendo Switch 2 Edition",
+            "releaseDate": "16/10/2025",
+            "developers": ["Game Freak"],
+            "publishers": ["Nintendo", "The Pokémon Company"],
+            "size": 12094275584,
+            "localizedTitles": {
+                "fr": "Légendes Pokémon : Z-A – Nintendo Switch 2 Edition"
+            },
+            "gameCodes": { "jp": "LN-ALZLA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Legendes-Pokemon-Z-A-Nintendo-Switch-2-Edition-2827849.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "pokemon-legends-z-a-nintendo-switch-2-edition-plus-mega-dimension",
+            "title": "Pokémon Legends: Z-A – Nintendo Switch 2 Edition + Mega Dimension",
+            "releaseDate": "29/10/2026",
+            "developers": ["Game Freak"],
+            "publishers": ["Nintendo", "The Pokémon Company"],
+            "size": null,
+            "localizedTitles": {
+                "fr": "Légendes Pokémon : Z-A – Nintendo Switch 2 Edition + Méga-Dimension"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "pokemon-pokopia",
+            "title": "Pokémon Pokopia",
+            "releaseDate": "05/03/2026",
+            "developers": ["Koei Tecmo"],
+            "publishers": ["Nintendo", "The Pokémon Company"],
+            "size": 7351566336,
+            "gameCodes": { "jp": "LP-AAB5A" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Pokemon-Pokopia-2915161.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "pokemon-waves",
+            "title": "Pokémon Waves",
+            "releaseDate": "2027",
+            "developers": ["Game Freak"],
+            "publishers": ["Nintendo"],
+            "size": null,
+            "localizedTitles": {
+                "fr": "Pokémon Vagues"
+            },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Pokemon-Vagues-3039100.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "pokemon-winds",
+            "title": "Pokémon Winds",
+            "releaseDate": "2027",
+            "developers": ["Game Freak"],
+            "publishers": ["Nintendo"],
+            "size": null,
+            "localizedTitles": {
+                "fr": "Pokémon Vents"
+            },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Pokemon-Vents-3039085.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "police-simulator-patrol-officers",
+            "title": "Police Simulator: Patrol Officers",
+            "releaseDate": "04/06/2026",
+            "developers": [],
+            "publishers": ["astragon"],
+            "size": 6227702579,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Police-Simulator-Patrol-Officers-3074995.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "pool-room-billiard",
+            "title": "Pool Room Billiard",
+            "releaseDate": "22/01/2026",
+            "developers": [],
+            "publishers": ["D3 Publisher"],
+            "size": 918552576,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/POOL-ROOM-BILLIARD-3009687.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "possessor-s",
+            "title": "Possessor(s)",
+            "releaseDate": "29/04/2026",
+            "developers": [],
+            "publishers": ["Devolver Digital"],
+            "size": 2362232013,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Possessor-s--3091262.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "powerwash-simulator-2",
+            "title": "PowerWash Simulator 2",
+            "releaseDate": "23/10/2025",
+            "developers": ["FuturLab"],
+            "publishers": ["FuturLab"],
+            "size": 13743895347,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/PowerWash-Simulator-2-2937931.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "pragmata",
+            "title": "Pragmata",
+            "releaseDate": "17/04/2026",
+            "developers": ["Capcom"],
+            "publishers": ["Capcom"],
+            "size": 14204010496,
+            "gameCodes": { "jp": "LP-AA5PA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/PRAGMATA-2987033.html"
+            },
+            "gameTypes": ["gameKeyCard"],
+            "regionalEditions": {
+                "jp": { "releaseDate": "24/04/2026" }
+            }
+        },
+        {
+            "id": "prinny-party-going-overboard-nintendo-switch-2-edition",
+            "title": "Prinny Party: Going Overboard! – Nintendo Switch 2 Edition",
+            "releaseDate": "11/11/2026",
+            "developers": [],
+            "publishers": ["NIS America"],
+            "size": 1395864371,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Prinny-Party-Going-Overboard-Nintendo-Switch-2-Edition-3240730.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "pritto-prisoner-nintendo-switch-2-edition",
+            "title": "Pritto Prisoner – Nintendo Switch 2 Edition",
+            "releaseDate": "25/12/2025",
+            "developers": [],
+            "publishers": ["PinCool"],
+            "size": 1040187392,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/PRITTO-PRISONER-Nintendo-Switch-2-Edition-2984352.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "professor-layton-and-the-new-world-of-steam",
+            "title": "Professor Layton and the New World of Steam",
+            "releaseDate": "09/12/2026",
+            "developers": ["Level-5"],
+            "publishers": ["Level-5"],
+            "size": 13529146982,
+            "sizeApproximate": true,
+            "localizedTitles": {
+                "fr": "Professeur Layton et le Nouveau Monde à vapeur"
+            },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Professeur-Layton-et-le-Nouveau-Monde-a-vapeur-3246037.html"
+            },
+            "gameTypes": ["digital"],
+            "regionalEditions": {
+                "jp": { "gameTypes": ["gameKeyCard"], "releaseDate": "10/12/2026" }
+            }
+        },
+        {
+            "id": "psyvariar-3-nintendo-switch-2-edition",
+            "title": "Psyvariar 3 – Nintendo Switch 2 Edition",
+            "releaseDate": "21/05/2026",
+            "developers": ["Red Art Studios"],
+            "publishers": ["Success", "Red Art Games"],
+            "size": 4527751168,
+            "gameCodes": { "jp": "LN-ABPCA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Psyvariar-3-Nintendo-Switch-2-Edition-3104817.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "punyan",
+            "title": "Punyan",
+            "releaseDate": "20/11/2025",
+            "developers": [],
+            "publishers": ["G-Mode"],
+            "size": 163577856,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/PUNYAN-for-Nintendo-Switch-2-2970103.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "puyo-puyo-tetris-2s",
+            "title": "Puyo Puyo Tetris 2S",
+            "releaseDate": "05/06/2025",
+            "developers": ["Sega"],
+            "publishers": ["Sega"],
+            "size": 3631218688,
+            "gameCodes": { "jp": "LP-AAGGA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Puyo-Puyo-Tetris-2S-2807727.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        }
+    ]
+}

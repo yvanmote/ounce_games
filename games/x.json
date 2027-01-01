@@ -1,0 +1,89 @@
+{
+    "games": [
+        {
+            "id": "xenoblade-chronicles-2-nintendo-switch-2-edition",
+            "title": "Xenoblade Chronicles 2 – Nintendo Switch 2 Edition",
+            "releaseDate": "30/07/2026",
+            "retailReleaseDate": "01/10/2026",
+            "developers": ["Monolith Soft"],
+            "publishers": ["Nintendo"],
+            "size": 40372692582,
+            "sizeApproximate": true,
+            "gameCodes": { "jp": "LN-ADENA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Xenoblade-Chronicles-2-Nintendo-Switch-2-Edition-3116254.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "xenoblade-chronicles-3-nintendo-switch-2-edition",
+            "title": "Xenoblade Chronicles 3 – Nintendo Switch 2 Edition",
+            "releaseDate": "03/12/2026",
+            "developers": ["Monolith Soft"],
+            "publishers": ["Nintendo"],
+            "size": null,
+            "gameCodes": { "jp": "LN-AZ3HA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Xenoblade-Chronicles-3-Nintendo-Switch-2-Edition-3116255.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "xenoblade-chronicles-definitive-edition-nintendo-switch-2-edition",
+            "title": "Xenoblade Chronicles: Definitive Edition – Nintendo Switch 2 Edition",
+            "releaseDate": "09/06/2026",
+            "retailReleaseDate": "30/07/2026",
+            "developers": ["Monolith Soft"],
+            "publishers": ["Nintendo"],
+            "size": 36185099469,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Xenoblade-Chronicles-Definitive-Edition-Nintendo-Switch-2-Edition-3116045.html"
+            },
+            "gameTypes": ["physical"],
+            "regionalEditions": {
+                "jp": { "releaseDate": "10/06/2026" }
+            }
+        },
+        {
+            "id": "xenoblade-chronicles-x-definitive-edition-nintendo-switch-2-edition",
+            "title": "Xenoblade Chronicles X: Definitive Edition – Nintendo Switch 2 Edition",
+            "releaseDate": "19/02/2026",
+            "retailReleaseDate": "16/04/2026",
+            "developers": ["Monolith Soft"],
+            "publishers": ["Nintendo"],
+            "size": 14495514624,
+            "sizeApproximate": true,
+            "gameCodes": { "jp": "LN-BAS6A" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Xenoblade-Chronicles-X-Definitive-Edition-Nintendo-Switch-2-Edition-3026104.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "xenoblade-genesis",
+            "title": "Xenoblade Genesis",
+            "releaseDate": "2027",
+            "developers": ["Monolith Soft"],
+            "publishers": ["Nintendo"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Xenoblade-Genesis-3116253.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "xenotilt-hostile-pinball-action",
+            "title": "Xenotilt: Hostile Pinball Action",
+            "releaseDate": "16/07/2026",
+            "developers": ["Flarb"],
+            "publishers": ["Flarb"],
+            "size": 2040109466,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/XENOTILT-HOSTILE-PINBALL-ACTION-3140915.html"
+            },
+            "gameTypes": ["digital"]
+        }
+    ]
+}

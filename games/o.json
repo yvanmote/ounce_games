@@ -1,0 +1,331 @@
+{
+    "games": [
+        {
+            "id": "obakeidoro-2-chase-and-seek",
+            "title": "Obakeidoro 2: Chase & Seek",
+            "releaseDate": "06/08/2026",
+            "developers": [],
+            "publishers": ["Free Style"],
+            "size": 2576980378,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/OBAKEIDORO-2-Chase-Seek-3141644.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "observer-system-redux",
+            "title": "Observer: System Redux",
+            "releaseDate": "18/06/2026",
+            "developers": ["Bloober Team"],
+            "publishers": ["Bloober Team"],
+            "size": 7516192768,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Observer-System-Redux-3110802.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "observer-system-redux-limited-edition",
+            "title": "Observer: System Redux – Limited Edition",
+            "releaseDate": "18/06/2026",
+            "retailReleaseDate": "30/10/2026",
+            "developers": ["Bloober Team"],
+            "publishers": ["Bloober Team", "Meridiem Games"],
+            "size": 7516192768,
+            "sizeApproximate": true,
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "octopath-traveler",
+            "title": "Octopath Traveler",
+            "releaseDate": "01/10/2026",
+            "developers": ["Acquire"],
+            "publishers": ["Square Enix"],
+            "size": 3299868672,
+            "gameCodes": { "jp": "LP-ABG9A" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Octopath-Traveler--3139372.html"
+            },
+            "gameTypes": ["gameKeyCard"],
+            "regionalEditions": {
+                "jp": { "releaseDate": "13/07/2026" }
+            }
+        },
+        {
+            "id": "octopath-traveler-0",
+            "title": "Octopath Traveler 0",
+            "releaseDate": "04/12/2025",
+            "developers": ["Square Enix", "DokiDoki Grooveworks"],
+            "publishers": ["Square Enix"],
+            "size": 5534384128,
+            "gameCodes": { "jp": "LP-AAW2A" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/OCTOPATH-TRAVELER-0-2914713.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "octopath-traveler-ii",
+            "title": "Octopath Traveler II",
+            "releaseDate": "01/10/2026",
+            "developers": ["Acquire"],
+            "publishers": ["Square Enix"],
+            "size": 7033847808,
+            "gameCodes": { "jp": "LP-ABHAA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/OCTOPATH-TRAVELER-II-3139249.html"
+            },
+            "gameTypes": ["gameKeyCard"],
+            "regionalEditions": {
+                "jp": { "releaseDate": "13/07/2026" }
+            }
+        },
+        {
+            "id": "octopath-traveler-plus-octopath-traveler-ii-bundle",
+            "title": "Octopath Traveler + Octopath Traveler II Bundle",
+            "releaseDate": "01/10/2026",
+            "developers": [],
+            "publishers": ["Square Enix"],
+            "size": null,
+            "localizedTitles": {
+                "fr": "Pack Octopath Traveler + Octopath Traveler II"
+            },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Pack-OCTOPATH-TRAVELER-OCTOPATH-TRAVELER-II-3135142.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "old-coin-pusher-gaiden",
+            "title": "Old Coin Pusher Gaiden",
+            "releaseDate": "13/08/2026",
+            "developers": [],
+            "publishers": ["STP Works"],
+            "size": 1073741824,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Old-Coin-Pusher-Gaiden-3146782.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "once-upon-a-katamari",
+            "title": "Once Upon a Katamari",
+            "releaseDate": "08/10/2026",
+            "developers": [],
+            "publishers": ["Bandai Namco Entertainment"],
+            "size": 4509715661,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Once-Upon-A-KATAMARI-3216673.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "one-military-camp",
+            "title": "One Military Camp",
+            "releaseDate": "28/05/2026",
+            "developers": [],
+            "publishers": ["Abylight"],
+            "size": 2899102925,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/One-Military-Camp-3100825.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "one-move-away",
+            "title": "One Move Away",
+            "releaseDate": "28/05/2026",
+            "developers": [],
+            "publishers": ["Playstack"],
+            "size": 3435973837,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/One-Move-Away-3110084.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "one-piece-grand-gourmet",
+            "title": "One Piece: Grand Gourmet",
+            "releaseDate": "23/10/2026",
+            "developers": ["Kairosoft"],
+            "publishers": ["Bandai Namco Entertainment"],
+            "size": 305135616,
+            "sizeApproximate": true,
+            "gameCodes": { "jp": "LP-ABK6A" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/ONE-PIECE-Grand-Gourmet-3110869.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "one-piece-pirate-warriors-4-nintendo-switch-2-edition",
+            "title": "One Piece: Pirate Warriors 4 – Nintendo Switch 2 Edition",
+            "releaseDate": "21/11/2025",
+            "developers": [],
+            "publishers": ["Bandai Namco Entertainment"],
+            "size": 55727200666,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/ONE-PIECE-PIRATE-WARRIORS-4-Nintendo-Switch-2-Edition-2970486.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "one-turn-kill",
+            "title": "One Turn Kill",
+            "releaseDate": "28/10/2026",
+            "developers": [],
+            "publishers": ["Waku Waku Games"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/One-Turn-Kill-3230449.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "onimusha-way-of-the-sword",
+            "title": "Onimusha: Way of the Sword",
+            "releaseDate": "04/09/2026",
+            "developers": ["Capcom"],
+            "publishers": ["Capcom"],
+            "size": 34316746752,
+            "gameCodes": { "jp": "LP-ABNMA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Onimusha-Way-of-the-Sword-3109216.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "opus-prism-peak",
+            "title": "OPUS: Prism Peak",
+            "releaseDate": "16/04/2026",
+            "developers": [],
+            "publishers": ["Shueisha Games"],
+            "size": 8053063680,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/OPUS-Prism-Peak-3074982.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "orbitals",
+            "title": "Orbitals",
+            "releaseDate": "03/09/2026",
+            "developers": ["Shapefarm"],
+            "publishers": ["Kepler Interactive"],
+            "size": 14438891520,
+            "gameCodes": { "jp": "LB-AAYYA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Orbitals-3017490.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "order-of-the-sinking-star",
+            "title": "Order of the Sinking Star",
+            "releaseDate": "08/10/2026",
+            "retailReleaseDate": "31/03/2027",
+            "developers": [],
+            "publishers": ["Arc Games", "PM Studios"],
+            "size": 14817637171,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Order-of-the-Sinking-Star-3184538.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "order-up",
+            "title": "Order Up!!",
+            "releaseDate": "2026",
+            "developers": ["SuperVillain Studios"],
+            "publishers": ["Nicalis"],
+            "size": null,
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "outbound",
+            "title": "Outbound",
+            "releaseDate": "14/05/2026",
+            "developers": ["Silver Lining Interactive"],
+            "publishers": ["Square Glade Games"],
+            "size": 3326083072,
+            "gameCodes": { "jp": "LB-AA6LB" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Outbound-3037837.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "outlaws-plus-handful-of-missions-remaster-nintendo-switch-2-edition",
+            "title": "Outlaws + Handful of Missions: Remaster – Nintendo Switch 2 Edition",
+            "releaseDate": "16/07/2026",
+            "developers": [],
+            "publishers": ["Atari"],
+            "size": 8589934592,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-a-telecharger-sur-Nintendo-Switch/Outlaws-Handful-of-Missions-Remaster-Nintendo-Switch-2-Edition-3139255.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "ova-magica",
+            "title": "Ova Magica",
+            "releaseDate": "10/11/2026",
+            "developers": [],
+            "publishers": ["Top Hat Studios"],
+            "size": 3865470566,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/OVA-MAGICA-3235031.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "overcooked-2-nintendo-switch-2-edition",
+            "title": "Overcooked! 2 – Nintendo Switch 2 Edition",
+            "releaseDate": "06/11/2025",
+            "developers": [],
+            "publishers": ["Team17"],
+            "size": 6657199309,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Overcooked-2-Nintendo-Switch-2-Edition-2957316.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "overrogue-nintendo-switch-2-edition",
+            "title": "Overrogue – Nintendo Switch 2 Edition",
+            "releaseDate": "15/01/2026",
+            "developers": ["Kemco"],
+            "publishers": ["Kemco"],
+            "size": 494927872,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Overrogue-Nintendo-Switch-2-Edition-2999773.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "overwatch-2",
+            "title": "Overwatch 2",
+            "releaseDate": "14/04/2026",
+            "developers": ["Blizzard Entertainment"],
+            "publishers": ["Blizzard Entertainment"],
+            "size": 41447063552,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Overwatch--3072425.html"
+            },
+            "gameTypes": ["digital"]
+        }
+    ]
+}

@@ -1,0 +1,114 @@
+{
+    "games": [
+        {
+            "id": "valheim",
+            "title": "Valheim",
+            "releaseDate": "09/09/2026",
+            "developers": ["Iron Gate"],
+            "publishers": ["Coffee Stain"],
+            "size": 4724464026,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Valheim-3017687.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "valkyrie-saga",
+            "title": "Valkyrie Saga",
+            "releaseDate": "30/07/2026",
+            "developers": ["Rawrlab Games"],
+            "publishers": ["Rawrlab Games"],
+            "size": 728760320,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Valkyrie-Saga-3140928.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "vampire-crawlers-the-turbo-wildcard-from-vampire-survivors",
+            "title": "Vampire Crawlers: The Turbo Wildcard from Vampire Survivors",
+            "releaseDate": "21/04/2026",
+            "developers": ["Poncle"],
+            "publishers": ["Poncle"],
+            "size": 1288490189,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Vampire-Crawlers-The-Turbo-Wildcard-from-Vampire-Survivors-3074959.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "village-in-the-shade",
+            "title": "Village in the Shade",
+            "releaseDate": "27/10/2026",
+            "developers": ["Nippon Ichi Software"],
+            "publishers": ["NIS America"],
+            "size": 5846859776,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Village-in-the-Shade-3171181.html"
+            },
+            "gameTypes": ["gameKeyCard"],
+            "regionalEditions": {
+                "jp": { "releaseDate": "30/07/2026" }
+            }
+        },
+        {
+            "id": "village-in-the-shade-deluxe-edition",
+            "title": "Village in the Shade – Deluxe Edition",
+            "releaseDate": "27/10/2026",
+            "developers": ["Nippon Ichi Software"],
+            "publishers": ["NIS America"],
+            "size": 5846859776,
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "villion-code",
+            "title": "Villion: Code",
+            "igdbTitle": "Villion:Code",
+            "releaseDate": "25/06/2026",
+            "developers": ["Compile Heart"],
+            "publishers": ["Compile Heart"],
+            "size": null,
+            "gameCodes": { "jp": "LB-ABESA" },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "viractal-will-you-trust-your-party-nintendo-switch-2-edition",
+            "title": "Viractal: Will You Trust Your Party? — Nintendo Switch 2 Edition",
+            "releaseDate": "01/10/2026",
+            "developers": ["Sting"],
+            "publishers": ["Sting"],
+            "size": 3618635776,
+            "gameCodes": { "jp": "LN-BJ7RA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Viractal-Will-You-Trust-Your-Party-Nintendo-Switch-2-Edition-3201421.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "virtua-fighter-5-r-e-v-o-world-stage",
+            "title": "Virtua Fighter 5 R.E.V.O. World Stage",
+            "releaseDate": "26/03/2026",
+            "developers": ["Ryu Ga Gotoku Studio", "Sega AM2"],
+            "publishers": ["Sega"],
+            "size": 27617394688,
+            "gameCodes": { "eu": "LP-ABYFA", "jp": "LP-AA4AA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Virtua-Fighter-5-R-E-V-O-World-Stage-3017179.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "virtua-fighter-5-r-e-v-o-world-stage-30th-anniversary-edition",
+            "title": "Virtua Fighter 5 R.E.V.O. World Stage – 30th Anniversary Edition",
+            "releaseDate": "26/03/2026",
+            "developers": ["Ryu Ga Gotoku Studio", "Sega AM2"],
+            "publishers": ["Sega"],
+            "size": 27617394688,
+            "gameCodes": { "eu": "LP-ABYFA" },
+            "gameTypes": ["gameKeyCard"]
+        }
+    ]
+}

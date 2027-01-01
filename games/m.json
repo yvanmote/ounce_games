@@ -1,0 +1,805 @@
+{
+    "games": [
+        {
+            "id": "madden-nfl-26",
+            "title": "Madden NFL 26",
+            "releaseDate": "14/08/2025",
+            "developers": ["EA Orlando"],
+            "publishers": ["EA Sports"],
+            "size": 61922607104,
+            "gameCodes": { "jp": "LP-AACNA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/EA-SPORTS-Madden-NFL-26-2807738.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "madden-nfl-27",
+            "title": "Madden NFL 27",
+            "releaseDate": "13/08/2026",
+            "developers": ["EA Orlando"],
+            "publishers": ["EA Sports"],
+            "size": 53579717018,
+            "sizeApproximate": true,
+            "gameCodes": { "jp": "LP-ABCQA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/EA-SPORTS-Madden-NFL-27-3092727.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "maestro",
+            "title": "Maestro",
+            "releaseDate": "17/09/2026",
+            "developers": [],
+            "publishers": ["Suncrest Games"],
+            "size": 4187593114,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Maestro-3174818.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "majogami",
+            "title": "Majogami",
+            "releaseDate": "30/10/2025",
+            "developers": ["Inti Creates"],
+            "publishers": ["Inti Creates"],
+            "size": 5156896768,
+            "gameCodes": { "jp": "LB-AAWZA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Majogami-2923570.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "mamon-king-for-nintendo-switch-2",
+            "title": "Mamon King for Nintendo Switch 2",
+            "releaseDate": "08/10/2026",
+            "developers": [],
+            "publishers": ["LiTMUS"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Mamon-King-For-Nintendo-Switch-2-3213009.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "manairons-nintendo-switch-2-edition",
+            "title": "Manairons – Nintendo Switch 2 Edition",
+            "releaseDate": "27/10/2026",
+            "developers": [],
+            "publishers": ["JanduSoft"],
+            "size": 6871947674,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Manairons-Nintendo-Switch-2-Edition-3229405.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "mario-kart-world",
+            "title": "Mario Kart World",
+            "releaseDate": "05/06/2025",
+            "developers": ["Nintendo EPD"],
+            "publishers": ["Nintendo"],
+            "size": 23845666816,
+            "gameCodes": { "jp": "LB-AAAAA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Mario-Kart-World-2790000.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "mario-tennis-fever",
+            "title": "Mario Tennis Fever",
+            "releaseDate": "12/02/2026",
+            "developers": ["Camelot Software Planning"],
+            "publishers": ["Nintendo"],
+            "size": 8286896128,
+            "gameCodes": { "jp": "LB-AAAEA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Mario-Tennis-Fever-2915160.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "marupoyo-the-round-chicks-adventure",
+            "title": "Marupoyo: The Round Chick's Adventure",
+            "releaseDate": "26/11/2026",
+            "developers": ["Casual Brothers"],
+            "publishers": ["Casual Brothers"],
+            "size": 656408576,
+            "sizeApproximate": true,
+            "localizedTitles": {
+                "fr": "Marupoyo : L'aventure du poussin tout rond"
+            },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Marupoyo-L-aventure-du-poussin-tout-rond-3150492.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "marvel-cosmic-invasion",
+            "title": "Marvel Cosmic Invasion",
+            "releaseDate": "01/12/2025",
+            "retailReleaseDate": "17/04/2026",
+            "developers": ["Tribute Games"],
+            "publishers": ["Dotemu"],
+            "size": 770703360,
+            "gameCodes": { "jp": "LB-AAVEB" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/MARVEL-Cosmic-Invasion-2945386.html"
+            },
+            "gameTypes": ["physical"],
+            "regionalEditions": {
+                "jp": { "releaseDate": "02/12/2025", "retailReleaseDate": "26/03/2026" }
+            }
+        },
+        {
+            "id": "marvel-cosmic-invasion-deluxe-edition",
+            "title": "Marvel Cosmic Invasion – Deluxe Edition",
+            "releaseDate": "01/12/2025",
+            "retailReleaseDate": "17/04/2026",
+            "developers": ["Tribute Games"],
+            "publishers": ["Dotemu"],
+            "size": 770703360,
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "marvel-rivals",
+            "title": "Marvel Rivals",
+            "releaseDate": null,
+            "developers": ["NetEase Games"],
+            "publishers": ["NetEase Games"],
+            "size": null,
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "marvels-guardians-of-the-galaxy-encore-edition",
+            "title": "Marvel's Guardians of the Galaxy: Encore Edition",
+            "releaseDate": "05/11/2026",
+            "developers": ["Eidos-Montréal"],
+            "publishers": ["CDE Entertainment"],
+            "size": 48361373696,
+            "sizeApproximate": true,
+            "gameCodes": { "jp": "LP-AA2TA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Marvel-s-Guardians-of-the-Galaxy-Encore-Edition-3183805.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "meccha-chameleon",
+            "title": "Meccha Chameleon",
+            "releaseDate": "09/09/2026",
+            "developers": [],
+            "publishers": ["Lemorion"],
+            "size": 3221225472,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Meccha-Chameleon-3183499.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "mega-man-dual-override",
+            "title": "Mega Man: Dual Override",
+            "releaseDate": "23/04/2027",
+            "developers": ["Capcom"],
+            "publishers": ["Capcom"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Mega-Man-Dual-Override-3269152.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "mega-man-dual-override-deluxe-edition",
+            "title": "Mega Man: Dual Override – Deluxe Edition",
+            "releaseDate": "23/04/2027",
+            "developers": ["Capcom"],
+            "publishers": ["Capcom"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Mega-Man-Dual-Override-Deluxe-Edition-3271033.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "memory-of-memorie-a-chill-story-nintendo-switch-2-edition",
+            "title": "Memory of Memorie: A Chill Story – Nintendo Switch 2 Edition",
+            "releaseDate": "23/07/2026",
+            "developers": ["BeXide"],
+            "publishers": ["BeXide"],
+            "size": 698351616,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Memory-of-Memorie-A-Chill-Story-Nintendo-Switch-2-Edition-3136648.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "metal-gear-solid-4-guns-of-the-patriots-master-collection-version",
+            "title": "Metal Gear Solid 4: Guns of the Patriots – Master Collection Version",
+            "releaseDate": "27/08/2026",
+            "developers": [],
+            "publishers": ["Konami"],
+            "size": 25555055411,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/METAL-GEAR-SOLID-4-Guns-of-the-Patriots-Master-Collection-Version-3027161.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "metal-gear-solid-master-collection-vol-2",
+            "title": "Metal Gear Solid: Master Collection Vol. 2",
+            "releaseDate": "27/08/2026",
+            "developers": ["Konami"],
+            "publishers": ["Konami"],
+            "size": 23514945946,
+            "sizeApproximate": true,
+            "gameCodes": { "eu": "LP-ABWQA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/METAL-GEAR-SOLID-MASTER-COLLECTION-Vol-2-3027918.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "metal-gear-solid-peace-walker-master-collection-version",
+            "title": "Metal Gear Solid: Peace Walker – Master Collection Version",
+            "releaseDate": "27/08/2026",
+            "developers": [],
+            "publishers": ["Konami"],
+            "size": 16428249907,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/METAL-GEAR-SOLID-Peace-Walker-Master-Collection-Version-3027159.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "metaphor-refantazio",
+            "title": "Metaphor: ReFantazio",
+            "releaseDate": "12/11/2026",
+            "developers": ["Studio Zero"],
+            "publishers": ["Sega"],
+            "size": 66646441984,
+            "sizeApproximate": true,
+            "gameCodes": { "jp": "LP-ABC2A" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Metaphor-ReFantazio-3185680.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "metaphor-refantazio-steelbook-edition",
+            "title": "Metaphor: ReFantazio – Steelbook Edition",
+            "releaseDate": "12/11/2026",
+            "developers": ["Studio Zero"],
+            "publishers": ["Sega"],
+            "size": 66646441984,
+            "sizeApproximate": true,
+            "gameCodes": { "jp": "LP-ABC2A" },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "metroid-prime-4-beyond-nintendo-switch-2-edition",
+            "title": "Metroid Prime 4: Beyond – Nintendo Switch 2 Edition",
+            "releaseDate": "04/12/2025",
+            "developers": ["Retro Studios"],
+            "publishers": ["Nintendo"],
+            "size": 29696720896,
+            "gameCodes": { "jp": "LB-BGW5A" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Metroid-Prime-4-Beyond-Nintendo-Switch-2-Edition-2790001.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "metroid-ravenous",
+            "title": "Metroid Ravenous",
+            "releaseDate": "28/01/2027",
+            "developers": ["MercurySteam", "Nintendo EPD"],
+            "publishers": ["Nintendo"],
+            "size": 21689794560,
+            "sizeApproximate": true,
+            "gameCodes": { "jp": "LB-ABVTA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Metroid-Ravenous-3188729.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "mewgenics",
+            "title": "Mewgenics",
+            "releaseDate": "08/09/2026",
+            "developers": ["Edmund McMillen", "Tyler Glaiel"],
+            "publishers": ["Nicalis"],
+            "size": 6692012032,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Mewgenics-3181504.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "middle-earth-shadow-bundle",
+            "title": "Middle-earth: Shadow Bundle",
+            "releaseDate": "30/09/2026",
+            "developers": [],
+            "publishers": ["Aspyr"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Middle-earth-Shadow-Bundle-3205382.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "middle-earth-shadow-of-mordor-game-of-the-year-edition",
+            "title": "Middle-earth: Shadow of Mordor Game of the Year Edition",
+            "releaseDate": "30/09/2026",
+            "developers": [],
+            "publishers": ["Aspyr"],
+            "size": 59377922867,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Middle-earth-Shadow-of-Mordor-Game-of-the-Year-Edition-3205907.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "middle-earth-shadow-of-war-definitive-edition",
+            "title": "Middle-earth: Shadow of War: Definitive Edition",
+            "releaseDate": "30/09/2026",
+            "developers": [],
+            "publishers": ["Aspyr"],
+            "size": 80638010982,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Middle-earth-Shadow-of-War-Definitive-Edition-3205919.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "mina-the-hollower-nintendo-switch-2-edition",
+            "title": "Mina the Hollower – Nintendo Switch 2 Edition",
+            "releaseDate": "29/05/2026",
+            "developers": ["Yacht Club Games"],
+            "publishers": ["Yacht Club Games"],
+            "size": 942669824,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Mina-the-Hollower-Nintendo-Switch-2-Edition-3106244.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "minami-lane-nintendo-switch-2-edition",
+            "title": "Minami Lane – Nintendo Switch 2 Edition",
+            "releaseDate": "05/12/2026",
+            "developers": ["Doot", "Blibloop"],
+            "publishers": ["Seaven Studio"],
+            "size": 966787072,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Minami-Lane-Nintendo-Switch-2-Edition-3261281.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "mind-diver",
+            "title": "Mind Diver",
+            "releaseDate": "27/08/2026",
+            "developers": [],
+            "publishers": ["Playism"],
+            "size": 6442450944,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Mind-Diver-3182322.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "minecraft-dungeons-ii",
+            "title": "Minecraft Dungeons II",
+            "releaseDate": "29/09/2026",
+            "developers": ["Mojang Studios"],
+            "publishers": ["Xbox Game Studios"],
+            "size": 6495928320,
+            "gameCodes": { "eu": "LP-ABGVA", "jp": "LP-ABGVA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Minecraft-Dungeons-II-3056370.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "minecraft-dungeons-ii-deluxe-edition",
+            "title": "Minecraft Dungeons II – Deluxe Edition",
+            "releaseDate": "29/09/2026",
+            "developers": ["Mojang Studios"],
+            "publishers": ["Xbox Game Studios"],
+            "size": 6495928320,
+            "gameCodes": { "eu": "LP-ABGVA", "jp": "LP-ABGVA" },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "minecraft-for-nintendo-switch-2",
+            "title": "Minecraft for Nintendo Switch 2",
+            "releaseDate": "27/10/2026",
+            "developers": ["Mojang Studios"],
+            "publishers": ["Mojang Studios"],
+            "size": 1610612736,
+            "sizeApproximate": true,
+            "gameCodes": { "jp": "LP-ABZVA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Minecraft-3212505.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "minishoot-adventures-nintendo-switch-2-edition",
+            "title": "Minishoot' Adventures: Nintendo Switch 2 Edition",
+            "releaseDate": "03/03/2026",
+            "developers": ["SoulGame Studio"],
+            "publishers": ["Seaven Studio"],
+            "size": 1620049920,
+            "gameCodes": { "jp": "LN-BKP5A" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Minishoot-Adventures-Nintendo-Switch-2-Edition-3037912.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "mio-memories-in-orbit",
+            "title": "MIO: Memories in Orbit",
+            "releaseDate": "20/01/2026",
+            "developers": ["Douze Dixièmes"],
+            "publishers": ["Focus Entertainment"],
+            "size": 4677697536,
+            "gameCodes": { "jp": "LB-AA8DA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/MIO-Memories-in-Orbit-2993758.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "mio-memories-in-orbit-collectors-edition",
+            "title": "MIO: Memories in Orbit – Collector's Edition",
+            "releaseDate": "2027",
+            "developers": ["Douze Dixièmes"],
+            "publishers": ["Focus Entertainment", "Pix'n Love"],
+            "size": 4677697536,
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "mixtape",
+            "title": "Mixtape",
+            "releaseDate": "07/05/2026",
+            "developers": [],
+            "publishers": ["Annapurna Interactive"],
+            "size": 11059540787,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Mixtape-3074957.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "model-debut3-nicola",
+            "title": "Model Debut3 #nicola",
+            "releaseDate": "14/10/2026",
+            "developers": [],
+            "publishers": ["FuRyu"],
+            "size": 2899102925,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/MODEL-Debut3-nicola-3221601.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "model-debut4",
+            "title": "Model Debut4",
+            "releaseDate": "26/08/2026",
+            "developers": [],
+            "publishers": ["FuRyu"],
+            "size": 4294967296,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Model-Debut4-3182224.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "momento-a-cozy-room-decorator",
+            "title": "Momento: A Cozy Room Decorator",
+            "releaseDate": "30/06/2026",
+            "retailReleaseDate": "17/07/2026",
+            "developers": [],
+            "publishers": ["Silver Lining Interactive"],
+            "size": 1073741824,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Momento-3115296.html"
+            },
+            "gameTypes": ["physical"],
+            "regionalEditions": {
+                "jp": { "releaseDate": "02/07/2026" }
+            }
+        },
+        {
+            "id": "momotaro-dentetsu-2-anata-no-machi-mo-kitto-aru-nintendo-switch-2-edition",
+            "title": "Momotaro Dentetsu 2: Anata no Machi mo Kitto Aru – Nintendo Switch 2 Edition",
+            "releaseDate": "13/11/2025",
+            "developers": ["Konami"],
+            "publishers": ["Konami"],
+            "size": null,
+            "gameCodes": { "jp": "LN-A8KRA" },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "monopoly-star-wars-heroes-vs-villains",
+            "title": "Monopoly: Star Wars Heroes vs. Villains",
+            "releaseDate": "30/06/2026",
+            "developers": ["Ubisoft"],
+            "publishers": ["Ubisoft"],
+            "size": 3406823424,
+            "gameCodes": { "jp": "LP-ABGTA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Monopoly-Star-Wars-Heroes-vs-Villains-3091256.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "monster-hunter-stories-3-twisted-reflection",
+            "title": "Monster Hunter Stories 3: Twisted Reflection",
+            "releaseDate": "13/03/2026",
+            "developers": ["Capcom"],
+            "publishers": ["Capcom"],
+            "size": 29756489728,
+            "gameCodes": { "jp": "LP-AAWXA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Monster-Hunter-Stories-3-Twisted-Reflection-2951637.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "monster-hunter-wilds",
+            "title": "Monster Hunter Wilds",
+            "releaseDate": "04/12/2026",
+            "developers": ["Capcom"],
+            "publishers": ["Capcom"],
+            "size": 41943040000,
+            "sizeApproximate": true,
+            "gameCodes": { "jp": "LP-AA6YA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Monster-Hunter-Wilds-3183709.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "montabi",
+            "title": "Montabi",
+            "releaseDate": "06/08/2026",
+            "developers": [],
+            "publishers": ["Akupara Games"],
+            "size": 1717986918,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Montabi-3137768.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "moomin-midsummer-madness",
+            "title": "Moomin: Midsummer Madness",
+            "releaseDate": "12/11/2026",
+            "developers": [],
+            "publishers": ["Shochiku"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Moomin-Midsummer-Madness-3216822.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "moomintroll-winters-warmth-nintendo-switch-2-edition",
+            "title": "Moomintroll: Winter's Warmth – Nintendo Switch 2 Edition",
+            "releaseDate": "18/09/2026",
+            "developers": [],
+            "publishers": ["Hyper Games"],
+            "size": 1825361101,
+            "sizeApproximate": true,
+            "localizedTitles": {
+                "fr": "Moomintroll : La Chaleur de l'hiver – Nintendo Switch 2 Edition"
+            },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Moomintroll-La-Chaleur-de-l-hiver-Nintendo-Switch-2-Edition-3196614.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "moonlight-peaks-nintendo-switch-2-edition",
+            "title": "Moonlight Peaks – Nintendo Switch 2 Edition",
+            "releaseDate": "07/07/2026",
+            "developers": ["Little Chicken"],
+            "publishers": ["Marvelous"],
+            "size": 5681184768,
+            "gameCodes": { "jp": "LN-BSV8C" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Moonlight-Peaks-Nintendo-Switch-2-Edition-3115563.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "moonlighter-moonlighter-2-the-endless-vault",
+            "title": "Moonlighter + Moonlighter 2: The Endless Vault",
+            "releaseDate": "21/12/2026",
+            "developers": ["Digital Sun"],
+            "publishers": ["11 bit studios"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Moonlighter-Moonlighter-2-The-Endless-Vault-3277841.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "moonlighter-2-the-endless-vault",
+            "title": "Moonlighter 2: The Endless Vault",
+            "releaseDate": "02/09/2026",
+            "retailReleaseDate": "13/11/2026",
+            "developers": ["Digital Sun"],
+            "publishers": ["11 bit studios"],
+            "size": 11811160064,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Moonlighter-2-The-Endless-Vault-3155792.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "moros-protocol",
+            "title": "Moros Protocol",
+            "releaseDate": "01/10/2026",
+            "developers": [],
+            "publishers": ["Super Rare Games"],
+            "size": 2147483648,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Moros-Protocol-3185994.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "mortal-kombat-legacy-kollection",
+            "title": "Mortal Kombat: Legacy Kollection",
+            "releaseDate": "30/10/2025",
+            "retailReleaseDate": "12/12/2025",
+            "developers": ["Digital Eclipse"],
+            "publishers": ["Atari"],
+            "size": 13850640384,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Mortal-Kombat-Legacy-Kollection-2925743.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "mortal-kombat-legacy-kollection-deluxe-edition",
+            "title": "Mortal Kombat: Legacy Kollection – Deluxe Edition",
+            "releaseDate": "30/10/2025",
+            "retailReleaseDate": "12/12/2025",
+            "developers": ["Digital Eclipse"],
+            "publishers": ["Atari"],
+            "size": 13850640384,
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "mortal-kombat-legacy-kollection-kollectors-edition",
+            "title": "Mortal Kombat: Legacy Kollection – Kollector's Edition",
+            "releaseDate": "30/10/2025",
+            "retailReleaseDate": "2026",
+            "developers": ["Digital Eclipse"],
+            "publishers": ["Atari", "Limited Run Games"],
+            "size": 13850640384,
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "moss-the-forgotten-relic",
+            "title": "Moss: The Forgotten Relic",
+            "releaseDate": "16/07/2026",
+            "developers": ["Polyarc"],
+            "publishers": ["Polyarc"],
+            "size": 11059540787,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Moss-The-Forgotten-Relic-3131570.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "motogp-26",
+            "title": "MotoGP 26",
+            "releaseDate": "29/04/2026",
+            "developers": ["Milestone"],
+            "publishers": ["Milestone"],
+            "size": 21904333210,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/MotoGP-26-3064712.html"
+            },
+            "gameTypes": ["codeInABox"]
+        },
+        {
+            "id": "mouse-p-i-for-hire",
+            "title": "Mouse: P.I. for Hire",
+            "releaseDate": "16/04/2026",
+            "developers": ["Fumi Games"],
+            "publishers": ["PlaySide Studios"],
+            "size": 11421089792,
+            "gameCodes": { "jp": "LB-AA4HA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/MOUSE-P-I-For-Hire-3060226.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "mouse-work",
+            "title": "Mouse Work",
+            "releaseDate": "07/12/2026",
+            "developers": [],
+            "publishers": ["PM Studios"],
+            "size": 1395864371,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Mouse-Work-3239961.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "muramasa-revenant-blades",
+            "title": "Muramasa: Revenant Blades",
+            "releaseDate": "04/02/2027",
+            "developers": ["Vanillaware"],
+            "publishers": ["Marvelous"],
+            "size": null,
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "muramasa-revenant-blades-deluxe-edition",
+            "title": "Muramasa: Revenant Blades – Deluxe Edition",
+            "releaseDate": "04/02/2027",
+            "developers": ["Vanillaware"],
+            "publishers": ["Marvelous"],
+            "size": null,
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "my-friendly-neighborhood",
+            "title": "My Friendly Neighborhood",
+            "releaseDate": "22/10/2026",
+            "developers": [],
+            "publishers": ["DreadXP"],
+            "size": 7945689498,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/My-Friendly-Neighborhood-3226211.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "my-hero-academia-alls-justice",
+            "title": "My Hero Academia: All's Justice",
+            "releaseDate": "03/09/2026",
+            "developers": ["Byking"],
+            "publishers": ["Bandai Namco Entertainment"],
+            "size": 17285775360,
+            "gameCodes": { "jp": "LP-AA9LA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/MY-HERO-ACADEMIA-All-s-Justice-3124951.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        }
+    ]
+}

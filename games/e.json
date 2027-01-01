@@ -1,0 +1,194 @@
+{
+    "games": [
+        {
+            "id": "ea-sports-fc-26",
+            "title": "EA Sports FC 26",
+            "releaseDate": "26/09/2025",
+            "developers": ["EA Vancouver", "EA Romania"],
+            "publishers": ["EA Sports"],
+            "size": 80309387264,
+            "gameCodes": { "jp": "LP-AAJSA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/EA-SPORTS-FC-26-2873781.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "ea-sports-fc-27",
+            "title": "EA Sports FC 27",
+            "releaseDate": "25/09/2026",
+            "developers": ["EA Vancouver", "EA Romania"],
+            "publishers": ["Electronic Arts"],
+            "size": 81114693632,
+            "gameCodes": { "eu": "LP-ABJUA", "jp": "LP-ABJUA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/EA-SPORTS-FC-27-3147060.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "earth-defense-force-5",
+            "title": "Earth Defense Force 5",
+            "releaseDate": "08/10/2026",
+            "developers": [],
+            "publishers": ["D3 Publisher"],
+            "size": 20937965568,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/EARTH-DEFENSE-FORCE5-for-Nintendo-Switch-2-3182771.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "echo-weaver",
+            "title": "Echo Weaver",
+            "releaseDate": "08/10/2026",
+            "developers": [],
+            "publishers": ["Akupara Games"],
+            "size": 1717986918,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Echo-Weaver-3195279.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "efootball-kick-off",
+            "title": "eFootball Kick-Off!",
+            "releaseDate": "03/06/2026",
+            "developers": [],
+            "publishers": ["Konami"],
+            "size": 28561532518,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/eFootball-Kick-Off--3060035.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "elden-ring-tarnished-edition",
+            "title": "Elden Ring: Tarnished Edition",
+            "releaseDate": "28/08/2026",
+            "developers": ["FromSoftware"],
+            "publishers": ["FromSoftware", "Bandai Namco Entertainment"],
+            "size": 44009783296,
+            "gameCodes": { "jp": "LP-AAF6C" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/ELDEN-RING-Tarnished-Edition-2791969.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "enter-the-gungeon-2",
+            "title": "Enter the Gungeon 2",
+            "releaseDate": null,
+            "developers": [],
+            "publishers": ["Devolver Digital"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Enter-the-Gungeon-2-2799387.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "epic-mickey-rebrushed",
+            "title": "Epic Mickey: Rebrushed",
+            "releaseDate": "06/10/2026",
+            "developers": ["Purple Lamp Studios"],
+            "publishers": ["THQ Nordic"],
+            "size": 15325986816,
+            "gameCodes": { "jp": "LP-ABVPB" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Disney-Epic-Mickey-Rebrushed-3169971.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "eriksholm-the-stolen-dream",
+            "title": "Eriksholm: The Stolen Dream",
+            "releaseDate": "03/12/2026",
+            "developers": ["River End Games"],
+            "publishers": ["Nordcurrent"],
+            "size": 12562779341,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Eriksholm-The-Stolen-Dream-3248173.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "escape-the-backrooms",
+            "title": "Escape the Backrooms",
+            "releaseDate": "07/07/2026",
+            "developers": [],
+            "publishers": ["Secret Mode"],
+            "size": 14280766259,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Escape-the-Backrooms-3135534.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "eternal-anima",
+            "title": "Eternal Anima",
+            "releaseDate": "04/03/2027",
+            "developers": ["Marvelous Europe"],
+            "publishers": ["Marvelous"],
+            "size": null,
+            "gameCodes": { "jp": "LB-ABN7A" },
+            "gameTypes": ["gameKeyCard"],
+            "regionalEditions": {
+                "jp": { "gameTypes": ["physical"] }
+            }
+        },
+        {
+            "id": "eternal-anima-limited-edition",
+            "title": "Eternal Anima – Limited Edition",
+            "releaseDate": "04/03/2027",
+            "developers": ["Marvelous Europe"],
+            "publishers": ["Marvelous"],
+            "size": null,
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "everspace-2-galactic-edition",
+            "title": "Everspace 2 – Galactic Edition",
+            "releaseDate": "12/08/2026",
+            "developers": ["Rockfish Games"],
+            "publishers": ["Rockfish Games"],
+            "size": 36936718746,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/EVERSPACE-2-Galactic-Edition-3172817.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "exit-lab-15-rooms",
+            "title": "Exit Lab ~15 Rooms~",
+            "releaseDate": "26/02/2026",
+            "developers": [],
+            "publishers": ["Intense"],
+            "size": 580911104,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Exit-Lab-15-Rooms--3026408.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "exstetra",
+            "title": "Exstetra",
+            "releaseDate": "02/09/2026",
+            "developers": [],
+            "publishers": ["FuRyu"],
+            "size": 6871947674,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/EXSTETRA-3187709.html"
+            },
+            "gameTypes": ["digital"]
+        }
+    ]
+}

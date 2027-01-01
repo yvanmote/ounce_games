@@ -1,0 +1,1246 @@
+{
+    "games": [
+        {
+            "id": "tales-from-toyotoki-arrival-of-the-witch",
+            "title": "Tales from Toyotoki: Arrival of the Witch",
+            "releaseDate": "22/10/2026",
+            "developers": [],
+            "publishers": ["Kemco"],
+            "size": 3221225472,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Tales-from-Toyotoki-Arrival-of-the-Witch-3230723.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "tales-of-arise-beyond-the-dawn-edition",
+            "title": "Tales of Arise – Beyond the Dawn Edition",
+            "releaseDate": "22/05/2026",
+            "developers": ["Bandai Namco Studios"],
+            "publishers": ["Bandai Namco Entertainment"],
+            "size": 57339281408,
+            "gameCodes": { "jp": "LP-ABLWA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Tales-of-ARISE-Beyond-the-Dawn-Edition-3083326.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "tales-of-eternia-remastered",
+            "title": "Tales of Eternia Remastered",
+            "releaseDate": "16/10/2026",
+            "developers": ["Tose"],
+            "publishers": ["Bandai Namco Entertainment"],
+            "size": 7474249728,
+            "sizeApproximate": true,
+            "gameCodes": { "jp": "LP-ABK2A" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Tales-of-Eternia-Remastered-3155275.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "tales-of-the-shire-a-the-lord-of-the-rings-game-nintendo-switch-2-edition",
+            "title": "Tales of the Shire: A The Lord of the Rings Game – Nintendo Switch 2 Edition",
+            "releaseDate": "25/03/2026",
+            "developers": [],
+            "publishers": ["Fictions"],
+            "size": 1610612736,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Tales-of-the-Shire-A-The-Lord-of-The-Rings-Game-Nintendo-Switch-2-Edition-3054164.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "tamagotchi-plaza-nintendo-switch-2-edition",
+            "title": "Tamagotchi Plaza Nintendo Switch 2 Edition",
+            "releaseDate": "26/06/2025",
+            "developers": ["Hyde"],
+            "publishers": ["Bandai Namco Entertainment"],
+            "size": 3232759808,
+            "gameCodes": { "jp": "LN-BB2BA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Tamagotchi-Plaza-Nintendo-Switch-2-Edition-2859097.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "tanuki-pons-summer",
+            "title": "TANUKI: Pon's Summer",
+            "releaseDate": "10/11/2026",
+            "developers": [],
+            "publishers": ["Critical Reflex"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/TANUKI-Pon-s-Summer-3227441.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "tcg-card-shop-simulator",
+            "title": "TCG Card Shop Simulator",
+            "releaseDate": "15/09/2026",
+            "developers": ["OPNeon Games"],
+            "publishers": ["OPNeon Games"],
+            "size": 3972844749,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/TCG-Card-Shop-Simulator-3189652.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "teenage-mutant-ninja-turtles-arcade-wrath-of-the-mutants-ninja-edition",
+            "title": "Teenage Mutant Ninja Turtles Arcade: Wrath of the Mutants – Ninja Edition",
+            "releaseDate": "04/09/2026",
+            "retailReleaseDate": "09/10/2026",
+            "developers": ["Raw Thrills", "Cradle Games"],
+            "publishers": ["Trailmark Games"],
+            "size": 4948230144,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Teenage-Mutant-Ninja-Turtles-Arcade-Wrath-of-The-Mutants-Ninja-Edition-3184205.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "teenage-mutant-ninja-turtles-splintered-fate-nintendo-switch-2-edition",
+            "title": "Teenage Mutant Ninja Turtles: Splintered Fate – Nintendo Switch 2 Edition",
+            "releaseDate": "16/12/2025",
+            "developers": ["Super Evil Megacorp"],
+            "publishers": ["Super Evil Megacorp"],
+            "size": 3242196992,
+            "gameCodes": { "jp": "LN-BHCYA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Teenage-Mutant-Ninja-Turtles-Splintered-Fate-Nintendo-Switch-2-Edition-2990308.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "teenage-mutant-ninja-turtles-splintered-fate-legendary-edition",
+            "title": "Teenage Mutant Ninja Turtles: Splintered Fate – Legendary Edition",
+            "releaseDate": "10/11/2026",
+            "developers": ["Super Evil Megacorp"],
+            "publishers": ["Super Evil Megacorp", "Nighthawk Interactive"],
+            "size": 3242196992,
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "teeto",
+            "title": "Teeto",
+            "releaseDate": "15/07/2026",
+            "developers": [],
+            "publishers": ["Super Rare Games"],
+            "size": 3650722202,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Teeto-3123160.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "terranigma",
+            "title": "Terranigma",
+            "releaseDate": "14/01/2027",
+            "developers": ["Clear River Games"],
+            "publishers": ["Clear River Games"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Terranigma-Nintendo-Switch-2-Edition-3250402.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "terranigma-steelbook-edition",
+            "title": "Terranigma – SteelBook Edition",
+            "releaseDate": "14/01/2027",
+            "developers": ["Clear River Games"],
+            "publishers": ["Clear River Games", "Limited Run Games"],
+            "size": null,
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "terranigma-gaia-edition",
+            "title": "Terranigma – Gaia Edition",
+            "releaseDate": "14/01/2027",
+            "developers": ["Clear River Games"],
+            "publishers": ["Clear River Games", "Limited Run Games"],
+            "size": null,
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "the-adventures-of-elliot-the-millennium-tales",
+            "title": "The Adventures of Elliot: The Millennium Tales",
+            "releaseDate": "18/06/2026",
+            "developers": ["Square Enix"],
+            "publishers": ["Square Enix"],
+            "size": 15595470848,
+            "gameCodes": { "jp": "LP-AAMJA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/The-Adventures-of-Elliot-The-Millennium-Tales-2882226.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "the-agefield-high-rock-the-school-greyhill-incident-double-pack",
+            "title": "The Agefield High: Rock the School & Greyhill Incident Double Pack",
+            "releaseDate": "07/12/2026",
+            "developers": [],
+            "publishers": ["Perpetual Europe"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/The-Agefield-High-Rock-the-School-Greyhill-Incident-Double-Pack-3267440.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "the-alighieri-circle-dantes-bloodline",
+            "title": "The Alighieri Circle: Dante's Bloodline",
+            "releaseDate": "21/12/2026",
+            "developers": [],
+            "publishers": ["Entalto Publishing"],
+            "size": 6871947674,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/The-Alighieri-Circle-Dante-s-Bloodline-3272661.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "the-apothecary-diaries-the-false-imperial-brother",
+            "title": "The Apothecary Diaries: The False Imperial Brother",
+            "releaseDate": "18/03/2027",
+            "developers": [],
+            "publishers": ["Koei Tecmo"],
+            "size": null,
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "the-ascent-ultimate-edition",
+            "title": "The Ascent: Ultimate Edition",
+            "releaseDate": "03/12/2026",
+            "developers": ["Neon Giant"],
+            "publishers": ["Krafton"],
+            "size": 9663676416,
+            "sizeApproximate": true,
+            "localizedTitles": {
+                "fr": "The Ascent – Édition Ultimate"
+            },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/THE-ASCENT-EDITION-ULTIMATE-3194265.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "the-binding-of-isaac-repentance-plus",
+            "title": "The Binding of Isaac: Repentance+",
+            "releaseDate": "19/11/2026",
+            "developers": ["Edmund McMillen"],
+            "publishers": ["Nicalis"],
+            "size": 983564288,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/The-Binding-of-Isaac-Repentance-3198821.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "the-convenience-store",
+            "title": "The Convenience Store",
+            "releaseDate": "24/09/2026",
+            "developers": [],
+            "publishers": ["Regista"],
+            "size": 1610612736,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/The-Convenience-Store-3207653.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "the-crew-motorfest",
+            "title": "The Crew Motorfest",
+            "releaseDate": "08/10/2026",
+            "developers": ["Ubisoft Ivory Tower"],
+            "publishers": ["Ubisoft"],
+            "size": 62854791168,
+            "gameCodes": { "jp": "LP-AA2UA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/The-Crew-Motorfest-3207575.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "the-disney-afternoon-collection",
+            "title": "The Disney Afternoon Collection",
+            "releaseDate": "26/02/2026",
+            "retailReleaseDate": "29/05/2026",
+            "developers": ["Digital Eclipse"],
+            "publishers": ["Atari"],
+            "size": 630194176,
+            "gameCodes": { "jp": "LB-ABFMA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/The-Disney-Afternoon-Collection-3017177.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "the-drifter-nintendo-switch-2-edition",
+            "title": "The Drifter – Nintendo Switch 2 Edition",
+            "releaseDate": "22/06/2026",
+            "developers": ["Powerhoof"],
+            "publishers": ["Powerhoof"],
+            "size": 688914432,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/The-Drifter-Nintendo-Switch-2-Edition-3119797.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "the-duskbloods",
+            "title": "The Duskbloods",
+            "releaseDate": "18/03/2027",
+            "developers": ["FromSoftware"],
+            "publishers": ["FromSoftware"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/The-Duskbloods-2789410.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "the-elder-scrolls-iv-oblivion-remastered",
+            "title": "The Elder Scrolls IV: Oblivion Remastered",
+            "releaseDate": "11/08/2026",
+            "developers": ["Virtuos; Bethesda Game Studios;"],
+            "publishers": ["Bethesda Softworks"],
+            "size": 63072894976,
+            "gameCodes": { "eu": "LB-AA8PA", "jp": "LB-AA8PA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/The-Elder-Scrolls-IV-Oblivion-Remastered-3131244.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "the-elder-scrolls-v-skyrim-anniversary-edition",
+            "title": "The Elder Scrolls V: Skyrim Anniversary Edition",
+            "releaseDate": "09/12/2025",
+            "retailReleaseDate": "28/04/2026",
+            "developers": ["Bethesda Game Studios"],
+            "publishers": ["Bethesda Softworks"],
+            "size": 57123065037,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/The-Elder-Scrolls-V-Skyrim-Anniversary-Edition-2983914.html"
+            },
+            "gameTypes": ["codeInABox"]
+        },
+        {
+            "id": "the-elder-scrolls-v-skyrim-anniversary-edition-plus-fallout-4-anniversary-edition-bundle",
+            "title": "The Elder Scrolls V: Skyrim Anniversary Edition + Fallout 4: Anniversary Edition Bundle",
+            "releaseDate": "24/02/2026",
+            "developers": [],
+            "publishers": ["Bethesda Softworks"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/The-Elder-Scrolls-V-Skyrim-Anniversary-Edition-Fallout-4-Anniversary-Edition-Bundle-3037036.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "the-eminence-in-shadow-phantom-echoes",
+            "title": "The Eminence in Shadow: Phantom Echoes",
+            "releaseDate": "13/05/2027",
+            "developers": ["Team Caravan"],
+            "publishers": ["NIS America"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/The-Eminence-in-Shadow-Phantom-Echoes-3255100.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "the-eminence-in-shadow-phantom-echoes-deluxe-edition",
+            "title": "The Eminence in Shadow: Phantom Echoes – Deluxe Edition",
+            "releaseDate": "13/05/2027",
+            "developers": ["Team Caravan"],
+            "publishers": ["NIS America"],
+            "size": null,
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "the-eminence-in-shadow-phantom-echoes-limited-edition",
+            "title": "The Eminence in Shadow: Phantom Echoes – Limited Edition",
+            "releaseDate": "13/05/2027",
+            "developers": ["Team Caravan"],
+            "publishers": ["NIS America"],
+            "size": null,
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "the-exit-8-nintendo-switch-2-edition",
+            "title": "The Exit 8 – Nintendo Switch 2 Edition",
+            "releaseDate": "29/08/2025",
+            "developers": [],
+            "publishers": ["Playism"],
+            "size": 3006477107,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-a-telecharger-sur-Nintendo-Switch/The-Exit-8-Nintendo-Switch-2-Edition-2905014.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "the-foxs-way-home-nintendo-switch-2-edition",
+            "title": "The Fox's Way Home – Nintendo Switch 2 Edition",
+            "releaseDate": "26/02/2026",
+            "developers": ["BeXide"],
+            "publishers": ["BeXide"],
+            "size": 367001600,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/The-Fox-s-Way-Home-Nintendo-Switch-2-Edition-3037228.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "the-great-villainess-strategy-of-lily",
+            "title": "The Great Villainess: Strategy of Lily",
+            "releaseDate": "02/12/2026",
+            "developers": [],
+            "publishers": ["Alliance Arts"],
+            "size": 4831838208,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/The-Great-Villainess-Strategy-of-Lily-3251065.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "the-immortal-john-triptych",
+            "title": "The Immortal John Triptych",
+            "releaseDate": "27/08/2026",
+            "developers": [],
+            "publishers": ["Akupara Games"],
+            "size": 4294967296,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/The-Immortal-John-Triptych-3152896.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "the-last-salvage-squad",
+            "title": "The Last Salvage Squad",
+            "releaseDate": "18/06/2026",
+            "developers": [],
+            "publishers": ["Waku Waku Games"],
+            "size": 616562688,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/The-Last-Salvage-Squad-3115717.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "the-legend-of-heroes-trails-beyond-the-horizon",
+            "title": "The Legend of Heroes: Trails Beyond the Horizon",
+            "releaseDate": "15/01/2026",
+            "developers": ["Nihon Falcom"],
+            "publishers": ["NIS America"],
+            "size": 27473739776,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/The-Legend-of-Heroes-Trails-beyond-the-Horizon-2992855.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "the-legend-of-heroes-trails-beyond-the-horizon-deluxe-edition",
+            "title": "The Legend of Heroes: Trails Beyond the Horizon – Deluxe Edition",
+            "releaseDate": "15/01/2026",
+            "developers": ["Nihon Falcom"],
+            "publishers": ["NIS America"],
+            "size": 27473739776,
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "the-legend-of-heroes-trails-from-zero",
+            "title": "The Legend of Heroes: Trails from Zero",
+            "releaseDate": "10/09/2026",
+            "developers": ["Nihon Falcom"],
+            "publishers": ["NIS America"],
+            "size": 3472883712,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/The-Legend-of-Heroes-Trails-from-Zero-3129899.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "the-legend-of-heroes-trails-from-zero-and-trails-to-azure",
+            "title": "The Legend of Heroes: Trails from Zero & Trails to Azure",
+            "releaseDate": "10/09/2026",
+            "developers": [],
+            "publishers": ["NIS America"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/The-Legend-of-Heroes-Trails-from-Zero-The-Legend-of-Heroes-Trails-to-Azure-3199054.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "the-legend-of-heroes-trails-from-zero-and-trails-to-azure-deluxe-edition",
+            "title": "The Legend of Heroes: Trails from Zero & Trails to Azure – Deluxe Edition",
+            "releaseDate": "10/09/2026",
+            "developers": ["Nihon Falcom"],
+            "publishers": ["NIS America"],
+            "size": 10002366464,
+            "sizeApproximate": true,
+            "gameCodes": { "eu": "LP-AC4XA" },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "the-legend-of-heroes-trails-to-azure",
+            "title": "The Legend of Heroes: Trails to Azure",
+            "releaseDate": "10/09/2026",
+            "developers": ["Nihon Falcom"],
+            "publishers": ["NIS America"],
+            "size": 6529482752,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/The-Legend-of-Heroes-Trails-to-Azure-3129897.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "the-legend-of-zelda-breath-of-the-wild-nintendo-switch-2-edition",
+            "title": "The Legend of Zelda: Breath of the Wild – Nintendo Switch 2 Edition",
+            "releaseDate": "05/06/2025",
+            "developers": ["Nintendo EPD"],
+            "publishers": ["Nintendo"],
+            "size": 25849495552,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/The-Legend-of-Zelda-Breath-of-the-Wild-Nintendo-Switch-2-Edition-2787250.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "the-legend-of-zelda-ocarina-of-time",
+            "title": "The Legend of Zelda: Ocarina of Time",
+            "releaseDate": "05/11/2026",
+            "developers": ["Nintendo EPD"],
+            "publishers": ["Nintendo"],
+            "size": 28991029248,
+            "sizeApproximate": true,
+            "gameCodes": { "jp": "LB-AA9JA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/The-Legend-of-Zelda-Ocarina-of-Time-3115664.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "the-legend-of-zelda-tears-of-the-kingdom-nintendo-switch-2-edition",
+            "title": "The Legend of Zelda: Tears of the Kingdom – Nintendo Switch 2 Edition",
+            "releaseDate": "05/06/2025",
+            "developers": ["Nintendo EPD"],
+            "publishers": ["Nintendo"],
+            "size": 21548236800,
+            "gameCodes": { "jp": "LB-AXN7A" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/The-Legend-of-Zelda-Tears-of-the-Kingdom-Nintendo-Switch-2-Edition-2787249.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "the-lord-of-the-rings-war-in-the-north-legacy-edition",
+            "title": "The Lord of the Rings: War in the North – Legacy Edition",
+            "releaseDate": "11/08/2026",
+            "retailReleaseDate": "2027",
+            "developers": ["Aspyr"],
+            "publishers": ["Aspyr", "Limited Run Games"],
+            "size": 19756849562,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/The-Lord-of-the-Rings-War-in-the-North-Legacy-Edition-3177346.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "the-lord-of-the-rings-war-in-the-north-legacy-edition-deluxe-edition",
+            "title": "The Lord of the Rings: War in the North – Legacy Edition – Deluxe Edition",
+            "releaseDate": "11/08/2026",
+            "retailReleaseDate": "2027",
+            "developers": ["Aspyr"],
+            "publishers": ["Aspyr", "Limited Run Games"],
+            "size": 19756849562,
+            "sizeApproximate": true,
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "the-mermaid-mask",
+            "title": "The Mermaid Mask",
+            "releaseDate": "16/07/2026",
+            "developers": ["SFB Games"],
+            "publishers": ["SFB Games"],
+            "size": 1503238554,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/The-Mermaid-Mask-3137751.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "the-midnight-walk",
+            "title": "The Midnight Walk",
+            "releaseDate": "26/03/2026",
+            "developers": ["MoonHood"],
+            "publishers": ["Fast Travel Games"],
+            "size": 15772680192,
+            "gameCodes": { "jp": "LB-ABHYA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/The-Midnight-Walk-3041158.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "the-necromancers-tale",
+            "title": "The Necromancer's Tale",
+            "releaseDate": "24/06/2026",
+            "developers": [],
+            "publishers": ["Silver Lining Interactive"],
+            "size": 2040109466,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/The-Necromancer-s-Tale-3100107.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "the-new-denpa-men",
+            "title": "The New Denpa Men",
+            "releaseDate": "06/04/2026",
+            "developers": ["Genius Sonority"],
+            "publishers": ["Genius Sonority"],
+            "size": 524288000,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/THE-NEW-DENPA-MEN-3065660.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "the-outlast-trials",
+            "title": "The Outlast Trials",
+            "releaseDate": "27/10/2026",
+            "developers": ["Red Barrels"],
+            "publishers": ["Red Barrels"],
+            "size": 49392123904,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/The-Outlast-Trials-3229445.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "the-precinct",
+            "title": "The Precinct",
+            "releaseDate": "17/12/2026",
+            "developers": ["Fallen Tree Games"],
+            "publishers": ["Kwalee"],
+            "size": 6979321856,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/The-Precinct-3270092.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "the-prince-of-tennis-doki-doki-survival-eternal-passion-tie-break-game-nintendo-switch-2-edition",
+            "title": "The Prince of Tennis Doki Doki Survival ~Eternal Passion! Tie Break ♡ Game~ – Nintendo Switch 2 Edition",
+            "releaseDate": "30/07/2026",
+            "developers": [],
+            "publishers": ["Konami"],
+            "size": 10093173146,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/The-Prince-of-Tennis-Doki-Doki-Survival-eternal-passion-Tie-break-game-Nintendo-Switch-2-Edition-3078765.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "the-prince-of-tennis-sweet-school-festival-40-and-more-nintendo-switch-2-edition",
+            "title": "The Prince of Tennis Sweet School Festival ~♡-40 and more...~ – Nintendo Switch 2 Edition",
+            "releaseDate": "30/07/2026",
+            "developers": [],
+            "publishers": ["Konami"],
+            "size": 8482560410,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/The-Prince-of-Tennis-Sweet-School-Festival-40-and-more-Nintendo-Switch-2-Edition-3078769.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "the-ramen-sensei-nintendo-switch-2-edition",
+            "title": "The Ramen Sensei – Nintendo Switch 2 Edition",
+            "releaseDate": "03/09/2026",
+            "developers": ["Kairosoft"],
+            "publishers": ["Kairosoft"],
+            "size": 332398592,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/The-Ramen-Sensei-Nintendo-Switch-2-Edition-3187762.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "the-relic-first-guardian",
+            "title": "The Relic: First Guardian",
+            "releaseDate": "09/10/2026",
+            "developers": [],
+            "publishers": ["Perpetual Europe"],
+            "size": 12025908429,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/The-Relic-First-Guardian-3213021.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "the-rogue-prince-of-persia",
+            "title": "The Rogue Prince of Persia",
+            "releaseDate": "16/12/2025",
+            "retailReleaseDate": "10/04/2026",
+            "developers": ["Evil Empire"],
+            "publishers": ["Ubisoft"],
+            "size": 1420820480,
+            "gameCodes": { "jp": "LP-AA3HA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/The-Rogue-Prince-of-Persia--2983570.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "the-rogue-prince-of-persia-immortal-edition",
+            "title": "The Rogue Prince of Persia – Immortal Edition",
+            "releaseDate": "16/12/2025",
+            "retailReleaseDate": "10/04/2026",
+            "developers": ["Evil Empire"],
+            "publishers": ["Ubisoft"],
+            "size": 1420820480,
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "the-rumble-fish-2-nintendo-switch-2-edition",
+            "title": "The Rumble Fish 2 – Nintendo Switch 2 Edition",
+            "releaseDate": "18/12/2025",
+            "developers": [],
+            "publishers": ["3goo"],
+            "size": 448790528,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/The-Rumble-Fish-2-Nintendo-Switch-2-Edition-2992202.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "the-seance-of-blake-manor",
+            "title": "The Séance of Blake Manor",
+            "releaseDate": "27/10/2026",
+            "developers": [],
+            "publishers": ["Raw Fury"],
+            "size": 2147483648,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/The-Seance-of-Blake-Manor-3183794.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "the-slormancer-nintendo-switch-2-edition",
+            "title": "The Slormancer – Nintendo Switch 2 Edition",
+            "releaseDate": "09/11/2026",
+            "developers": ["Slormite Studios"],
+            "publishers": ["Plug In Digital"],
+            "size": 619708416,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/The-Slormancer-Nintendo-Switch-2-Edition-3238967.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "the-spectrum-retreat-redux",
+            "title": "The Spectrum Retreat: Redux",
+            "releaseDate": "29/10/2026",
+            "developers": [],
+            "publishers": ["Ripstone Publishing"],
+            "size": 9771050598,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/The-Spectrum-Retreat-Redux-3228851.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "the-touryst-deluxe",
+            "title": "The Touryst Deluxe",
+            "releaseDate": "25/09/2025",
+            "developers": ["Shin'en Multimedia"],
+            "publishers": ["Shin'en Multimedia"],
+            "size": 497025024,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/The-Touryst-Deluxe-2920940.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "the-walking-dead-streets-of-survival",
+            "title": "The Walking Dead: Streets of Survival",
+            "releaseDate": "18/09/2026",
+            "developers": ["Odaclick Game Studios"],
+            "publishers": ["Trailmark Games"],
+            "size": 2414870528,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/The-Walking-Dead-Streets-of-Survival-3155140.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "the-walking-dead-streets-of-survival-deluxe-edition",
+            "title": "The Walking Dead: Streets of Survival – Deluxe Edition",
+            "releaseDate": "18/09/2026",
+            "retailReleaseDate": "02/10/2026",
+            "developers": ["Odaclick Game Studios"],
+            "publishers": ["Trailmark Games"],
+            "size": 2414870528,
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "the-witcher-3-wild-hunt-remastered",
+            "title": "The Witcher 3: Wild Hunt – Remastered",
+            "releaseDate": "29/09/2026",
+            "developers": ["CD Projekt Red"],
+            "publishers": ["CD Projekt Red"],
+            "size": 52183852646,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/The-Witcher-3-Wild-Hunt-Remastered-3182096.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "the-witchs-bakery",
+            "title": "The Witch's Bakery",
+            "releaseDate": "14/10/2026",
+            "retailReleaseDate": "16/10/2026",
+            "developers": ["Sunny Lab"],
+            "publishers": ["Silver Lining Interactive"],
+            "size": 2097152000,
+            "sizeApproximate": true,
+            "gameCodes": { "jp": "LP-ABWRA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/The-Witch-s-Bakery-3128985.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "they-are-billions",
+            "title": "They are Billions",
+            "releaseDate": "22/01/2026",
+            "developers": [],
+            "publishers": ["Suncrest Games"],
+            "size": 1610612736,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/They-are-Billions-2999869.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "thief-the-dark-project-remastered",
+            "title": "Thief: The Dark Project Remastered – Nintendo Switch 2 Edition",
+            "releaseDate": "03/12/2026",
+            "retailReleaseDate": "20/03/2027",
+            "developers": ["Nightdive Studios"],
+            "publishers": ["Atari", "Clear River Games"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Thief-The-Dark-Project-Remastered-Nintendo-Switch-2-Edition-3234045.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "thief-the-dark-project-remastered-trapezoid-edition",
+            "title": "Thief: The Dark Project Remastered – Trapezoid Edition",
+            "releaseDate": "20/03/2027",
+            "developers": ["Nightdive Studios"],
+            "publishers": ["Atari", "Clear River Games"],
+            "size": null,
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "titanium-court",
+            "title": "Titanium Court",
+            "releaseDate": "29/10/2026",
+            "developers": [],
+            "publishers": ["Fellow Traveller"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Titanium-Court-3221564.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "to-a-t",
+            "title": "to a T",
+            "releaseDate": "11/06/2026",
+            "developers": [],
+            "publishers": ["Annapurna Interactive"],
+            "size": 11166914970,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/to-a-T-3080801.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "toem-2",
+            "title": "TOEM 2",
+            "releaseDate": "29/09/2026",
+            "developers": ["Something We Made"],
+            "publishers": ["Something We Made"],
+            "size": 630194176,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/TOEM-2-3201078.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "tokyo-scramble",
+            "title": "Tokyo Scramble",
+            "releaseDate": "11/02/2026",
+            "developers": ["Binary Haze Interactive"],
+            "publishers": ["Binary Haze Interactive"],
+            "size": 16320875725,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/TOKYO-SCRAMBLE-3016780.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "tomb-raider-definitive-edition",
+            "title": "Tomb Raider: Definitive Edition",
+            "releaseDate": "18/11/2025",
+            "developers": ["Crystal Dynamics"],
+            "publishers": ["Aspyr"],
+            "size": 19440599040,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Tomb-Raider-Definitive-Edition-2967684.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "tomb-raider-i-iii-remastered",
+            "title": "Tomb Raider I-III Remastered",
+            "releaseDate": "12/03/2026",
+            "developers": [],
+            "publishers": ["Aspyr"],
+            "size": 6764573491,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Tomb-Raider-I-III-Remastered-3049577.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "tomb-raider-definitive-survivor-trilogy",
+            "title": "Tomb Raider: Definitive Survivor Trilogy",
+            "releaseDate": "22/10/2026",
+            "developers": [],
+            "publishers": ["Aspyr"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Tomb-Raider-Definitive-Survivor-Trilogy-3226241.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "tomb-raider-legacy-of-atlantis",
+            "title": "Tomb Raider: Legacy of Atlantis",
+            "releaseDate": "10/02/2027",
+            "developers": ["Crystal Dynamics"],
+            "publishers": ["Amazon Game Studios"],
+            "size": 62914560000,
+            "sizeApproximate": true,
+            "gameCodes": { "eu": "LP-AB3DA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Tomb-Raider-Legacy-of-Atlantis-3184584.html"
+            },
+            "gameTypes": ["gameKeyCard"],
+            "regionalEditions": {
+                "jp": { "releaseDate": "13/02/2027" }
+            }
+        },
+        {
+            "id": "tombi-2-the-evil-swine-return-special-edition",
+            "title": "Tombi! 2: The Evil Swine Return Special Edition",
+            "igdbTitle": "Tomba! 2: The Evil Swine Return Special Edition",
+            "releaseDate": "15/12/2025",
+            "developers": [],
+            "publishers": ["Limited Run Games"],
+            "size": 5583457485,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Tombi-2-The-Evil-Swine-Return-Special-Edition-2976667.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "tombi-special-edition",
+            "title": "Tombi! Special Edition",
+            "igdbTitle": "Tomba! Special Edition",
+            "releaseDate": "05/01/2026",
+            "developers": [],
+            "publishers": ["Limited Run Games"],
+            "size": 4831838208,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Tombi-Special-Edition-2997411.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "tony-hawks-pro-skater-3-plus-4",
+            "title": "Tony Hawk's Pro Skater 3 + 4",
+            "releaseDate": "11/07/2025",
+            "developers": ["Iron Galaxy"],
+            "publishers": ["Activision"],
+            "size": 40997224448,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Tony-Hawk-s-Pro-Skater-3-4-2797120.html"
+            },
+            "gameTypes": ["codeInABox"]
+        },
+        {
+            "id": "tormented-souls-2",
+            "title": "Tormented Souls 2",
+            "releaseDate": "15/10/2026",
+            "developers": ["Dual Effect"],
+            "publishers": ["PQube"],
+            "size": 31457280000,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Tormented-Souls-2-3149354.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "total-chaos",
+            "title": "Total Chaos",
+            "releaseDate": "29/04/2026",
+            "developers": [],
+            "publishers": ["Atari"],
+            "size": 9448928051,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Total-Chaos-3077674.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "touhou-koumakyou-new-classic-the-embodiment-of-scarlet-devil",
+            "title": "Touhou Koumakyou: New Classic – The Embodiment of Scarlet Devil",
+            "releaseDate": "09/09/2026",
+            "developers": [],
+            "publishers": ["Alliance Arts"],
+            "size": 1503238554,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Touhou-Koumakyou-New-Classic-the-Embodiment-of-Scarlet-Devil-3193614.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "touhou-koumakyou-new-classic-the-embodiment-of-scarlet-devil-deluxe-edition",
+            "title": "Touhou Koumakyou: New Classic – The Embodiment of Scarlet Devil – Deluxe Edition",
+            "releaseDate": "09/09/2026",
+            "developers": [],
+            "publishers": ["Alliance Arts"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Touhou-Koumakyou-New-Classic-the-Embodiment-of-Scarlet-Devil-Deluxe-Edition-3204375.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "touhou-koumakyou-new-classic-soundtrack-player",
+            "title": "Touhou Koumakyou: New Classic Soundtrack Player",
+            "releaseDate": "09/09/2026",
+            "developers": [],
+            "publishers": ["Alliance Arts"],
+            "size": 803209216,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Touhou-Koumakyou-New-Classic-Soundtrack-Player-3193552.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "touhou-yukkuri-mountain-nintendo-switch-2-edition",
+            "title": "Touhou Yukkuri Mountain – Nintendo Switch 2 Edition",
+            "releaseDate": "28/05/2026",
+            "developers": ["BeXide"],
+            "publishers": ["BeXide"],
+            "size": 498073600,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Touhou-Yukkuri-Mountain-Nintendo-Switch-2-Edition-3104815.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "trails-in-the-sky-1st-chapter-nintendo-switch-2-edition",
+            "title": "Trails in the Sky 1st Chapter – Nintendo Switch 2 Edition",
+            "releaseDate": "19/09/2025",
+            "developers": [],
+            "publishers": ["GungHo America"],
+            "size": 18683107738,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Trails-in-the-Sky-1st-Chapter-Nintendo-Switch-2-Edition-2921445.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "trails-in-the-sky-2nd-chapter-nintendo-switch-2-edition",
+            "title": "Trails in the Sky 2nd Chapter – Nintendo Switch 2 Edition",
+            "releaseDate": "17/09/2026",
+            "retailReleaseDate": "29/09/2026",
+            "developers": ["Nihon Falcom"],
+            "publishers": ["GungHo"],
+            "size": 34872492032,
+            "gameCodes": { "jp": "LN-BTWMA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Trails-in-the-Sky-2nd-Chapter-Nintendo-Switch-2-Edition-3183843.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "trinity-trigger-dx",
+            "title": "Trinity Trigger DX",
+            "releaseDate": "14/09/2026",
+            "developers": [],
+            "publishers": ["FuRyu"],
+            "size": 4294967296,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Trinity-Trigger-DX-3197179.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "tropico-7-special-edition",
+            "title": "Tropico 7 – Special Edition",
+            "releaseDate": "28/01/2027",
+            "developers": [],
+            "publishers": ["Kalypso Media"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Tropico-7-Special-Edition-3266045.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "truck-kun-is-supporting-me-from-another-world",
+            "title": "Truck-kun is Supporting Me From Another World?!",
+            "releaseDate": "14/09/2026",
+            "developers": ["Strange Scaffold"],
+            "publishers": ["Strange Scaffold"],
+            "size": 652214272,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Truck-kun-is-Supporting-Me-From-Another-World--3197194.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "truxton-extreme",
+            "title": "Truxton Extreme",
+            "releaseDate": "30/07/2026",
+            "developers": ["Tatsujin"],
+            "publishers": ["Clear River Games"],
+            "size": 10874781696,
+            "gameCodes": { "jp": "LB-ABXJB" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Truxton-Extreme-3079724.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "turok-origins",
+            "title": "Turok: Origins",
+            "releaseDate": "2027",
+            "developers": [],
+            "publishers": ["Saber Interactive"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Turok-Origins-3017602.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "two-point-hospital-full-health-collection",
+            "title": "Two Point Hospital: Full Health Collection",
+            "releaseDate": "16/09/2026",
+            "developers": ["Two Point Studios"],
+            "publishers": ["Sega"],
+            "size": 6046089216,
+            "gameCodes": { "jp": "LP-ACB3A" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Two-Point-Hospital-Full-Health-Collection-3189080.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "two-point-museum",
+            "title": "Two Point Museum",
+            "releaseDate": "28/10/2025",
+            "developers": ["Two Point Studios"],
+            "publishers": ["Sega"],
+            "size": 4939212390,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Two-Point-Museum-2916109.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "two-point-museum-explorer-edition",
+            "title": "Two Point Museum – Explorer Edition",
+            "releaseDate": "28/10/2025",
+            "developers": ["Two Point Studios"],
+            "publishers": ["Sega"],
+            "size": 4939212390,
+            "sizeApproximate": true,
+            "gameCodes": { "eu": "LP-AAS5A" },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "twofold-nintendo-switch-2-edition",
+            "title": "Twofold – Nintendo Switch 2 Edition",
+            "releaseDate": "17/09/2026",
+            "developers": [],
+            "publishers": ["refint/games"],
+            "size": 3113851290,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Twofold-Nintendo-Switch-2-Edition-3201493.html"
+            },
+            "gameTypes": ["digital"]
+        }
+    ]
+}

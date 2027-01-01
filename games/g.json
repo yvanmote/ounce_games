@@ -1,0 +1,244 @@
+{
+    "games": [
+        {
+            "id": "game-dev-story-nintendo-switch-2-edition",
+            "title": "Game Dev Story – Nintendo Switch 2 Edition",
+            "releaseDate": "25/06/2026",
+            "developers": ["Kairosoft"],
+            "publishers": ["Kairosoft"],
+            "size": 325058560,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Game-Dev-Story-Nintendo-Switch-2-Edition-3128081.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "gear-club-unlimited-3",
+            "title": "Gear.Club Unlimited 3",
+            "releaseDate": "19/02/2026",
+            "developers": ["Eden Games"],
+            "publishers": ["Nacon"],
+            "size": 48505028608,
+            "gameCodes": { "jp": "LP-AA3PB" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Gear-Club-Unlimited-3-2986004.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "gecko-gods",
+            "title": "Gecko Gods",
+            "releaseDate": "25/06/2026",
+            "developers": [],
+            "publishers": ["Super Rare Games"],
+            "size": 3650722202,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Gecko-Gods-3123842.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "glow-box",
+            "title": "Glow Box",
+            "releaseDate": "29/10/2026",
+            "developers": [],
+            "publishers": ["Waku Waku Games"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Glow-Box-3222186.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "go-go-town-nintendo-switch-2-edition",
+            "title": "Go-Go Town! – Nintendo Switch 2 Edition",
+            "releaseDate": "16/07/2026",
+            "developers": ["Prideful Sloth"],
+            "publishers": ["Prideful Sloth"],
+            "size": 1288490189,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Go-Go-Town-Nintendo-Switch-2-Edition-3115277.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "goat-simulator-3",
+            "title": "Goat Simulator 3",
+            "releaseDate": "01/04/2026",
+            "developers": ["Coffee Stain North"],
+            "publishers": ["Coffee Stain"],
+            "size": 8375186227,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Goat-Simulator-3-3016884.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "gobble",
+            "title": "Gobble",
+            "releaseDate": "23/09/2026",
+            "developers": ["Nippon Ichi Software"],
+            "publishers": ["NIS America"],
+            "size": null,
+            "gameCodes": { "jp": "LP-ABU2A" },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "gobliiins-collection",
+            "title": "Gobliiins Collection",
+            "releaseDate": "06/08/2026",
+            "developers": [],
+            "publishers": ["Red Art Games"],
+            "size": 4402341478,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Gobliiins-Collection-3156165.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "godzilla-destroy-all-monsters-melee-remastered",
+            "title": "Godzilla: Destroy All Monsters Melee - Remastered",
+            "releaseDate": "03/11/2026",
+            "developers": ["Pipeworks Software"],
+            "publishers": ["Atari"],
+            "size": 4152360960,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Godzilla-Destroy-All-Monsters-Melee-Remastered-3183745.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "goodnight-universe",
+            "title": "Goodnight Universe",
+            "releaseDate": "11/11/2025",
+            "retailReleaseDate": "09/12/2025",
+            "developers": ["Nice Dream"],
+            "publishers": ["Skybound Games"],
+            "size": 5090836480,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Goodnight-Universe-2941764.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "gothic-iii-classic",
+            "title": "Gothic III Classic",
+            "releaseDate": "24/11/2026",
+            "developers": ["Piranha Bytes"],
+            "publishers": ["THQ Nordic"],
+            "size": null,
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "granblue-fantasy-relink-endless-ragnarok",
+            "title": "Granblue Fantasy: Relink - Endless Ragnarok",
+            "releaseDate": "09/07/2026",
+            "developers": ["Osaka Cygames"],
+            "publishers": ["Cygames"],
+            "size": 41983305318,
+            "sizeApproximate": true,
+            "gameCodes": { "jp": "LP-AAGZA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Granblue-Fantasy-Relink-Endless-Ragnarok-3017587.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "granblue-fantasy-versus-rising-legendary-edition",
+            "title": "Granblue Fantasy Versus: Rising Legendary Edition",
+            "releaseDate": "17/09/2026",
+            "developers": [],
+            "publishers": ["Cygames"],
+            "size": 39621073306,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Granblue-Fantasy-Versus-Rising-Legendary-Edition-3182066.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "graveyard-keeper-2",
+            "title": "Graveyard Keeper 2",
+            "releaseDate": "22/09/2026",
+            "developers": [],
+            "publishers": ["tinyBuild Games"],
+            "size": 1288490189,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Graveyard-Keeper-2-3182150.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "grid-legends-deluxe-edition",
+            "title": "GRID Legends: Deluxe Edition",
+            "releaseDate": "29/01/2026",
+            "developers": ["Feral Interactive"],
+            "publishers": ["Feral Interactive"],
+            "size": 30709016166,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/GRID-Legends-Deluxe-Edition-3004520.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "grim-trials",
+            "title": "Grim Trials",
+            "releaseDate": "20/08/2026",
+            "developers": ["Glory Jam"],
+            "publishers": ["Softsource"],
+            "size": 1263534080,
+            "gameCodes": { "jp": "LB-AB3KA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Grim-Trials-3128637.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "grime-ii",
+            "title": "Grime II",
+            "releaseDate": "26/11/2026",
+            "developers": ["Clover Bite"],
+            "publishers": ["Kwalee"],
+            "size": 7408818586,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/GRIME-II-3236813.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "ground-zero-hero",
+            "title": "Ground Zero Hero",
+            "releaseDate": "20/08/2026",
+            "developers": [],
+            "publishers": ["Acclaim"],
+            "size": 429916160,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Ground-Zero-Hero-3152617.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "gunvolt-chronicles-luminous-avenger-ix-1-plus-2-dual-collection-nintendo-switch-2-edition",
+            "title": "Gunvolt Chronicles: Luminous Avenger iX 1+2 Dual Collection – Nintendo Switch 2 Edition",
+            "releaseDate": "09/07/2026",
+            "developers": ["Inti Creates"],
+            "publishers": ["Inti Creates"],
+            "size": 4525654016,
+            "gameCodes": { "jp": "LN-BUVEA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Gunvolt-Chronicles-Luminous-Avenger-iX-1-2-Dual-Collection-Nintendo-Switch-2-Edition-3128065.html"
+            },
+            "gameTypes": ["physical"]
+        }
+    ]
+}
