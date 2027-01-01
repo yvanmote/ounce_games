@@ -1,0 +1,187 @@
+{
+    "games": [
+        {
+            "id": "namco-legendary-mountains",
+            "title": "Namco Legendary Mountains",
+            "releaseDate": "25/06/2026",
+            "developers": ["BeXide"],
+            "publishers": ["BeXide"],
+            "size": 679477248,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/NAMCO-LEGENDARY-Mountains-3119127.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "nba-2k26",
+            "title": "NBA 2K26",
+            "releaseDate": "05/09/2025",
+            "developers": ["Visual Concepts"],
+            "publishers": ["2K"],
+            "size": 76410781696,
+            "gameCodes": { "eu": "LP-AANZA", "jp": "LP-AANZA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/NBA-2K26-2910946.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "nba-2k26-x-wwe-2k25-bundle",
+            "title": "NBA 2K26 x WWE 2K25 Bundle",
+            "releaseDate": "18/11/2025",
+            "developers": [],
+            "publishers": ["2K"],
+            "size": null,
+            "localizedTitles": {
+                "fr": "Lot NBA 2K26 x WWE 2K25"
+            },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Lot-NBA-2K26-x-WWE-2K25-2968054.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "nba-2k27",
+            "title": "NBA 2K27",
+            "releaseDate": "04/09/2026",
+            "developers": ["Visual Concepts"],
+            "publishers": ["2K"],
+            "size": 86966796288,
+            "gameCodes": { "jp": "LP-ABV2A" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/NBA-2K27-3143988.html"
+            },
+            "gameTypes": ["gameKeyCard", "codeInABox"]
+        },
+        {
+            "id": "nicktoons-and-the-dice-of-destiny",
+            "title": "Nicktoons & the Dice of Destiny",
+            "releaseDate": "05/12/2025",
+            "developers": ["Fair Play Labs", "Petit Fabrik"],
+            "publishers": ["GameMill Entertainment"],
+            "size": 6304038912,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Nicktoons-The-Dice-of-Destiny-2960027.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "ninja-baseball-league-man-bases-loaded",
+            "title": "Ninja Baseball League-Man: Bases Loaded",
+            "releaseDate": "09/12/2026",
+            "developers": [],
+            "publishers": ["City Connection"],
+            "size": 783286272,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Ninja-Baseball-League-Man-Bases-Loaded-3230779.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "nintendo-gamecube-nintendo-classics",
+            "title": "Nintendo GameCube – Nintendo Classics",
+            "releaseDate": "05/06/2025",
+            "developers": ["Nintendo"],
+            "publishers": ["Nintendo"],
+            "size": 13958643712,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Nintendo-GameCube-Nintendo-Classics-2838110.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "nintendo-switch-2-welcome-tour",
+            "title": "Nintendo Switch 2 Welcome Tour",
+            "releaseDate": "05/06/2025",
+            "developers": ["Nintendo EPD", "Nintendo Cube"],
+            "publishers": ["Nintendo"],
+            "size": 1837105152,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Nintendo-Switch-2-Welcome-Tour-2789271.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "nintendo-switch-sports-resort",
+            "title": "Nintendo Switch Sports Resort",
+            "releaseDate": "22/10/2026",
+            "developers": ["Nintendo EPD"],
+            "publishers": ["Nintendo"],
+            "size": 17179869184,
+            "sizeApproximate": true,
+            "gameCodes": { "jp": "LB-AACHA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Nintendo-Switch-Sports-Resort-3115652.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "no-mans-sky-nintendo-switch-2-edition",
+            "title": "No Man's Sky – Nintendo Switch 2 Edition",
+            "releaseDate": "05/06/2025",
+            "developers": ["Hello Games"],
+            "publishers": ["Hello Games"],
+            "size": 32427003085,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/No-Man-s-Sky-Nintendo-Switch-2-Edition-2843501.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "no-sleep-for-kaname-date-from-ai-the-somnium-files",
+            "title": "No Sleep for Kaname Date – From AI: The Somnium Files",
+            "releaseDate": "25/07/2025",
+            "developers": ["Spike Chunsoft"],
+            "publishers": ["Spike Chunsoft"],
+            "size": 9357492224,
+            "gameCodes": { "jp": "LP-AAM4A" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/No-Sleep-For-Kaname-Date-From-AI-THE-SOMNIUM-FILES-2850423.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "nobunagas-ambition-awakening-complete-edition",
+            "title": "Nobunaga's Ambition: Awakening Complete Edition",
+            "releaseDate": "05/06/2025",
+            "developers": ["Koei Tecmo"],
+            "publishers": ["Koei Tecmo"],
+            "size": 13316915200,
+            "gameCodes": { "jp": "LP-AAEXB" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/NOBUNAGA-S-AMBITION-Awakening-Complete-Edition-2833444.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "nostalgic-train",
+            "title": "Nostalgic Train",
+            "releaseDate": "26/08/2026",
+            "developers": [],
+            "publishers": ["Amata"],
+            "size": 861929472,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/NOSTALGIC-TRAIN-3182126.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "novel-rogue-nintendo-switch-2-edition",
+            "title": "Novel Rogue – Nintendo Switch 2 Edition",
+            "releaseDate": "29/01/2026",
+            "developers": ["Kemco"],
+            "publishers": ["Kemco"],
+            "size": 680525824,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Novel-Rogue-Nintendo-Switch-2-Edition-3017028.html"
+            },
+            "gameTypes": ["digital"]
+        }
+    ]
+}

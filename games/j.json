@@ -1,0 +1,124 @@
+{
+    "games": [
+        {
+            "id": "jaden-industries-cozy-automation-puzzler",
+            "title": "Jaden Industries: Cozy Automation Puzzler",
+            "releaseDate": "23/11/2026",
+            "developers": [],
+            "publishers": ["Pushka Interactive Software"],
+            "size": 1825361101,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Jaden-Industries-Cozy-Automation-Puzzler-3239413.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "james-pond-legacy-the-pond-is-not-enough",
+            "title": "James Pond Legacy: The Pond is Not Enough",
+            "releaseDate": null,
+            "developers": [],
+            "publishers": ["System 3"],
+            "size": null,
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "james-pond-legacy-the-pond-is-not-enough-collectors-edition",
+            "title": "James Pond Legacy: The Pond is Not Enough – Collector's Edition",
+            "releaseDate": "15/01/2027",
+            "developers": [],
+            "publishers": ["System 3"],
+            "size": null,
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "jenny-leclue-detectivu",
+            "title": "Jenny LeClue – Detectivú",
+            "releaseDate": "23/09/2026",
+            "developers": [],
+            "publishers": ["Mografi"],
+            "size": 2362232013,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Jenny-LeClue-Detectivu-3195399.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "joe-and-mac-retro-collection",
+            "title": "Joe & Mac Retro Collection",
+            "releaseDate": "29/10/2026",
+            "developers": [],
+            "publishers": ["Red Art Games"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Joe-Mac-Retro-Collection-3212949.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "jotunnslayer-hordes-of-hel",
+            "title": "Jotunnslayer: Hordes of Hel",
+            "releaseDate": "30/07/2026",
+            "developers": [],
+            "publishers": ["Grindstone"],
+            "size": 4080218931,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Jotunnslayer-Hordes-of-Hel-3139595.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "jumbo-airport-story-nintendo-switch-2-edition",
+            "title": "Jumbo Airport Story – Nintendo Switch 2 Edition",
+            "releaseDate": "06/08/2026",
+            "developers": ["Kairosoft"],
+            "publishers": ["Kairosoft"],
+            "size": 199229440,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-a-telecharger-sur-Nintendo-Switch/Jumbo-Airport-Story-Nintendo-Switch-2-Edition-3156079.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "junkster",
+            "title": "Junkster",
+            "releaseDate": "16/06/2026",
+            "developers": [],
+            "publishers": ["Stormcloud Games"],
+            "size": 9234179686,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Junkster-3110189.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "jurassic-world-evolution-2-complete-edition",
+            "title": "Jurassic World Evolution 2: Complete Edition",
+            "releaseDate": "30/07/2026",
+            "developers": ["Frontier Developments"],
+            "publishers": ["Frontier Developments"],
+            "size": 13529146982,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Jurassic-World-Evolution-2-Complete-Edition-3151510.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "just-dance-decades-of-hits",
+            "title": "Just Dance: Decades of Hits",
+            "releaseDate": "10/11/2026",
+            "developers": ["Ubisoft Paris"],
+            "publishers": ["Ubisoft"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Just-Dance-Decades-of-Hits-Nintendo-Switch-2-Edition-3241134.html"
+            },
+            "gameTypes": ["codeInABox"]
+        }
+    ]
+}

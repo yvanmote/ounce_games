@@ -1,0 +1,158 @@
+{
+    "games": [
+        {
+            "id": "i-am-your-beast",
+            "title": "I Am Your Beast",
+            "releaseDate": "20/10/2026",
+            "developers": ["Strange Scaffold"],
+            "publishers": ["Strange Scaffold"],
+            "size": 1825361101,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/I-Am-Your-Beast-3229966.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "inazuma-eleven-victory-road-nintendo-switch-2-edition",
+            "title": "Inazuma Eleven: Victory Road – Nintendo Switch 2 Edition",
+            "releaseDate": "13/11/2025",
+            "developers": ["Level-5"],
+            "publishers": ["Level-5"],
+            "size": 31464620032,
+            "gameCodes": { "jp": "LN-AMCNA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/INAZUMA-ELEVEN-Victory-Road-Nintendo-Switch-2-Edition-2950552.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "indiana-jones-and-the-great-circle",
+            "title": "Indiana Jones and the Great Circle",
+            "releaseDate": "12/05/2026",
+            "developers": ["MachineGames"],
+            "publishers": ["Bethesda Softworks"],
+            "size": 61504225280,
+            "localizedTitles": {
+                "fr": "Indiana Jones et le Cercle Ancien"
+            },
+            "gameCodes": { "jp": "LB-AAX5A" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Indiana-Jones-et-le-Cercle-Ancien--3016547.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "industria",
+            "title": "Industria",
+            "releaseDate": "19/10/2026",
+            "developers": [],
+            "publishers": ["Headup Games"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Industria-3224030.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "injustice-3",
+            "title": "Injustice 3",
+            "releaseDate": "27/04/2027",
+            "developers": ["NetherRealm Studios"],
+            "publishers": ["Warner Bros. Games"],
+            "size": 62921270886,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Injustice-3-3264283.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "injustice-3-premium-edition",
+            "title": "Injustice 3 – Premium Edition",
+            "releaseDate": "22/04/2027",
+            "developers": ["NetherRealm Studios"],
+            "publishers": ["Warner Bros. Games"],
+            "size": 62921270886,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Injustice-3-Premium-Edition-3272798.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "inkonbini-one-store-many-stories",
+            "title": "inKONBINI: One Store. Many Stories",
+            "releaseDate": "30/04/2026",
+            "developers": [],
+            "publishers": ["Beep"],
+            "size": 3435973837,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/inKONBINI-One-Store-Many-Stories-3091932.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "inkonbini-one-store-many-stories-collectors-edition",
+            "title": "inKONBINI: One Store. Many Stories – Collector's Edition",
+            "releaseDate": "22/01/2027",
+            "developers": [],
+            "publishers": ["Beep", "Tesura"],
+            "size": 3435973837,
+            "sizeApproximate": true,
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "ira",
+            "title": "Ira",
+            "releaseDate": "30/07/2026",
+            "developers": [],
+            "publishers": ["Pikii"],
+            "size": 1932735283,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Ira-3140878.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "isekai-rondo-nintendo-switch-2-edition",
+            "title": "Isekai Rondo – Nintendo Switch 2 Edition",
+            "releaseDate": "22/01/2026",
+            "developers": ["Kemco"],
+            "publishers": ["Kemco"],
+            "size": 937426944,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Isekai-Rondo-Nintendo-Switch-2-Edition-3004413.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "isekai-villain-nintendo-switch-2-edition",
+            "title": "Isekai Villain – Nintendo Switch 2 Edition",
+            "releaseDate": "04/06/2026",
+            "developers": ["Kemco"],
+            "publishers": ["Kemco"],
+            "size": 998244352,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Isekai-Villain-Nintendo-Switch-2-Edition-3110090.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "it-takes-two",
+            "title": "It Takes Two",
+            "releaseDate": "15/10/2026",
+            "developers": ["Hazelight Studios"],
+            "publishers": ["Electronic Arts"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/It-Takes-Two-3222039.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        }
+    ]
+}

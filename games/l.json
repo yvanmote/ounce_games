@@ -1,0 +1,325 @@
+{
+    "games": [
+        {
+            "id": "lake-nintendo-switch-2-edition",
+            "title": "Lake – Nintendo Switch 2 Edition",
+            "releaseDate": "14/12/2026",
+            "developers": ["Gamious"],
+            "publishers": ["Whitethorn Games"],
+            "size": 3865470566,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Lake-Nintendo-Switch-2-Edition-3266098.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "layers-of-fear-the-final-masterpiece-edition",
+            "title": "Layers of Fear: The Final Masterpiece Edition",
+            "releaseDate": "19/12/2025",
+            "retailReleaseDate": "18/09/2026",
+            "developers": ["Bloober Team"],
+            "publishers": ["Bloober Team", "Meridiem Games"],
+            "size": 19542101197,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Layers-of-Fear-The-Final-Masterpiece-Edition-2992862.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "lego-batman-legacy-of-the-dark-knight",
+            "title": "Lego Batman: Legacy of the Dark Knight",
+            "releaseDate": "18/09/2026",
+            "developers": ["Traveller's Tales"],
+            "publishers": ["Warner Bros. Games"],
+            "size": 25408045056,
+            "localizedTitles": {
+                "fr": "Lego Batman : L'Héritage du Chevalier Noir"
+            },
+            "gameCodes": { "eu": "LP-AA2EA", "jp": "LP-AA2EA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/LEGO-Batman-L-Heritage-du-Chevalier-Noir-2984554.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "lego-batman-legacy-of-the-dark-knight-deluxe-edition",
+            "title": "Lego Batman: Legacy of the Dark Knight – Deluxe Edition",
+            "releaseDate": "18/09/2026",
+            "developers": ["Traveller's Tales"],
+            "publishers": ["Warner Bros. Games"],
+            "size": 25408045056,
+            "localizedTitles": {
+                "fr": "Lego Batman : L'Héritage du Chevalier Noir – Deluxe Edition"
+            },
+            "gameCodes": { "eu": "LP-AA2EA", "jp": "LP-AA2EA" },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "lego-harry-potter-collection",
+            "title": "Lego Harry Potter Collection",
+            "releaseDate": "16/10/2026",
+            "developers": ["Traveller's Tales", "Double Eleven", "Cast Iron Games"],
+            "publishers": ["Warner Bros. Games"],
+            "size": 14680064000,
+            "sizeApproximate": true,
+            "gameCodes": { "jp": "LP-ABDGB" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/LEGO-Harry-Potter-Collection-3186579.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "lego-party-nintendo-switch-2-edition",
+            "title": "LEGO Party! – Nintendo Switch 2 Edition",
+            "releaseDate": "31/07/2026",
+            "developers": [],
+            "publishers": ["Fictions"],
+            "size": 7301444403,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-a-telecharger-sur-Nintendo-Switch/LEGO-Party-Nintendo-Switch-2-Edition-3151967.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "lego-skylines",
+            "title": "LEGO Skylines",
+            "releaseDate": "2027",
+            "developers": [],
+            "publishers": ["Paradox Interactive"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/LEGO-Skylines-3181063.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "lego-voyagers",
+            "title": "LEGO Voyagers",
+            "releaseDate": "15/09/2025",
+            "developers": [],
+            "publishers": ["Annapurna Interactive"],
+            "size": 3543348019,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/LEGO-Voyagers-2918966.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "lets-sing-2027",
+            "title": "Let's Sing 2027",
+            "releaseDate": "03/11/2026",
+            "developers": ["Voxler"],
+            "publishers": ["THQ Nordic"],
+            "size": 4194304000,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Let-s-Sing-2027-3171841.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "lets-sing-2027-hits-francais-et-internationaux",
+            "title": "Let's Sing 2027 – Hits français et internationaux",
+            "releaseDate": "03/11/2026",
+            "developers": ["Voxler"],
+            "publishers": ["THQ Nordic"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Let-s-Sing-2027-Hits-francais-et-internationaux-3170204.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "lets-sing-abba",
+            "title": "Let's Sing ABBA",
+            "releaseDate": "03/11/2026",
+            "developers": ["Voxler"],
+            "publishers": ["THQ Nordic"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Let-s-Sing-ABBA-3171854.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "lies-of-p-complete-edition",
+            "title": "Lies of P: Complete Edition",
+            "releaseDate": "06/08/2026",
+            "retailReleaseDate": "02/10/2026",
+            "developers": ["Neowiz", "Round8 Studio"],
+            "publishers": ["Neowiz"],
+            "size": 40326135808,
+            "gameCodes": { "jp": "LB-AA8UA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Lies-of-P-Complete-Edition-3109443.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "listen-up-we-tried-to-make-those-games-even-more-extreme-some-things-have-to-be-learned-the-hard-way",
+            "title": "Listen Up! We Tried to Make \"Those Games\" Even More Extreme! Some Things Have to Be Learned the Hard Way!",
+            "releaseDate": "03/12/2026",
+            "developers": [],
+            "publishers": ["D3 Publisher"],
+            "size": 775946240,
+            "sizeApproximate": true,
+            "localizedTitles": {
+                "fr": "Écoutez ! On a essayé de rendre « Ces jeux » encore plus extrêmes ! Certaines choses doivent être apprises à la dure !"
+            },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/ECOUTEZ-ON-A-ESSAYE-DE-RENDRE-CES-JEUX-ENCORE-PLUS-EXTREMES-CERTAINES-CHOSES-DOIVENT-ETRE-APPRISES-A-LA-DURE--3250719.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "little-nightmares-enhanced-edition-complete-edition",
+            "title": "Little Nightmares Enhanced Edition Complete Edition",
+            "releaseDate": "10/10/2025",
+            "developers": ["Engine Software"],
+            "publishers": ["Bandai Namco Entertainment"],
+            "size": 4827643904,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Little-Nightmares-Enhanced-Edition-Complete-Edition-2935560.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "little-nightmares-ii-enhanced-edition",
+            "title": "Little Nightmares II Enhanced Edition",
+            "releaseDate": "29/05/2026",
+            "developers": ["Tarsier Studios"],
+            "publishers": ["Bandai Namco Entertainment"],
+            "size": 4724464026,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Little-Nightmares-II-Enhanced-Edition-3110082.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "little-nightmares-iii",
+            "title": "Little Nightmares III",
+            "releaseDate": "10/10/2025",
+            "developers": ["Supermassive Games"],
+            "publishers": ["Bandai Namco Entertainment"],
+            "size": 11504975872,
+            "gameCodes": { "jp": "LP-AAMSA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Little-Nightmares-III-2898361.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "little-nightmares-iii-mirror-edition",
+            "title": "Little Nightmares III – Mirror Edition",
+            "releaseDate": "10/10/2025",
+            "developers": ["Supermassive Games"],
+            "publishers": ["Bandai Namco Entertainment"],
+            "size": 11504975872,
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "little-rocket-lab-nintendo-switch-2-edition",
+            "title": "Little Rocket Lab – Nintendo Switch 2 Edition",
+            "releaseDate": "10/12/2025",
+            "developers": ["No More Robots"],
+            "publishers": ["No More Robots"],
+            "size": 2684354560,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Little-Rocket-Lab-Nintendo-Switch-2-Edition-2976860.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "lollipop-chainsaw-repop-nintendo-switch-2-edition",
+            "title": "Lollipop Chainsaw RePOP – Nintendo Switch 2 Edition",
+            "releaseDate": "28/05/2026",
+            "developers": ["Dragami Games"],
+            "publishers": ["Dragami Games"],
+            "size": 19472056320,
+            "gameCodes": { "jp": "LN-BBRCA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/LOLLIPOP-CHAINSAW-RePOP-Nintendo-Switch-2-Edition-3092763.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "look-outside",
+            "title": "Look Outside",
+            "releaseDate": "30/10/2026",
+            "developers": [],
+            "publishers": ["Devolver Digital"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Look-Outside-3227954.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "lords-of-the-fallen-ii",
+            "title": "Lords of the Fallen II",
+            "releaseDate": "2027",
+            "developers": [],
+            "publishers": ["CI Games"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Lords-of-the-Fallen-II-3111545.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "lorelei-and-the-laser-eyes-nintendo-switch-2-edition",
+            "title": "Lorelei and the Laser Eyes – Nintendo Switch 2 Edition",
+            "releaseDate": "23/04/2026",
+            "developers": [],
+            "publishers": ["Annapurna Interactive"],
+            "size": 1610612736,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Lorelei-and-the-Laser-Eyes-Nintendo-Switch-2-Edition-3080549.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "lous-lagoon-nintendo-switch-2-edition",
+            "title": "Lou's Lagoon – Nintendo Switch 2 Edition",
+            "releaseDate": "27/08/2026",
+            "developers": [],
+            "publishers": ["Megabit Publishing"],
+            "size": 22011707392,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Lou-s-Lagoon-Nintendo-Switch-2-Edition-3141379.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "lover-kiss-endless-memories",
+            "title": "LoveR Kiss: Endless Memories",
+            "releaseDate": "27/11/2025",
+            "developers": ["Dragami Games"],
+            "publishers": ["Dragami Games"],
+            "size": null,
+            "gameCodes": { "jp": "LB-BQ2ZA" },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "lynked-banner-of-the-spark-nintendo-switch-2-edition",
+            "title": "Lynked: Banner of the Spark – Nintendo Switch 2 Edition",
+            "releaseDate": "12/09/2025",
+            "developers": [],
+            "publishers": ["Dreamhaven"],
+            "size": 4402341478,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Lynked-Banner-of-the-Spark-Nintendo-Switch-2-Edition-2916211.html"
+            },
+            "gameTypes": ["digital"]
+        }
+    ]
+}

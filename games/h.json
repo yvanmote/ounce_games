@@ -1,0 +1,434 @@
+{
+    "games": [
+        {
+            "id": "hades-ii-nintendo-switch-2-edition",
+            "title": "Hades II – Nintendo Switch 2 Edition",
+            "releaseDate": "25/09/2025",
+            "retailReleaseDate": "20/11/2025",
+            "developers": ["Supergiant Games"],
+            "publishers": ["Supergiant Games", "Nintendo"],
+            "size": 11610882048,
+            "gameCodes": { "jp": "LN-BA3FA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Hades-II-Nintendo-Switch-2-Edition-2792021.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "handy-hockey",
+            "title": "Handy Hockey",
+            "releaseDate": "31/07/2025",
+            "developers": [],
+            "publishers": ["ITL"],
+            "size": 136314880,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Handy-Hockey-2880674.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "harold-halibut",
+            "title": "Harold Halibut",
+            "releaseDate": "12/11/2026",
+            "developers": ["Slow Bros."],
+            "publishers": ["Slow Bros."],
+            "size": 50787988275,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Harold-Halibut-3236746.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "harvest-moon-echoes-of-teradea-nintendo-switch-2-edition",
+            "title": "Harvest Moon: Echoes of Teradea – Nintendo Switch 2 Edition",
+            "releaseDate": "15/10/2026",
+            "developers": ["Appci Corporation"],
+            "publishers": ["Natsume Inc."],
+            "size": 3670016000,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Harvest-Moon-Echoes-of-Teradea-Nintendo-Switch-2-Edition-3197072.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "hasbro-games-junior-collection",
+            "title": "Hasbro Games Junior Collection",
+            "releaseDate": "06/11/2026",
+            "developers": ["Casual Brothers"],
+            "publishers": ["Outright Games"],
+            "size": 1105199104,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Hasbro-Games-Junior-Collection-3157482.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "haste",
+            "title": "Haste",
+            "releaseDate": "01/04/2026",
+            "developers": ["Landfall"],
+            "publishers": ["Landfall"],
+            "size": 2791728742,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Haste-3064397.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "haunted-paws",
+            "title": "Haunted Paws",
+            "releaseDate": "05/2027",
+            "developers": [],
+            "publishers": ["LazyFlock"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Haunted-Paws-3226311.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "heartworm",
+            "title": "Heartworm",
+            "releaseDate": "01/10/2026",
+            "developers": [],
+            "publishers": ["DreadXP"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Heartworm-3213205.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "heave-ho-2",
+            "title": "Heave Ho 2",
+            "releaseDate": "16/07/2026",
+            "developers": [],
+            "publishers": ["Devolver Digital"],
+            "size": 2684354560,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Heave-Ho-2-3139879.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "heave-ho-plus-heave-ho-2-bundle",
+            "title": "Heave Ho + Heave Ho 2 Bundle",
+            "releaseDate": "06/08/2026",
+            "developers": [],
+            "publishers": ["Devolver Digital"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Heave-Ho-Heave-Ho-2-Bundle-3158136.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "hela-of-mice-and-magic",
+            "title": "Hela: of Mice & Magic",
+            "releaseDate": "01/12/2026",
+            "developers": ["Windup Games"],
+            "publishers": ["Knight's Peak"],
+            "size": 7340032000,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Hela-of-Mice-Magic-3211796.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "hela-of-mice-and-magic-harmony-edition",
+            "title": "Hela: of Mice & Magic – Harmony Edition",
+            "releaseDate": "01/12/2026",
+            "developers": ["Windup Games"],
+            "publishers": ["Knight's Peak"],
+            "size": 7340032000,
+            "sizeApproximate": true,
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "hell-is-us",
+            "title": "Hell Is Us",
+            "releaseDate": "08/10/2026",
+            "developers": ["Rogue Factor"],
+            "publishers": ["Nacon"],
+            "size": 25445793792,
+            "gameCodes": { "eu": "LP-ABTUA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Hell-is-Us-3182915.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "hello-kitty-island-adventure-nintendo-switch-2-edition",
+            "title": "Hello Kitty Island Adventure – Nintendo Switch 2 Edition",
+            "releaseDate": "13/11/2025",
+            "developers": ["Sunblink"],
+            "publishers": ["Sunblink"],
+            "size": 5721030656,
+            "gameCodes": { "jp": "LN-BELHA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Hello-Kitty-Island-Adventure-Nintendo-Switch-2-Edition-2963361.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "hello-kitty-island-adventure-friendship-bundle-nintendo-switch-2-edition",
+            "title": "Hello Kitty Island Adventure – Friendship Bundle – Nintendo Switch 2 Edition",
+            "releaseDate": "13/11/2025",
+            "retailReleaseDate": "15/10/2026",
+            "developers": ["Sunblink"],
+            "publishers": ["Sunblink"],
+            "size": null,
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "hello-kitty-party-land",
+            "title": "Hello Kitty Party Land",
+            "releaseDate": "29/10/2026",
+            "developers": ["G-Style"],
+            "publishers": ["Bandai Namco Entertainment"],
+            "size": 6291456000,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Hello-Kitty-Party-Land-3147419.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "herdling-nintendo-switch-2-edition",
+            "title": "Herdling – Nintendo Switch 2 Edition",
+            "releaseDate": "12/11/2026",
+            "developers": ["Okomotive"],
+            "publishers": ["Panic"],
+            "size": 3006477107,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Herdling-Nintendo-Switch-2-Edition-3242106.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "high-on-life-2",
+            "title": "High on Life 2",
+            "releaseDate": "01/07/2026",
+            "developers": ["Squanch Games"],
+            "publishers": ["Squanch Games"],
+            "size": 42282778624,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/High-On-Life-2-3027965.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "high-on-life-nintendo-switch-2-edition",
+            "title": "High on Life – Nintendo Switch 2 Edition",
+            "releaseDate": "28/08/2025",
+            "retailReleaseDate": "23/06/2026",
+            "developers": ["Squanch Games"],
+            "publishers": ["Squanch Games"],
+            "size": 32801554432,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/High-On-Life-Nintendo-Switch-2-Edition-2909641.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "hitman-absolution",
+            "title": "Hitman: Absolution",
+            "releaseDate": "22/10/2026",
+            "retailReleaseDate": "2027",
+            "developers": ["IO Interactive"],
+            "publishers": ["IO Interactive", "Limited Run Games"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Hitman-Absolution-Nintendo-Switch-2-Edition-3226990.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "hitman-world-of-assassination-signature-edition",
+            "title": "Hitman: World of Assassination – Signature Edition",
+            "releaseDate": "05/06/2025",
+            "developers": ["IO Interactive"],
+            "publishers": ["IO Interactive"],
+            "size": 59298021376,
+            "gameCodes": { "jp": "LP-AAM3A" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/HITMAN-World-of-Assassination-Signature-Edition-2792849.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "hoa-2",
+            "title": "Hoa 2",
+            "releaseDate": "31/03/2027",
+            "developers": ["Skrollcat Studio"],
+            "publishers": ["PM Studios"],
+            "size": null,
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "hogwarts-legacy",
+            "title": "Hogwarts Legacy",
+            "releaseDate": "05/06/2025",
+            "developers": ["Avalanche Software"],
+            "publishers": ["Warner Bros. Games"],
+            "size": 24809308160,
+            "localizedTitles": {
+                "fr": "Hogwarts Legacy : L'Héritage de Poudlard"
+            },
+            "gameCodes": { "jp": "LP-AAFQA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Hogwarts-Legacy-L-Heritage-de-Poudlard-2797135.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "hollow-knight-nintendo-switch-2-edition",
+            "title": "Hollow Knight – Nintendo Switch 2 Edition",
+            "releaseDate": "05/02/2026",
+            "retailReleaseDate": "27/11/2026",
+            "developers": ["Team Cherry"],
+            "publishers": ["Team Cherry"],
+            "size": 1610612736,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Hollow-Knight-Nintendo-Switch-2-Edition-3016593.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "hollow-knight-silksong-nintendo-switch-2-edition",
+            "title": "Hollow Knight: Silksong – Nintendo Switch 2 Edition",
+            "releaseDate": "04/09/2025",
+            "retailReleaseDate": "27/11/2026",
+            "developers": ["Team Cherry"],
+            "publishers": ["Team Cherry"],
+            "size": 4439670784,
+            "gameCodes": { "jp": "LN-AUSUA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Hollow-Knight-Silksong-Nintendo-Switch-2-Edition-2908803.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "hololive-treasure-mountain-megapack-nintendo-switch-2-edition",
+            "title": "hololive Treasure Mountain MegaPack – Nintendo Switch 2 Edition",
+            "releaseDate": "17/09/2026",
+            "developers": [],
+            "publishers": ["CCMC"],
+            "size": 4294967296,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/hololive-Treasure-Mountain-MegaPack-Nintendo-Switch-2-Edition-3199757.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "holovillage-our-cozy-days",
+            "title": "holoVillage: Our Cozy Days",
+            "releaseDate": "21/10/2026",
+            "developers": [],
+            "publishers": ["CCMC"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/holoVillage-Our-Cozy-Days-3222895.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "hot-wheels-infinite-rush",
+            "title": "Hot Wheels: Infinite Rush",
+            "releaseDate": "10/09/2026",
+            "developers": ["Milestone"],
+            "publishers": ["Milestone"],
+            "size": 13654556672,
+            "gameCodes": { "jp": "LP-ABMKA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/HOT-WHEELS-Infinite-Rush-3150480.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "house-flipper-2",
+            "title": "House Flipper 2",
+            "releaseDate": "15/10/2026",
+            "developers": ["Frozen District"],
+            "publishers": ["Frozen District"],
+            "size": 12240656794,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/House-Flipper-2-3203188.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "house-flipper-2-plus-sakura-dlc",
+            "title": "House Flipper 2 + Sakura DLC",
+            "releaseDate": "15/10/2026",
+            "retailReleaseDate": "04/12/2026",
+            "developers": ["Frozen District"],
+            "publishers": ["Frozen District"],
+            "size": 12240656794,
+            "sizeApproximate": true,
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "human-fall-flat-nintendo-switch-2-edition",
+            "title": "Human Fall Flat – Nintendo Switch 2 Edition",
+            "releaseDate": "19/03/2026",
+            "retailReleaseDate": "23/10/2026",
+            "developers": ["No Brakes Games"],
+            "publishers": ["Curve Games"],
+            "size": 5046586573,
+            "sizeApproximate": true,
+            "gameCodes": { "jp": "LN-AFJWB" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Human-Fall-Flat-Nintendo-Switch-2-Edition-3054059.html"
+            },
+            "gameTypes": ["physical"],
+            "regionalEditions": {
+                "jp": { "releaseDate": "01/10/2026", "retailReleaseDate": "03/12/2026" }
+            }
+        },
+        {
+            "id": "hyrule-warriors-age-of-calamity-definitive-edition",
+            "title": "Hyrule Warriors: Age of Calamity - Definitive Edition",
+            "releaseDate": "25/02/2027",
+            "developers": ["Omega Force"],
+            "publishers": ["Koei Tecmo", "Nintendo"],
+            "size": 23622320128,
+            "sizeApproximate": true,
+            "localizedTitles": {
+                "fr": "Hyrule Warriors : L'Ère du Fléau – Édition ultime"
+            },
+            "gameCodes": { "jp": "LP-ACPEA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Hyrule-Warriors-L-Ere-du-Fleau-Edition-ultime-3188822.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "hyrule-warriors-age-of-imprisonment",
+            "title": "Hyrule Warriors: Age of Imprisonment",
+            "releaseDate": "06/11/2025",
+            "developers": ["AAA Games Studio"],
+            "publishers": ["Koei Tecmo", "Nintendo"],
+            "size": 46735032320,
+            "localizedTitles": {
+                "fr": "Hyrule Warriors : Les Chroniques du Sceau"
+            },
+            "gameCodes": { "jp": "LB-AAGAA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Hyrule-Warriors-Les-Chroniques-du-Sceau-2789659.html"
+            },
+            "gameTypes": ["physical"]
+        }
+    ]
+}

@@ -1,0 +1,849 @@
+{
+    "games": [
+        {
+            "id": "d-topia",
+            "title": "D-topia",
+            "releaseDate": "14/07/2026",
+            "developers": [],
+            "publishers": ["Annapurna Interactive"],
+            "size": 2147483648,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/D-topia-3115298.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "daemon-x-machina-titanic-scion",
+            "title": "Daemon X Machina: Titanic Scion",
+            "releaseDate": "05/09/2025",
+            "developers": ["Marvelous First Studio"],
+            "publishers": ["Marvelous"],
+            "size": 28379709440,
+            "gameCodes": { "jp": "LB-AAG6A" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Daemon-X-Machina-Titanic-Scion-2849025.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "daemon-x-machina-titanic-scion-limited-edition",
+            "title": "Daemon X Machina: Titanic Scion – Limited Edition",
+            "releaseDate": "05/09/2025",
+            "developers": ["Marvelous First Studio"],
+            "publishers": ["Marvelous"],
+            "size": 28379709440,
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "daisenryaku-ssb-2",
+            "title": "Daisenryaku SSB 2",
+            "releaseDate": "25/11/2026",
+            "developers": [],
+            "publishers": ["SystemSoft Beta"],
+            "size": 5476083302,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Daisenryaku-SSB-2-3252339.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "danganronpa-22",
+            "title": "Danganronpa 2×2",
+            "releaseDate": "14/01/2027",
+            "developers": ["Gemdrops", "Too Kyo Games", "Spike Chunsoft"],
+            "publishers": ["Spike Chunsoft"],
+            "size": null,
+            "gameCodes": { "jp": "LP-ABBEA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Danganronpa-2x2-3263526.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "dark-auction-nintendo-switch-2-edition",
+            "title": "Dark Auction – Nintendo Switch 2 Edition",
+            "releaseDate": "10/06/2026",
+            "developers": ["IzanagiGames"],
+            "publishers": ["Good Smile Company"],
+            "size": 8428453888,
+            "gameCodes": { "jp": "LN-BRXMA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Dark-Auction-Nintendo-Switch-2-Edition-3104698.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "darkest-dungeon-ii-nintendo-switch-2-edition",
+            "title": "Darkest Dungeon II – Nintendo Switch 2 Edition",
+            "releaseDate": "22/10/2026",
+            "developers": [],
+            "publishers": ["Red Hook Studios"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Darkest-Dungeon-II-Nintendo-Switch-2-Edition-3226401.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "darwins-paradox",
+            "title": "Darwin's Paradox!",
+            "releaseDate": "02/04/2026",
+            "developers": ["ZeDrimeTim"],
+            "publishers": ["Konami"],
+            "size": 6634340352,
+            "gameCodes": { "jp": "LB-ABAFA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Darwin-s-Paradox--3027230.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "dave-the-diver-complete-edition",
+            "title": "Dave the Diver: Complete Edition",
+            "releaseDate": "06/11/2025",
+            "retailReleaseDate": "08/10/2026",
+            "developers": ["Mintrocket"],
+            "publishers": ["Mintrocket"],
+            "size": 9448928051,
+            "sizeApproximate": true,
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "dave-the-diver-collectors-edition",
+            "title": "Dave the Diver – Collector's Edition",
+            "releaseDate": "06/11/2025",
+            "retailReleaseDate": "08/10/2026",
+            "developers": ["Mintrocket"],
+            "publishers": ["Mintrocket"],
+            "size": 9448928051,
+            "sizeApproximate": true,
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "dave-the-diver-nintendo-switch-2-edition",
+            "title": "Dave the Diver – Nintendo Switch 2 Edition",
+            "releaseDate": "06/11/2025",
+            "developers": ["Mintrocket"],
+            "publishers": ["Mintrocket"],
+            "size": 9448928051,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/DAVE-THE-DIVER-Nintendo-Switch-2-Edition-2957273.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "dayz-cool-edition",
+            "title": "DayZ: Cool Edition",
+            "releaseDate": "20/08/2026",
+            "developers": ["Bohemia Interactive"],
+            "publishers": ["Bohemia Interactive"],
+            "size": 17394617549,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/DayZ-Cool-Edition-3158041.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "dead-age-2",
+            "title": "Dead Age 2",
+            "releaseDate": "18/08/2026",
+            "developers": [],
+            "publishers": ["Headup Games"],
+            "size": 1610612736,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Dead-Age-2-3177293.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "deadzone-rogue",
+            "title": "Deadzone: Rogue",
+            "releaseDate": "17/03/2026",
+            "developers": ["Prophecy Games"],
+            "publishers": ["Prophecy Games"],
+            "size": 9985798963,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Deadzone-Rogue-3040363.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "dear-me-i-was",
+            "title": "Dear me, I was…",
+            "releaseDate": "31/07/2025",
+            "developers": [],
+            "publishers": ["Arc System Works"],
+            "size": 4080218931,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Dear-me-I-was--2879690.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "deck-of-haunts",
+            "title": "Deck of Haunts",
+            "releaseDate": "08/10/2026",
+            "developers": [],
+            "publishers": ["DANGEN Entertainment"],
+            "size": 1181116006,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Deck-of-Haunts-3207708.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "decollate-decoration",
+            "title": "Decollate Decoration",
+            "releaseDate": "16/07/2026",
+            "developers": ["Kemco"],
+            "publishers": ["Kemco"],
+            "size": 285212672,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Decollate-Decoration-3141588.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "deep-rock-galactic-survivor-nintendo-switch-2-edition",
+            "title": "Deep Rock Galactic: Survivor – Nintendo Switch 2 Edition",
+            "releaseDate": "09/10/2026",
+            "developers": [],
+            "publishers": ["Ghost Ship Publishing"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Deep-Rock-Galactic-Survivor-Nintendo-Switch-2-Edition-3218757.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "deltarune",
+            "title": "Deltarune",
+            "releaseDate": "05/06/2025",
+            "developers": ["Toby Fox"],
+            "publishers": ["8-4"],
+            "size": 1025507328,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/DELTARUNE-2805493.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "demeo-x-dungeons-and-dragons-battlemarked",
+            "title": "Demeo x Dungeons & Dragons: Battlemarked",
+            "releaseDate": "16/06/2026",
+            "developers": ["Resolution Games"],
+            "publishers": ["Resolution Games"],
+            "size": 7945689498,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Demeo-x-Dungeons-Dragons-Battlemarked-3113875.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "demon-castle-story-nintendo-switch-2-edition",
+            "title": "Demon Castle Story – Nintendo Switch 2 Edition",
+            "releaseDate": "09/04/2026",
+            "developers": ["Kairosoft"],
+            "publishers": ["Kairosoft"],
+            "size": 272629760,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Demon-Castle-Story-Nintendo-Switch-2-Edition-3064687.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "demon-slayer-kimetsu-no-yaiba-the-hinokami-chronicles-2-nintendo-switch-2-edition",
+            "title": "Demon Slayer -Kimetsu no Yaiba- The Hinokami Chronicles 2 – Nintendo Switch 2 Edition",
+            "releaseDate": "29/10/2026",
+            "developers": ["CyberConnect2"],
+            "publishers": ["Sega"],
+            "size": 47352014438,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Demon-Slayer-Kimetsu-no-Yaiba-The-Hinokami-Chronicles-2-Nintendo-Switch-2-Edition-3232311.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "demon-turf",
+            "title": "Demon Turf",
+            "releaseDate": "22/12/2026",
+            "developers": ["Fabraz"],
+            "publishers": ["Playtonic Friends"],
+            "size": 2254857830,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Demon-Turf-3256975.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "denshattack",
+            "title": "Denshattack!",
+            "releaseDate": "15/07/2026",
+            "developers": [],
+            "publishers": ["Fireshine Games"],
+            "size": 8482560410,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Denshattack--3037822.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "desolus",
+            "title": "DESOLUS",
+            "releaseDate": "15/10/2026",
+            "developers": [],
+            "publishers": ["The Quantum Astrophysicists Guild"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/DESOLUS-3214376.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "destroy-all-humans",
+            "title": "Destroy All Humans!",
+            "releaseDate": "23/06/2026",
+            "developers": ["Black Forest Games"],
+            "publishers": ["THQ Nordic"],
+            "size": 9705619456,
+            "gameCodes": { "jp": "LP-ABSBB" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Destroy-All-Humans--3127148.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "destroy-all-humans-2-reprobed",
+            "title": "Destroy All Humans! 2: Reprobed",
+            "releaseDate": "15/09/2026",
+            "developers": ["Black Forest Games"],
+            "publishers": ["THQ Nordic"],
+            "size": 21861761024,
+            "gameCodes": { "jp": "LP-ABSCB" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Destroy-All-Humans-2-Reprobed-3170631.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "devil-may-cry-5-devil-hunter-edition",
+            "title": "Devil May Cry 5 Devil Hunter Edition",
+            "releaseDate": "23/06/2026",
+            "developers": ["Capcom"],
+            "publishers": ["Capcom"],
+            "size": 29938941952,
+            "gameCodes": { "jp": "LP-ABQBA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Devil-May-Cry-5-Devil-Hunter-Edition-3109582.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "diablo-iv-age-of-hatred-collection",
+            "title": "Diablo IV: Age of Hatred Collection",
+            "releaseDate": "15/09/2026",
+            "developers": ["Blizzard Entertainment"],
+            "publishers": ["Blizzard Entertainment"],
+            "size": 74517682586,
+            "sizeApproximate": true,
+            "localizedTitles": {
+                "fr": "Diablo IV : collection Age of Hatred"
+            },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Diablo-IV-collection-Age-of-Hatred-3196404.html"
+            },
+            "gameTypes": ["codeInABox"]
+        },
+        {
+            "id": "dicevaders",
+            "title": "Dicevaders",
+            "releaseDate": "29/09/2026",
+            "developers": [],
+            "publishers": ["Playstack"],
+            "size": 1395864371,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Dicevaders-3205757.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "digimon-story-time-stranger",
+            "title": "Digimon Story: Time Stranger",
+            "releaseDate": "10/07/2026",
+            "developers": ["Media.Vision"],
+            "publishers": ["Bandai Namco Entertainment"],
+            "size": 14844690432,
+            "gameCodes": { "jp": "LP-ABLAA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Digimon-Story-Time-Stranger-3016718.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "dinkum-nintendo-switch-2-edition",
+            "title": "Dinkum – Nintendo Switch 2 Edition",
+            "releaseDate": "23/04/2026",
+            "developers": [],
+            "publishers": ["Krafton"],
+            "size": 1288490189,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Dinkum-Nintendo-Switch-2-Edition-3079946.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "disgaea-7-complete",
+            "title": "Disgaea 7 Complete",
+            "releaseDate": "10/10/2025",
+            "developers": ["Nippon Ichi Software"],
+            "publishers": ["NIS America"],
+            "size": 8214544384,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Disgaea-7-Complete-2896549.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "disgaea-7-complete-deluxe-edition",
+            "title": "Disgaea 7 Complete – Deluxe Edition",
+            "releaseDate": "10/10/2025",
+            "developers": ["Nippon Ichi Software"],
+            "publishers": ["NIS America"],
+            "size": 8214544384,
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "disgaea-mayhem",
+            "title": "Disgaea Mayhem",
+            "releaseDate": "23/07/2026",
+            "developers": ["Nippon Ichi Software"],
+            "publishers": ["NIS America"],
+            "size": 2473590784,
+            "gameCodes": { "jp": "LP-AA6ZA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Disgaea-Mayhem-3137759.html"
+            },
+            "gameTypes": ["gameKeyCard"],
+            "regionalEditions": {
+                "jp": { "releaseDate": "29/01/2026" }
+            }
+        },
+        {
+            "id": "disgaea-mayhem-deluxe-edition",
+            "title": "Disgaea Mayhem – Deluxe Edition",
+            "releaseDate": "23/07/2026",
+            "developers": ["Nippon Ichi Software"],
+            "publishers": ["NIS America"],
+            "size": 2473590784,
+            "gameCodes": { "jp": "LP-AA6ZA" },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "disney-dreamlight-valley-nintendo-switch-2-edition",
+            "title": "Disney Dreamlight Valley – Nintendo Switch 2 Edition",
+            "releaseDate": "25/03/2026",
+            "developers": [],
+            "publishers": ["Gameloft"],
+            "size": 26414048870,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Disney-Dreamlight-Valley-Nintendo-Switch-2-Edition-3059211.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "disney-dreamlight-valley-cozy-edition",
+            "title": "Disney Dreamlight Valley – Cozy Edition",
+            "releaseDate": "13/11/2026",
+            "developers": [],
+            "publishers": ["Gameloft"],
+            "size": null,
+            "gameTypes": ["codeInABox"]
+        },
+        {
+            "id": "disney-pixar-toy-story-3-complete-edition",
+            "title": "Disney/Pixar Toy Story 3 Complete Edition",
+            "releaseDate": "15/10/2026",
+            "developers": [],
+            "publishers": ["Atari"],
+            "size": 8160437862,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Disney-Pixar-Toy-Story-3-Complete-Edition-3157626.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "disney-pixar-toy-story-retro-roundup",
+            "title": "Disney/Pixar Toy Story: Retro Roundup!",
+            "releaseDate": "15/10/2026",
+            "developers": [],
+            "publishers": ["Atari"],
+            "size": 7623566950,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Disney-Pixar-Toy-Story-Retro-Roundup--3169930.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "disney-pixar-toy-story-retro-roundup-plus-toy-story-3-complete-edition-double-pack",
+            "title": "Disney/Pixar Toy Story: Retro Roundup! + Toy Story 3 Complete Edition Double Pack",
+            "releaseDate": "15/10/2026",
+            "developers": ["Digital Eclipse"],
+            "publishers": ["Atari"],
+            "size": 15784004812,
+            "sizeApproximate": true,
+            "gameCodes": { "eu": "LB-ACXHA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Disney-Pixar-Toy-Story-Retro-Roundup-Toy-Story-3-Complete-Edition-Double-Pack-3178966.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "disney-speedstorm-nintendo-switch-2-edition",
+            "title": "Disney Speedstorm – Nintendo Switch 2 Edition",
+            "releaseDate": "15/07/2026",
+            "developers": ["Gameloft"],
+            "publishers": ["Gameloft"],
+            "size": 7730941133,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Disney-Speedstorm-Nintendo-Switch-2-Edition-3140886.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "dispatch-nintendo-switch-2-edition",
+            "title": "Dispatch – Nintendo Switch 2 Edition",
+            "releaseDate": "29/01/2026",
+            "developers": ["AdHoc Studio"],
+            "publishers": ["AdHoc Studio"],
+            "size": 29420525978,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Dispatch-Nintendo-Switch-2-Edition-2991427.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "dispatch-nintendo-switch-2-edition-steelbook-edition",
+            "title": "Dispatch – Nintendo Switch 2 Edition – Steelbook Edition",
+            "releaseDate": null,
+            "developers": ["AdHoc Studio"],
+            "publishers": ["AdHoc Studio", "PM Studios"],
+            "size": 29420525978,
+            "sizeApproximate": true,
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "divinity-original-sin-2-nintendo-switch-2-edition",
+            "title": "Divinity: Original Sin 2 – Nintendo Switch 2 Edition",
+            "releaseDate": "15/12/2025",
+            "developers": ["Larian Studios"],
+            "publishers": ["Larian Studios"],
+            "size": 32749125632,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Divinity-Original-Sin-2-Nintendo-Switch-2-Edition-2988295.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "dogpile",
+            "title": "Dogpile",
+            "releaseDate": "20/08/2026",
+            "developers": [],
+            "publishers": ["Foot Games"],
+            "size": 872415232,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Dogpile-3178815.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "dokapon-kingdom-connect-2",
+            "title": "Dokapon Kingdom: Connect 2",
+            "releaseDate": "2027",
+            "developers": ["Sting"],
+            "publishers": ["Idea Factory International"],
+            "size": null,
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "donkey-kong-bananza",
+            "title": "Donkey Kong Bananza",
+            "releaseDate": "17/07/2025",
+            "developers": ["Nintendo EPD"],
+            "publishers": ["Nintendo"],
+            "size": 9626976256,
+            "gameCodes": { "jp": "LB-AAACA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Donkey-Kong-Bananza-2785804.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "dosa-divas",
+            "title": "Dosa Divas",
+            "releaseDate": "14/04/2026",
+            "developers": ["Outerloop Games"],
+            "publishers": ["Outerloop Games"],
+            "size": 1825361101,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Dosa-Divas-3052171.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "drag-x-drive",
+            "title": "Drag x Drive",
+            "releaseDate": "14/08/2025",
+            "developers": ["Nintendo EPD"],
+            "publishers": ["Nintendo"],
+            "size": 2040109466,
+            "sizeApproximate": true,
+            "gameCodes": { "eu": "LB-AAAQA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Drag-x-Drive-2785803.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "dragon-ball-sparking-zero",
+            "title": "Dragon Ball: Sparking! Zero",
+            "releaseDate": "14/11/2025",
+            "developers": ["Spike Chunsoft"],
+            "publishers": ["Bandai Namco Entertainment"],
+            "size": 12905873408,
+            "gameCodes": { "jp": "LP-AAGYA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/DRAGON-BALL-Sparking-ZERO-2882381.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "dragon-quest-hd-2d-erdrick-trilogy-collection",
+            "title": "Dragon Quest HD-2D Erdrick Trilogy Collection",
+            "releaseDate": "30/10/2025",
+            "developers": [],
+            "publishers": ["Square Enix"],
+            "size": null,
+            "localizedTitles": {
+                "fr": "Dragon Quest – Pack trilogie d'Elric HD-2D"
+            },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/DRAGON-QUEST-Pack-trilogie-d-Elric-HD-2D-2949177.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "dragon-quest-heroes-tornekos-mystery-dungeon-classic-hd",
+            "title": "Dragon Quest Heroes: Torneko's Mystery Dungeon – Classic HD",
+            "releaseDate": "09/09/2026",
+            "developers": [],
+            "publishers": ["Square Enix"],
+            "size": 706740224,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Dragon-Quest-Heroes-Torneko-s-Mystery-Dungeon-Classic-HD-3184009.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "dragon-quest-i-and-ii-hd-2d-remake",
+            "title": "Dragon Quest I & II HD-2D Remake",
+            "releaseDate": "30/10/2025",
+            "developers": ["Square Enix"],
+            "publishers": ["Square Enix"],
+            "size": 17546870784,
+            "gameCodes": { "jp": "LP-AAVSA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/DRAGON-QUEST-I-II-HD-2D-Remake-2909901.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "dragon-quest-monsters-the-withered-world",
+            "title": "Dragon Quest Monsters: The Withered World",
+            "releaseDate": "03/12/2026",
+            "developers": ["Square Enix"],
+            "publishers": ["Square Enix"],
+            "size": 12582912000,
+            "sizeApproximate": true,
+            "localizedTitles": {
+                "fr": "Dragon Quest Monsters : Le royaume de Boisflétri"
+            },
+            "gameCodes": { "eu": "LP-ABLCA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/DRAGON-QUEST-MONSTERS-Le-royaume-de-Boisfletri-3187785.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "dragon-quest-vii-reimagined",
+            "title": "Dragon Quest VII Reimagined",
+            "releaseDate": "05/02/2026",
+            "developers": ["Square Enix"],
+            "publishers": ["Square Enix"],
+            "size": 6400507904,
+            "gameCodes": { "jp": "LP-AASVA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/DRAGON-QUEST-VII-Reimagined-2915159.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "dragon-quest-xi-s-echoes-of-an-elusive-age-definitive-edition",
+            "title": "Dragon Quest XI S: Echoes of an Elusive Age – Definitive Edition",
+            "releaseDate": "24/09/2026",
+            "developers": ["Square Enix"],
+            "publishers": ["Square Enix"],
+            "size": 24894242816,
+            "localizedTitles": {
+                "fr": "Dragon Quest XI S : Les Combattants de la destinée – Édition ultime"
+            },
+            "gameCodes": { "jp": "LP-AANVA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/DRAGON-QUEST-XI-S-Les-Combattants-de-la-destinee-Edition-ultime-3108411.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "dragon-spira-nintendo-switch-2-edition",
+            "title": "Dragon Spira – Nintendo Switch 2 Edition",
+            "releaseDate": "17/12/2026",
+            "developers": [],
+            "publishers": ["Kemco"],
+            "size": 486539264,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Dragon-Spira-Nintendo-Switch-2-Edition-3274371.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "dragons-dogma-2-dark-arisen",
+            "title": "Dragon's Dogma 2: Dark Arisen",
+            "releaseDate": "09/10/2026",
+            "developers": ["Capcom"],
+            "publishers": ["Capcom"],
+            "size": 53247737856,
+            "gameCodes": { "jp": "LP-ABW6B" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Dragon-s-Dogma-2-Dark-Arisen-3110779.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "draw-king",
+            "title": "Draw King",
+            "releaseDate": "05/02/2026",
+            "developers": [],
+            "publishers": ["Takahiro Miyazawa"],
+            "size": 2576980378,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Draw-King-3017154.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "dread-delusion",
+            "title": "Dread Delusion",
+            "releaseDate": "17/03/2026",
+            "developers": [],
+            "publishers": ["DreadXP"],
+            "size": 860880896,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Dread-Delusion-3052167.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "dream-town-island-nintendo-switch-2-edition",
+            "title": "Dream Town Island – Nintendo Switch 2 Edition",
+            "releaseDate": "21/05/2026",
+            "developers": ["Kairosoft"],
+            "publishers": ["Kairosoft"],
+            "size": 227540992,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Dream-Town-Island-Nintendo-Switch-2-Edition-3104864.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "dungeon-village-2-nintendo-switch-2-edition",
+            "title": "Dungeon Village 2 – Nintendo Switch 2 Edition",
+            "releaseDate": "23/07/2026",
+            "developers": ["Kairosoft"],
+            "publishers": ["Kairosoft"],
+            "size": 357564416,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-a-telecharger-sur-Nintendo-Switch/Dungeon-Village-2-Nintendo-Switch-2-Edition-3146014.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "duskfade",
+            "title": "Duskfade",
+            "releaseDate": "13/08/2026",
+            "developers": [],
+            "publishers": ["Fireshine Games"],
+            "size": 7408818586,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Duskfade-3127139.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "dynasty-warriors-3-complete-edition-remastered",
+            "title": "Dynasty Warriors 3: Complete Edition Remastered",
+            "releaseDate": "01/10/2026",
+            "developers": ["Omega Force"],
+            "publishers": ["Koei Tecmo"],
+            "size": 30832328704,
+            "gameCodes": { "eu": "LP-ABCVA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/DYNASTY-WARRIORS-3-Complete-Edition-Remastered-3185656.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "dynasty-warriors-origins",
+            "title": "Dynasty Warriors: Origins",
+            "releaseDate": "22/01/2026",
+            "developers": ["Omega Force"],
+            "publishers": ["Koei Tecmo"],
+            "size": 23242735616,
+            "gameCodes": { "eu": "LP-AA9TA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/DYNASTY-WARRIORS-ORIGINS-2987854.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        }
+    ]
+}

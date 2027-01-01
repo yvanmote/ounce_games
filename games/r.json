@@ -1,0 +1,634 @@
+{
+    "games": [
+        {
+            "id": "r-type-dimensions-iii",
+            "title": "R-Type Dimensions III",
+            "releaseDate": "19/05/2026",
+            "developers": ["KRITZELKRATZ 3000"],
+            "publishers": ["ININ Games"],
+            "size": 4088397824,
+            "gameCodes": { "jp": "LB-ABTHB" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/R-Type-Dimensions-III-3082761.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "r-type-tactics-i-ii-cosmos-nintendo-switch-2-edition",
+            "title": "R-Type Tactics I – II Cosmos – Nintendo Switch 2 Edition",
+            "releaseDate": "18/06/2026",
+            "developers": ["Granzella"],
+            "publishers": ["Granzella"],
+            "size": 28615639040,
+            "gameCodes": { "jp": "LP-ABF9A" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-a-telecharger-sur-Nintendo-Switch/R-Type-Tactics-I-II-Cosmos-Nintendo-Switch-2-Edition-3122736.html"
+            },
+            "gameTypes": ["gameKeyCard"],
+            "regionalEditions": {
+                "jp": { "releaseDate": "12/03/2026" }
+            }
+        },
+        {
+            "id": "raccoin-chaos-max-edition",
+            "title": "RACCOIN: Chaos Max Edition",
+            "releaseDate": "10/11/2026",
+            "developers": [],
+            "publishers": ["Playstack"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/RACCOIN-Chaos-Max-Edition-3227368.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "raidou-remastered-the-mystery-of-the-soulless-army",
+            "title": "Raidou Remastered: The Mystery of the Soulless Army",
+            "releaseDate": "19/06/2025",
+            "developers": ["Atlus"],
+            "publishers": ["Atlus", "Sega"],
+            "size": 13698596864,
+            "gameCodes": { "jp": "LP-AATRA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/RAIDOU-Remastered-The-Mystery-of-the-Soulless-Army-2807785.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "raidou-remastered-the-mystery-of-the-soulless-army-collectors-edition",
+            "title": "Raidou Remastered: The Mystery of the Soulless Army – Collector's Edition",
+            "releaseDate": "19/06/2025",
+            "developers": ["Atlus"],
+            "publishers": ["Atlus", "Sega", "Limited Run Games"],
+            "size": 13698596864,
+            "gameCodes": { "jp": "LB-AATRA" },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "ratatan",
+            "title": "Ratatan",
+            "releaseDate": "14/10/2026",
+            "developers": ["Ratata Arts"],
+            "publishers": ["Game Source Entertainment"],
+            "size": 1825361101,
+            "sizeApproximate": true,
+            "gameCodes": { "jp": "LB-ABY4A" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Ratatan-3194253.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "ravenswatch",
+            "title": "Ravenswatch",
+            "releaseDate": "10/12/2026",
+            "developers": ["Passtech Games"],
+            "publishers": ["Nacon"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Ravenswatch-Nintendo-Switch-2-Edition-3264884.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "rayman-legends-retold",
+            "title": "Rayman Legends Retold",
+            "releaseDate": "03/12/2026",
+            "developers": ["Ubisoft Milan", "Ubisoft Montpellier"],
+            "publishers": ["Ubisoft"],
+            "size": 25165824000,
+            "sizeApproximate": true,
+            "gameCodes": { "jp": "LP-ABLMA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Rayman-Legends-Retold-3110638.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "rayman-legends-retold-deluxe-edition",
+            "title": "Rayman Legends Retold – Deluxe Edition",
+            "releaseDate": "03/12/2026",
+            "developers": [],
+            "publishers": ["Ubisoft"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Rayman-Legends-Retold-Deluxe-Edition-3260773.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "rayman-legends-retold-launch-edition",
+            "title": "Rayman Legends Retold – Launch Edition",
+            "releaseDate": "03/12/2026",
+            "developers": ["Ubisoft Milan", "Ubisoft Montpellier"],
+            "publishers": ["Ubisoft"],
+            "size": 25165824000,
+            "sizeApproximate": true,
+            "gameCodes": { "jp": "LP-ABLMA" },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "red-dead-redemption-nintendo-switch-2-edition",
+            "title": "Red Dead Redemption – Nintendo Switch 2 Edition",
+            "releaseDate": "02/12/2025",
+            "retailReleaseDate": "29/05/2026",
+            "developers": ["Rockstar Games"],
+            "publishers": ["Rockstar Games"],
+            "size": 12455405158,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Red-Dead-Redemption-Nintendo-Switch-2-Edition-2977386.html"
+            },
+            "gameTypes": ["codeInABox"]
+        },
+        {
+            "id": "reanimal",
+            "title": "Reanimal",
+            "releaseDate": "13/02/2026",
+            "developers": ["Tarsier Studios"],
+            "publishers": ["THQ Nordic"],
+            "size": 9714008064,
+            "gameCodes": { "jp": "LP-AAH5B" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/REANIMAL-2994010.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "reanimal-deluxe-edition",
+            "title": "Reanimal – Deluxe Edition",
+            "releaseDate": "13/02/2026",
+            "developers": ["Tarsier Studios"],
+            "publishers": ["THQ Nordic"],
+            "size": 9714008064,
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "reanimal-collectors-edition",
+            "title": "Reanimal – Collector's Edition",
+            "releaseDate": "13/02/2026",
+            "developers": ["Tarsier Studios"],
+            "publishers": ["THQ Nordic"],
+            "size": 9714008064,
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "reel-fishing-days-of-summer-nintendo-switch-2-edition",
+            "title": "Reel Fishing: Days of Summer – Nintendo Switch 2 Edition",
+            "releaseDate": "22/10/2026",
+            "developers": [],
+            "publishers": ["Natsume Inc."],
+            "size": 2791728742,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Reel-Fishing-Days-of-Summer-Nintendo-Switch-2-Edition-3226835.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "relayer-advanced-definitive-edition",
+            "title": "Relayer Advanced Definitive Edition",
+            "releaseDate": "25/09/2025",
+            "developers": [],
+            "publishers": ["Dragami Games"],
+            "size": 12777527706,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Relayer-Advanced-Definitive-Edition-2925081.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "remothered-red-nuns-legacy",
+            "title": "Remothered: Red Nun's Legacy",
+            "releaseDate": "03/12/2026",
+            "developers": ["Stormind Games"],
+            "publishers": ["Stormind Games"],
+            "size": 10896801792,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Remothered-Red-Nun-s-Legacy-3202733.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "remothered-red-nuns-legacy-deluxe-edition",
+            "title": "Remothered: Red Nun's Legacy – Deluxe Edition",
+            "releaseDate": "03/12/2026",
+            "developers": ["Stormind Games"],
+            "publishers": ["Stormind Games", "Just For Games"],
+            "size": 10896801792,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Remothered-Red-Nun-s-Legacy-Deluxe-Edition-3267302.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "resident-evil-2-deluxe-edition",
+            "title": "Resident Evil 2 Deluxe Edition",
+            "releaseDate": "16/10/2026",
+            "retailReleaseDate": "29/01/2027",
+            "developers": ["Capcom"],
+            "publishers": ["Capcom"],
+            "size": 15047065600,
+            "sizeApproximate": true,
+            "gameCodes": { "jp": "LP-ABQ3B" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Resident-Evil-2-Deluxe-Edition-3183632.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "resident-evil-3",
+            "title": "Resident Evil 3",
+            "releaseDate": "16/10/2026",
+            "retailReleaseDate": "29/01/2027",
+            "developers": ["Capcom"],
+            "publishers": ["Capcom"],
+            "size": 13946060800,
+            "sizeApproximate": true,
+            "gameCodes": { "jp": "LP-AB77B" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Resident-Evil-3-3183647.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "resident-evil-4-gold-edition",
+            "title": "Resident Evil 4 Gold Edition",
+            "releaseDate": "16/10/2026",
+            "retailReleaseDate": "29/01/2027",
+            "developers": ["Capcom"],
+            "publishers": ["Capcom"],
+            "size": 31142707200,
+            "sizeApproximate": true,
+            "gameCodes": { "jp": "LP-AB78B" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Resident-Evil-4-Gold-Edition-3183693.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "resident-evil-7-biohazard-gold-edition",
+            "title": "Resident Evil 7: Biohazard Gold Edition",
+            "releaseDate": "27/02/2026",
+            "developers": ["Capcom"],
+            "publishers": ["Capcom"],
+            "size": 22473080832,
+            "gameCodes": { "jp": "LP-ABASB" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Resident-Evil-7-biohazard-Gold-Edition-2950806.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "resident-evil-7-gold-edition-and-village-gold-edition",
+            "title": "Resident Evil 7 Gold Edition & Village Gold Edition",
+            "releaseDate": "01/04/2026",
+            "developers": [],
+            "publishers": ["Capcom"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Resident-Evil-7-Gold-Edition-Village-Gold-Edition-3062571.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "resident-evil-generation-pack",
+            "title": "Resident Evil: Generation Pack",
+            "releaseDate": "27/02/2026",
+            "developers": ["Capcom"],
+            "publishers": ["Capcom"],
+            "size": null,
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "resident-evil-requiem",
+            "title": "Resident Evil Requiem",
+            "releaseDate": "27/02/2026",
+            "developers": ["Capcom"],
+            "publishers": ["Capcom"],
+            "size": 30851203072,
+            "gameCodes": { "eu": "LP-AA2PB", "jp": "LP-AA2PA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Resident-Evil-Requiem-2915501.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "resident-evil-veronica",
+            "title": "Resident Evil Veronica",
+            "releaseDate": "2027",
+            "developers": [],
+            "publishers": ["Capcom"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Resident-Evil-Veronica-3134568.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "resident-evil-village-gold-edition",
+            "title": "Resident Evil Village Gold Edition",
+            "releaseDate": "27/02/2026",
+            "developers": ["Capcom"],
+            "publishers": ["Capcom"],
+            "size": 26342326272,
+            "gameCodes": { "jp": "LP-ABAUB" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Resident-Evil-Village-Gold-Edition-2950809.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "revamp-collectors-edition",
+            "title": "ReVamp – Collector's Edition",
+            "releaseDate": "31/05/2027",
+            "developers": ["Digital Sun"],
+            "publishers": ["Silver Lining Interactive"],
+            "size": null,
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "revamp-deluxe-edition",
+            "title": "ReVamp – Deluxe Edition",
+            "releaseDate": "31/05/2027",
+            "developers": ["Digital Sun"],
+            "publishers": ["Silver Lining Interactive"],
+            "size": null,
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "reverie-in-the-moonlight-nintendo-switch-2-edition",
+            "title": "Reverie in the Moonlight – Nintendo Switch 2 Edition",
+            "releaseDate": "19/11/2026",
+            "developers": [],
+            "publishers": ["room6"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Reverie-in-the-Moonlight-Nintendo-Switch-2-Edition-3221688.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "riders-republic",
+            "title": "Riders Republic",
+            "releaseDate": "09/12/2026",
+            "developers": ["Ubisoft Annecy"],
+            "publishers": ["Ubisoft"],
+            "size": 21796959027,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Riders-Republic-3244056.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "riders-republic-premium-edition",
+            "title": "Riders Republic – Premium Edition",
+            "releaseDate": "09/12/2026",
+            "developers": ["Ubisoft Annecy"],
+            "publishers": ["Ubisoft"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Riders-Republic-Premium-Edition-3252702.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "riichi-mahjong",
+            "title": "Riichi Mahjong",
+            "releaseDate": "27/05/2026",
+            "developers": [],
+            "publishers": ["D3 Publisher"],
+            "size": 897581056,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/RIICHI-MAHJONG-3108749.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "rippleisland-kyle-and-cals-restaurant",
+            "title": "RippleIsland Kyle and Cal's Restaurant",
+            "igdbTitle": "Ripple Island: Kyle and Cal’s Restaurant",
+            "releaseDate": "27/11/2025",
+            "developers": [],
+            "publishers": ["Sunsoft"],
+            "size": 2040109466,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/RippleIsland-Kyle-and-Cal-s-Restaurant-2969563.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "rise-of-the-tomb-raider-20-year-celebration",
+            "title": "Rise of the Tomb Raider: 20 Year Celebration",
+            "releaseDate": "09/06/2026",
+            "retailReleaseDate": "2027",
+            "developers": ["Crystal Dynamics"],
+            "publishers": ["Aspyr", "Limited Run Games"],
+            "size": 18897856102,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Rise-of-the-Tomb-Raider-20-Year-Celebration-3109152.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "rise-of-the-tomb-raider-20-year-celebration-collectors-edition",
+            "title": "Rise of the Tomb Raider: 20 Year Celebration – Collector's Edition",
+            "releaseDate": "09/06/2026",
+            "retailReleaseDate": "2027",
+            "developers": ["Crystal Dynamics"],
+            "publishers": ["Aspyr", "Limited Run Games"],
+            "size": 18897856102,
+            "sizeApproximate": true,
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "rollercoaster-tycoon-3-complete-edition",
+            "title": "RollerCoaster Tycoon 3: Complete Edition",
+            "releaseDate": "16/12/2026",
+            "developers": ["Frontier Developments"],
+            "publishers": ["Atari"],
+            "size": 2147483648,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/RollerCoaster-Tycoon-3-Complete-Edition-3269097.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "rollercoaster-tycoon-classic-nintendo-switch-2-edition",
+            "title": "RollerCoaster Tycoon Classic – Nintendo Switch 2 Edition",
+            "releaseDate": "28/05/2026",
+            "developers": [],
+            "publishers": ["Atari"],
+            "size": 446693376,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/RollerCoaster-Tycoon-Classic-Nintendo-Switch-2-Edition-3110092.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "romancing-saga-2-revenge-of-the-seven-nintendo-switch-2-edition",
+            "title": "Romancing SaGa 2: Revenge of the Seven – Nintendo Switch 2 Edition",
+            "releaseDate": "31/07/2025",
+            "developers": [],
+            "publishers": ["Square Enix"],
+            "size": 10737418240,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Romancing-SaGa-2-Revenge-of-the-Seven-Nintendo-Switch-2-Edition-2882156.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "romancing-saga-3-destinies-united",
+            "title": "Romancing SaGa 3: Destinies United",
+            "releaseDate": "04/02/2027",
+            "developers": ["Square Enix"],
+            "publishers": ["Square Enix"],
+            "size": 18454937600,
+            "sizeApproximate": true,
+            "gameCodes": { "jp": "LP-ABQPA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Romancing-SaGa-3-Destinies-United-3184771.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "rooftops-alleys-the-parkour-game-nintendo-switch-2-edition",
+            "title": "Rooftops & Alleys: The Parkour Game – Nintendo Switch 2 Edition",
+            "releaseDate": "10/11/2026",
+            "developers": [],
+            "publishers": ["Shine Research"],
+            "size": 2576980378,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Rooftops-Alleys-The-Parkour-Game-Nintendo-Switch-2-Edition-3239941.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "rotwood",
+            "title": "Rotwood",
+            "releaseDate": "03/03/2026",
+            "developers": ["Klei Entertainment"],
+            "publishers": ["Klei Entertainment"],
+            "size": 2254857830,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Rotwood-3037803.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "royal-revolt-survivors",
+            "title": "Royal Revolt Survivors",
+            "releaseDate": "16/03/2026",
+            "developers": [],
+            "publishers": ["Headup Games"],
+            "size": 1825361101,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Royal-Revolt-Survivors-3046067.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "rudolph-the-red-nosed-reindeer-holiday-play-edition",
+            "title": "Rudolph the Red-Nosed Reindeer – Holiday Play Edition",
+            "releaseDate": "16/10/2026",
+            "developers": [],
+            "publishers": ["GameMill Entertainment"],
+            "size": 85983232,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Rudolph-the-Red-Nosed-Reindeer-Holiday-Play-Edition-3203903.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "rugby-league-26",
+            "title": "Rugby League 26",
+            "releaseDate": "05/06/2026",
+            "developers": ["Big Ant Studios"],
+            "publishers": ["Big Ant Studios"],
+            "size": 30064771072,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Rugby-League-26-3111271.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "run-for-money-hunter-vs-runner-which-side-will-you-win-with",
+            "title": "\"Run for Money\": Hunter VS Runner! Which Side Will You Win With!?",
+            "releaseDate": "29/01/2026",
+            "developers": [],
+            "publishers": ["D3 Publisher"],
+            "size": 1610612736,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/-Run-for-Money-Hunter-VS-Runner-Which-Side-Will-You-Win-With--3013516.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "rune-factory-guardians-of-azuma-nintendo-switch-2-edition",
+            "title": "Rune Factory: Guardians of Azuma – Nintendo Switch 2 Edition",
+            "releaseDate": "05/06/2025",
+            "developers": ["Marvelous"],
+            "publishers": ["Marvelous"],
+            "size": 19400753152,
+            "gameCodes": { "jp": "LN-BEWEA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Rune-Factory-Guardians-of-Azuma-Nintendo-Switch-2-Edition-2807475.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "runescape-dragonwilds",
+            "title": "RuneScape: Dragonwilds",
+            "releaseDate": "15/09/2026",
+            "developers": ["Jagex"],
+            "publishers": ["Jagex"],
+            "size": 32427003085,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/RuneScape-Dragonwilds-3110764.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "rushing-beat-x-return-of-brawl-brothers",
+            "title": "Rushing Beat X: Return of Brawl Brothers",
+            "releaseDate": "19/03/2026",
+            "developers": ["City Connection"],
+            "publishers": ["Clear River Games"],
+            "size": 3752853504,
+            "gameCodes": { "jp": "LB-AAXUA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Rushing-Beat-X-Return-of-Brawl-Brothers-3042777.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "rv-there-yet",
+            "title": "RV There Yet?",
+            "releaseDate": "29/10/2026",
+            "developers": [],
+            "publishers": ["Nuggets Entertainment"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/RV-There-Yet-3229417.html"
+            },
+            "gameTypes": ["digital"]
+        }
+    ]
+}

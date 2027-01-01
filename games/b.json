@@ -1,0 +1,514 @@
+{
+    "games": [
+        {
+            "id": "back-to-the-dawn",
+            "title": "Back to the Dawn",
+            "releaseDate": "05/03/2026",
+            "developers": ["Metal Head Games"],
+            "publishers": ["Clouded Leopard Entertainment", "Spiral Up Games"],
+            "size": 2230321152,
+            "gameCodes": { "jp": "LP-ABLJA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Back-to-the-Dawn-3015380.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "balatro",
+            "title": "Balatro",
+            "releaseDate": "25/02/2026",
+            "developers": [],
+            "publishers": ["Playstack"],
+            "size": 128974848,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Balatro-3037082.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "ball-x-pit-nintendo-switch-2-edition",
+            "title": "BALL x PIT – Nintendo Switch 2 Edition",
+            "releaseDate": "28/10/2025",
+            "developers": [],
+            "publishers": ["Devolver Digital"],
+            "size": 857735168,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/BALL-x-PIT-Nintendo-Switch-2-Edition-2949433.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "banchou-tactics-lion-heart",
+            "title": "Banchou Tactics: Lion Heart",
+            "releaseDate": "10/09/2026",
+            "developers": [],
+            "publishers": ["Corecell"],
+            "size": 6335076762,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Banchou-Tactics-Lion-Heart-3198129.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "bandit-trap",
+            "title": "Bandit Trap",
+            "releaseDate": "30/04/2026",
+            "developers": ["Picomy"],
+            "publishers": ["PM Studios"],
+            "size": 4717543424,
+            "gameCodes": { "jp": "LB-AAXVA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Bandit-Trap-3070564.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "bang-bang-bandits-nintendo-switch-2-edition",
+            "title": "Bang! Bang! Bandits – Nintendo Switch 2 Edition",
+            "releaseDate": "19/03/2026",
+            "developers": ["Nippon Columbia"],
+            "publishers": ["Nippon Columbia"],
+            "size": 8366587904,
+            "gameCodes": { "jp": "LN-BJ6FA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/BANG-BANG-BANDITS-Nintendo-Switch-2-Edition-3047115.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "baptiste",
+            "title": "Baptiste",
+            "releaseDate": "25/03/2027",
+            "retailReleaseDate": "31/03/2027",
+            "developers": ["Digital Dreams", "Firenut Games"],
+            "publishers": ["Firenut Games", "Tesura"],
+            "size": null,
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "baptiste-collectors-edition",
+            "title": "Baptiste – Collector's Edition",
+            "releaseDate": "31/03/2027",
+            "developers": ["Digital Dreams", "Firenut Games"],
+            "publishers": ["Firenut Games", "Tesura"],
+            "size": null,
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "barbie-rewind",
+            "title": "Barbie Rewind",
+            "releaseDate": "18/11/2026",
+            "developers": [],
+            "publishers": ["Atari"],
+            "size": 8160437862,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Barbie-Rewind-3246146.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "battle-spirits-crossover",
+            "title": "Battle Spirits Crossover",
+            "releaseDate": "07/10/2026",
+            "developers": [],
+            "publishers": ["FuRyu"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Battle-Spirits-Crossover-3216599.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "beyblade-x-evobattle-nintendo-switch-2-edition",
+            "title": "Beyblade X Evobattle – Nintendo Switch 2 Edition",
+            "releaseDate": "12/01/2026",
+            "developers": [],
+            "publishers": ["FuRyu"],
+            "size": 5368709120,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/BEYBLADE-X-EVOBATTLE-Nintendo-Switch-2-Edition-3000796.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "beyond-the-dark-nightwatch",
+            "title": "Beyond the Dark: Nightwatch",
+            "releaseDate": "22/10/2026",
+            "developers": ["Atlantis Studio"],
+            "publishers": ["Atlantis Studio"],
+            "size": 7301444403,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Beyond-the-Dark-Nightwatch-3218745.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "big-hops-together",
+            "title": "Big Hops Together",
+            "releaseDate": "24/12/2026",
+            "developers": ["Luckshot Games"],
+            "publishers": ["Luckshot Games"],
+            "size": 3758096384,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Big-Hops-Together-3256408.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "big-walk",
+            "title": "Big Walk",
+            "releaseDate": "04/08/2026",
+            "developers": ["House House"],
+            "publishers": ["Panic"],
+            "size": 4187593114,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Big-Walk-3132961.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "bioeden",
+            "title": "BioEden",
+            "releaseDate": "03/09/2026",
+            "developers": [],
+            "publishers": ["Focus Entertainment"],
+            "size": 3435973837,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/BioEden-3177280.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "blazblue-entropy-effect-x-nintendo-switch-2-edition",
+            "title": "BlazBlue Entropy Effect X – Nintendo Switch 2 Edition",
+            "releaseDate": "13/08/2026",
+            "developers": [],
+            "publishers": ["91Act"],
+            "size": 18253611008,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Blazblue-Entropy-Effect-X-Nintendo-Switch-2-Edition-3140932.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "blood-dungeon-nintendo-switch-2-edition",
+            "title": "Blood Dungeon – Nintendo Switch 2 Edition",
+            "releaseDate": "25/08/2026",
+            "developers": ["Messhof"],
+            "publishers": ["Messhof"],
+            "size": 283115520,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Blood-Dungeon-Nintendo-Switch-2-Edition-3181502.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "blood-refreshed-supply-nintendo-switch-2-edition",
+            "title": "Blood: Refreshed Supply – Nintendo Switch 2 Edition",
+            "releaseDate": "07/05/2026",
+            "developers": [],
+            "publishers": ["Atari"],
+            "size": 1395864371,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Blood-Refreshed-Supply-Nintendo-Switch-2-Edition-3092759.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "blue-prince",
+            "title": "Blue Prince",
+            "releaseDate": "03/03/2026",
+            "retailReleaseDate": "09/10/2026",
+            "developers": ["Dogubomb"],
+            "publishers": ["Raw Fury"],
+            "size": 4080218931,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Blue-Prince-3037699.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "blue-reflection-quartet",
+            "title": "Blue Reflection Quartet",
+            "releaseDate": "30/07/2026",
+            "developers": [],
+            "publishers": ["Koei Tecmo"],
+            "size": 37258841293,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/BLUE-REFLECTION-Quartet-3125873.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "blueys-happy-snaps",
+            "title": "Bluey's Happy Snaps",
+            "releaseDate": "15/10/2026",
+            "developers": ["Gameloft"],
+            "publishers": ["Gameloft"],
+            "size": 3764387840,
+            "sizeApproximate": true,
+            "localizedTitles": {
+                "fr": "Mission photo avec Bluey"
+            },
+            "gameCodes": { "eu": "LP-ABM6A" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Bluey-s-Happy-Snaps-3148289.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "blueys-happy-snaps-day-one-deluxe-edition",
+            "title": "Bluey's Happy Snaps – Day One Deluxe Edition",
+            "releaseDate": "15/10/2026",
+            "developers": ["Gameloft"],
+            "publishers": ["Gameloft"],
+            "size": 3764387840,
+            "sizeApproximate": true,
+            "localizedTitles": {
+                "fr": "Mission photo avec Bluey – Day One Deluxe Edition"
+            },
+            "gameCodes": { "eu": "LP-ABM6A" },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "blueys-quest-for-the-gold-pen",
+            "title": "Bluey's Quest for the Gold Pen",
+            "releaseDate": "28/05/2026",
+            "developers": ["Halfbrick Studios"],
+            "publishers": ["PM Studios"],
+            "size": 954204160,
+            "gameCodes": { "jp": "LB-ABURA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Bluey-s-Quest-For-The-Gold-Pen-3056376.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "bokura",
+            "title": "Bokura",
+            "releaseDate": "29/07/2026",
+            "developers": [],
+            "publishers": ["Kodansha"],
+            "size": 297795584,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/BOKURA-3146027.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "bokura-planet",
+            "title": "Bokura: Planet",
+            "releaseDate": "07/08/2025",
+            "developers": [],
+            "publishers": ["Kodansha"],
+            "size": 461373440,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/BOKURA-planet-2890055.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "borderlands-4",
+            "title": "Borderlands 4",
+            "releaseDate": null,
+            "developers": ["Gearbox Software"],
+            "publishers": ["2K"],
+            "size": null,
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "botany-manor-nintendo-switch-2-edition",
+            "title": "Botany Manor – Nintendo Switch 2 Edition",
+            "releaseDate": "02/07/2026",
+            "developers": [],
+            "publishers": ["Whitethorn Games"],
+            "size": 2040109466,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-a-telecharger-sur-Nintendo-Switch/Botany-Manor-Nintendo-Switch-2-Edition-3132952.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "braid-anniversary-edition-nintendo-switch-2-edition",
+            "title": "Braid, Anniversary Edition – Nintendo Switch 2 Edition",
+            "releaseDate": "14/02/2026",
+            "developers": ["Thekla"],
+            "publishers": ["Thekla"],
+            "size": 2362232013,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Braid-Anniversary-Edition-Nintendo-Switch-2-Edition-3028224.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "bravely-default-flying-fairy-hd-remaster",
+            "title": "Bravely Default: Flying Fairy HD Remaster",
+            "releaseDate": "05/06/2025",
+            "developers": ["Cattle Call"],
+            "publishers": ["Square Enix", "Nintendo"],
+            "size": 10002366464,
+            "gameCodes": { "jp": "LP-AAC4A" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/BRAVELY-DEFAULT-FLYING-FAIRY-HD-Remaster-2789461.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "brew-dash",
+            "title": "Brew & Dash",
+            "releaseDate": "11/12/2026",
+            "developers": [],
+            "publishers": ["Alchemy Games"],
+            "size": 519045120,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Brew-Dash-3244738.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "brigandine-abyss",
+            "title": "Brigandine: Abyss",
+            "releaseDate": "27/08/2026",
+            "developers": ["Happinet Corporation"],
+            "publishers": ["Happinet Corporation"],
+            "size": 7218397184,
+            "localizedTitles": {
+                "ja": "ブリガンダイン アビス"
+            },
+            "gameCodes": { "jp": "LB-AAXHA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/BRIGANDINE-ABYSS-3137766.html"
+            },
+            "gameTypes": ["gameKeyCard"],
+            "regionalEditions": {
+                "jp": { "gameTypes": ["physical"] }
+            }
+        },
+        {
+            "id": "brigandine-abyss-deluxe-edition",
+            "title": "Brigandine: Abyss – Deluxe Edition",
+            "releaseDate": "27/08/2026",
+            "developers": ["Happinet Corporation"],
+            "publishers": ["Happinet Corporation", "NIS America"],
+            "size": 7218397184,
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "broken-sword-shadow-of-the-templars-reforged-nintendo-switch-2-edition",
+            "title": "Broken Sword – Shadow of the Templars: Reforged – Nintendo Switch 2 Edition",
+            "releaseDate": "12/11/2025",
+            "developers": ["Revolution Software"],
+            "publishers": ["Revolution Software"],
+            "size": 6657199309,
+            "sizeApproximate": true,
+            "localizedTitles": {
+                "fr": "Les Chevaliers de Baphomet – L'Ombre des Templiers : Reforged – Nintendo Switch 2 Edition"
+            },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Les-Chevaliers-de-Baphomet-L-Ombre-des-Templiers-Reforged-Nintendo-Switch-2-Edition-2960866.html"
+            },
+            "gameTypes": ["digital"],
+            "igdbTitle": "Broken Sword: Shadow of the Templars Reforged"
+        },
+        {
+            "id": "brotato-nintendo-switch-2-edition",
+            "title": "Brotato – Nintendo Switch 2 Edition",
+            "releaseDate": "20/11/2025",
+            "developers": [],
+            "publishers": ["Seaven Studio"],
+            "size": 907018240,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Brotato-Nintendo-Switch-2-Edition-2970476.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "bubble-bobble-4-friends-the-baron-is-back-nintendo-switch-2-edition-plus-stardrop-mountain",
+            "title": "Bubble Bobble 4 Friends: The Baron is Back! – Nintendo Switch 2 Edition + Stardrop Mountain",
+            "releaseDate": "25/02/2027",
+            "developers": ["Taito"],
+            "publishers": ["Clear River Games"],
+            "size": null,
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "bubsy-4d",
+            "title": "Bubsy 4D",
+            "releaseDate": "22/05/2026",
+            "developers": ["Fabraz"],
+            "publishers": ["Atari"],
+            "size": 3015704576,
+            "gameCodes": { "jp": "LB-ABCFA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Bubsy-4D-3064405.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "bubsy-4d-pawsome-edition",
+            "title": "Bubsy 4D – Pawsome Edition",
+            "releaseDate": "22/05/2026",
+            "developers": ["Fabraz"],
+            "publishers": ["Atari"],
+            "size": 3015704576,
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "bubsy-4d-plus-bubsy-in-the-purrfect-collection",
+            "title": "Bubsy 4D + Bubsy in: The Purrfect Collection",
+            "releaseDate": "30/07/2026",
+            "developers": [],
+            "publishers": ["Atari"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Bubsy-4D-Bubsy-in-The-Purrfect-Collection-3152433.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "burger-bistro-story-nintendo-switch-2-edition",
+            "title": "Burger Bistro Story – Nintendo Switch 2 Edition",
+            "releaseDate": "08/10/2026",
+            "developers": [],
+            "publishers": ["Kairosoft"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Burger-Bistro-Story-Nintendo-Switch-2-Edition-3216699.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "burggeist-for-nintendo-switch-2",
+            "title": "Burggeist for Nintendo Switch 2",
+            "releaseDate": "27/10/2026",
+            "developers": ["Ghrian Studio"],
+            "publishers": ["Ghrian Studio"],
+            "size": 2469606195,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/BURGGEIST-for-Nintendo-Switch-2-3226620.html"
+            },
+            "gameTypes": ["digital"]
+        }
+    ]
+}

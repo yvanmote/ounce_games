@@ -1,0 +1,1481 @@
+{
+    "games": [
+        {
+            "id": "a-game-about-digging-a-hole-together",
+            "title": "A Game About Digging A Hole Together",
+            "releaseDate": "04/12/2026",
+            "developers": [],
+            "publishers": ["Rokaplay"],
+            "size": 851443712,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/A-Game-About-Digging-A-Hole-Together-3261254.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "a-little-to-the-left-nintendo-switch-2-edition",
+            "title": "A Little to the Left – Nintendo Switch 2 Edition",
+            "releaseDate": "09/11/2026",
+            "developers": [],
+            "publishers": ["Secret Mode"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/A-Little-to-the-Left-Nintendo-Switch-2-Edition-3238790.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "a-tower-full-of-cats",
+            "title": "A Tower Full of Cats",
+            "releaseDate": "28/10/2026",
+            "developers": [],
+            "publishers": ["Alchemy Games"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/A-Tower-Full-of-Cats-3226084.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "a-train-all-aboard-tourism-nintendo-switch-2-edition",
+            "title": "A-Train: All Aboard! Tourism – Nintendo Switch 2 Edition",
+            "releaseDate": "18/12/2025",
+            "developers": [],
+            "publishers": ["Artdink"],
+            "size": 3865470566,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/A-Train-All-Aboard-Tourism-Nintendo-Switch-2-Edition-2968766.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "absolum-nintendo-switch-2-edition",
+            "title": "Absolum – Nintendo Switch 2 Edition",
+            "releaseDate": "17/09/2026",
+            "developers": ["Guard Crush Games", "Supamonks"],
+            "publishers": ["Dotemu"],
+            "size": 6222249984,
+            "gameCodes": { "jp": "LN-BN47B" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Absolum-Nintendo-Switch-2-Edition-3200683.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "adorable-adventures",
+            "title": "Adorable Adventures",
+            "releaseDate": "12/11/2026",
+            "retailReleaseDate": "28/01/2027",
+            "developers": [],
+            "publishers": ["PQube"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Adorable-Adventures-3235238.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "aeterna-lucis",
+            "title": "Aeterna Lucis",
+            "releaseDate": "14/12/2026",
+            "developers": ["Aeternum Game Studios"],
+            "publishers": ["Aeternum Game Studios"],
+            "size": 8053063680,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Aeterna-Lucis-3249731.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "afl-26",
+            "title": "AFL 26",
+            "releaseDate": "31/03/2026",
+            "developers": ["Big Ant Studios"],
+            "publishers": ["Big Ant Studios"],
+            "size": 41768556954,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/AFL-26-3063623.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "agefield-high-rock-the-school",
+            "title": "Agefield High: Rock the School",
+            "releaseDate": "07/12/2026",
+            "developers": [],
+            "publishers": ["Perpetual Europe"],
+            "size": 8267812045,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Agefield-High-Rock-the-School-3261328.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "akiba-lost",
+            "title": "Akiba Lost",
+            "releaseDate": "16/09/2026",
+            "developers": [],
+            "publishers": ["Izanagi Games"],
+            "size": 21260088115,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/AKIBA-LOST-3182211.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "alien-rogue-incursion-evolved-edition",
+            "title": "Alien: Rogue Incursion Evolved Edition",
+            "releaseDate": "21/04/2026",
+            "developers": ["Survios"],
+            "publishers": ["Survios"],
+            "size": 26916945920,
+            "gameCodes": { "eu": "LB-ABTPA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Alien-Rogue-Incursion-Evolved-Edition-3077148.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "aliens-fireteam-elite-2",
+            "title": "Aliens: Fireteam Elite 2",
+            "releaseDate": "09/03/2027",
+            "developers": ["Cold Iron Studios"],
+            "publishers": ["Daybreak Game Company", "Fireshine Games"],
+            "size": null,
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "alphadia-f-nintendo-switch-2-edition",
+            "title": "Alphadia F – Nintendo Switch 2 Edition",
+            "releaseDate": "10/12/2026",
+            "developers": [],
+            "publishers": ["Kemco"],
+            "size": 1073741824,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Alphadia-F-Nintendo-Switch-2-Edition-3265431.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "alphadia-i-and-ii-nintendo-switch-2-edition",
+            "title": "Alphadia I & II – Nintendo Switch 2 Edition",
+            "releaseDate": "01/10/2026",
+            "developers": [],
+            "publishers": ["Kemco"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Alphadia-I-II-Nintendo-Switch-2-Edition-3213158.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "alphadia-iii-nintendo-switch-2-edition",
+            "title": "Alphadia III – Nintendo Switch 2 Edition",
+            "releaseDate": "19/11/2026",
+            "developers": [],
+            "publishers": ["Kemco"],
+            "size": 1073741824,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Alphadia-III-Nintendo-Switch-2-Edition-3248584.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "amanda-the-adventurer-3",
+            "title": "Amanda the Adventurer 3",
+            "releaseDate": "28/05/2026",
+            "developers": [],
+            "publishers": ["DreadXP"],
+            "size": 8375186227,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Amanda-the-Adventurer-3-3110086.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "amnesia-rebirth",
+            "title": "Amnesia: Rebirth",
+            "releaseDate": "30/04/2026",
+            "developers": [],
+            "publishers": ["Abylight"],
+            "size": 21367462298,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Amnesia-Rebirth-3074955.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "ancestors-the-humankind-odyssey",
+            "title": "Ancestors: The Humankind Odyssey",
+            "releaseDate": "08/12/2026",
+            "developers": ["Panache Digital Games"],
+            "publishers": ["Fictions"],
+            "size": 6764573491,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Ancestors-The-Humankind-Odyssey-3240187.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "and-roger",
+            "title": "and Roger",
+            "releaseDate": "17/06/2026",
+            "developers": [],
+            "publishers": ["Kodansha"],
+            "size": 685768704,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/and-Roger-3113834.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "animal-crossing-new-horizons-nintendo-switch-2-edition",
+            "title": "Animal Crossing: New Horizons – Nintendo Switch 2 Edition",
+            "releaseDate": "15/01/2026",
+            "developers": ["Nintendo EPD"],
+            "publishers": ["Nintendo"],
+            "size": 11621367808,
+            "gameCodes": { "jp": "LN-ACBAA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Animal-Crossing-New-Horizons-Nintendo-Switch-2-Edition-2950861.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "anomalith",
+            "title": "Anomalith",
+            "releaseDate": "28/10/2026",
+            "developers": [],
+            "publishers": ["FuRyu"],
+            "size": 100663296,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/ANOMALITH-3104819.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "another-crabs-treasure-nintendo-switch-2-edition",
+            "title": "Another Crab's Treasure – Nintendo Switch 2 Edition",
+            "releaseDate": "20/08/2026",
+            "developers": ["Aggro Crab Games"],
+            "publishers": ["Aggro Crab Games"],
+            "size": 5798205850,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Another-Crab-s-Treasure-Nintendo-Switch-2-Edition-3188653.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "another-eden-begins-nintendo-switch-2-edition",
+            "title": "Another Eden Begins – Nintendo Switch 2 Edition",
+            "releaseDate": "17/09/2026",
+            "developers": ["Studio Prisma"],
+            "publishers": ["Wright Flyer Studios"],
+            "size": 11914969088,
+            "gameCodes": { "jp": "LN-BRQYA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Another-Eden-Begins-Nintendo-Switch-2-Edition-3150434.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "apex-legends",
+            "title": "Apex Legends",
+            "releaseDate": "05/08/2025",
+            "developers": ["Respawn Entertainment"],
+            "publishers": ["Electronic Arts"],
+            "size": 99313778688,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Apex-Legends--2889572.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-ace-driver",
+            "title": "Arcade Archives 2: Ace Driver",
+            "releaseDate": "28/05/2026",
+            "developers": ["Namco"],
+            "publishers": ["Hamster Corporation"],
+            "size": 257949696,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-ACE-DRIVER-3109641.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-ace-driver-victory-lap",
+            "title": "Arcade Archives 2: Ace Driver: Victory Lap",
+            "releaseDate": "22/10/2026",
+            "developers": [],
+            "publishers": ["Hamster Corporation"],
+            "size": 256901120,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-ACE-DRIVER-VICTORY-LAP-3226733.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-adventure-canoe",
+            "title": "Arcade Archives 2: Adventure Canoe",
+            "releaseDate": "19/02/2026",
+            "developers": ["Taito"],
+            "publishers": ["Hamster Corporation"],
+            "size": 84934656,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-ADVENTURE-CANOE-3033246.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-air-combat-22",
+            "title": "Arcade Archives 2: Air Combat 22",
+            "releaseDate": "03/07/2025",
+            "developers": ["Namco"],
+            "publishers": ["Hamster Corporation"],
+            "size": 271581184,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives2-AIR-COMBAT-22-2866533.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-aqua-jet",
+            "title": "Arcade Archives 2: Aqua Jet",
+            "releaseDate": "14/08/2025",
+            "developers": ["Namco"],
+            "publishers": ["Hamster Corporation"],
+            "size": 355467264,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-AQUA-JET-2894451.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-arkanoid",
+            "title": "Arcade Archives 2: Arkanoid",
+            "releaseDate": "07/05/2026",
+            "developers": ["Taito"],
+            "publishers": ["Hamster Corporation"],
+            "size": 144703488,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-ARKANOID-3096684.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-arkanoid-revenge-of-doh",
+            "title": "Arcade Archives 2: Arkanoid: Revenge of Doh",
+            "releaseDate": "03/09/2026",
+            "developers": ["Taito"],
+            "publishers": ["Hamster Corporation"],
+            "size": 133169152,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-ARKANOID-REVENGE-OF-DOH-3189689.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-armadillo-racing",
+            "title": "Arcade Archives 2: Armadillo Racing",
+            "releaseDate": "23/07/2026",
+            "developers": ["Namco"],
+            "publishers": ["Hamster Corporation"],
+            "size": 335544320,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-ARMADILLO-RACING-3146976.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-balloon-bomber",
+            "title": "Arcade Archives 2: Balloon Bomber",
+            "releaseDate": "01/10/2026",
+            "developers": [],
+            "publishers": ["Hamster Corporation"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-BALLOON-BOMBER-3213193.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-battlantis",
+            "title": "Arcade Archives 2: Battlantis",
+            "releaseDate": "09/10/2025",
+            "developers": ["Konami"],
+            "publishers": ["Hamster Corporation"],
+            "size": 127926272,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-BATTLANTIS-2935322.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-bomb-bee",
+            "title": "Arcade Archives 2: Bomb Bee",
+            "releaseDate": "20/11/2025",
+            "developers": ["Namco"],
+            "publishers": ["Hamster Corporation"],
+            "size": 128974848,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-BOMB-BEE-2970470.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-bomb-jack-twin",
+            "title": "Arcade Archives 2: Bomb Jack Twin",
+            "releaseDate": "15/01/2026",
+            "developers": ["Tehkan"],
+            "publishers": ["Hamster Corporation"],
+            "size": 122683392,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-BOMB-JACK-TWIN-3004532.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-cameltry",
+            "title": "Arcade Archives 2: Cameltry",
+            "releaseDate": "04/06/2026",
+            "developers": ["Taito"],
+            "publishers": ["Hamster Corporation"],
+            "size": 126877696,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-CAMELTRY-3114513.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-combat-school",
+            "title": "Arcade Archives 2: Combat School",
+            "releaseDate": "06/08/2026",
+            "developers": ["Konami"],
+            "publishers": ["Hamster Corporation"],
+            "size": 124780544,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-COMBAT-SCHOOL-3157294.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-crazy-balloon",
+            "title": "Arcade Archives 2: Crazy Balloon",
+            "releaseDate": "01/10/2026",
+            "developers": [],
+            "publishers": ["Hamster Corporation"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-CRAZY-BALLOON-3213365.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-cyber-commando",
+            "title": "Arcade Archives 2: Cyber Commando",
+            "releaseDate": "30/04/2026",
+            "developers": ["Namco"],
+            "publishers": ["Hamster Corporation"],
+            "size": 206569472,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-CYBER-COMMANDO-3092346.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-cyber-cycles",
+            "title": "Arcade Archives 2: Cyber Cycles",
+            "releaseDate": "20/08/2026",
+            "developers": ["Namco"],
+            "publishers": ["Hamster Corporation"],
+            "size": 243269632,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-CYBER-CYCLES-3179365.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-dacholer",
+            "title": "Arcade Archives 2: Dacholer",
+            "releaseDate": "17/09/2026",
+            "developers": [],
+            "publishers": ["Hamster"],
+            "size": 186646528,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-DACHOLER-3200539.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-devastators",
+            "title": "Arcade Archives 2: Devastators",
+            "releaseDate": "19/03/2026",
+            "developers": ["Konami"],
+            "publishers": ["Hamster Corporation"],
+            "size": 90177536,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-DEVASTATORS-3054985.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-dirt-dash",
+            "title": "Arcade Archives 2: Dirt Dash",
+            "releaseDate": "26/11/2026",
+            "developers": [],
+            "publishers": ["Hamster Corporation"],
+            "size": 275775488,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-DIRT-DASH-3253723.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-elevator-action",
+            "title": "Arcade Archives 2: Elevator Action",
+            "releaseDate": "05/11/2026",
+            "developers": [],
+            "publishers": ["Hamster Corporation"],
+            "size": 92274688,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-ELEVATOR-ACTION-3236685.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-exzisus",
+            "title": "Arcade Archives 2: Exzisus",
+            "releaseDate": "05/11/2026",
+            "developers": [],
+            "publishers": ["Hamster Corporation"],
+            "size": 142606336,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-EXZISUS-3236537.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-final-lap",
+            "title": "Arcade Archives 2: Final Lap",
+            "releaseDate": "26/03/2026",
+            "developers": ["Namco"],
+            "publishers": ["Hamster Corporation"],
+            "size": 143654912,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-FINAL-LAP-3060650.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-front-line",
+            "title": "Arcade Archives 2: Front Line",
+            "releaseDate": "10/12/2026",
+            "developers": [],
+            "publishers": ["Hamster Corporation"],
+            "size": 96468992,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-FRONT-LINE-3264744.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-gaiapolis",
+            "title": "Arcade Archives 2: Gaiapolis",
+            "releaseDate": "24/12/2026",
+            "developers": [],
+            "publishers": ["Hamster Corporation"],
+            "size": 164626432,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-GAIAPOLIS-3276171.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-galactic-warriors",
+            "title": "Arcade Archives 2: Galactic Warriors",
+            "releaseDate": "13/11/2025",
+            "developers": ["Konami"],
+            "publishers": ["Hamster Corporation"],
+            "size": 88080384,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-GALACTIC-WARRIORS-2963496.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-gee-bee",
+            "title": "Arcade Archives 2: Gee Bee",
+            "releaseDate": "02/10/2025",
+            "developers": ["Namco"],
+            "publishers": ["Hamster Corporation"],
+            "size": 127926272,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-GEE-BEE-2930671.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-hyper-crash",
+            "title": "Arcade Archives 2: Hyper Crash",
+            "releaseDate": "09/07/2026",
+            "developers": ["Konami"],
+            "publishers": ["Hamster Corporation"],
+            "size": 93323264,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-HYPER-CRASH-3137702.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-karnov",
+            "title": "Arcade Archives 2: Karnov",
+            "releaseDate": "10/09/2026",
+            "developers": ["Data East"],
+            "publishers": ["Hamster Corporation"],
+            "size": 114294784,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-KARNOV-3194978.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-konami-gt",
+            "title": "Arcade Archives 2: Konami GT",
+            "releaseDate": "16/04/2026",
+            "developers": ["Konami"],
+            "publishers": ["Hamster Corporation"],
+            "size": 85983232,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-KONAMI-GT-3074981.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-labyrinth-runner",
+            "title": "Arcade Archives 2: Labyrinth Runner",
+            "releaseDate": "22/01/2026",
+            "developers": ["Konami"],
+            "publishers": ["Hamster Corporation"],
+            "size": 88080384,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-LABYRINTH-RUNNER-3010793.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-lady-bug",
+            "title": "Arcade Archives 2: Lady Bug",
+            "releaseDate": "02/07/2026",
+            "developers": ["Universal Entertainment"],
+            "publishers": ["Hamster Corporation"],
+            "size": 143654912,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-Lady-Bug-3132944.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-mach-breakers",
+            "title": "Arcade Archives 2: Mach Breakers",
+            "releaseDate": "04/09/2025",
+            "developers": ["Namco"],
+            "publishers": ["Hamster Corporation"],
+            "size": 426770432,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-MACH-BREAKERS-2910184.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-mega-zone",
+            "title": "Arcade Archives 2: Mega Zone",
+            "releaseDate": "12/02/2026",
+            "developers": ["Konami"],
+            "publishers": ["Hamster Corporation"],
+            "size": 90177536,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-MEGA-ZONE-3027213.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-midnight-landing",
+            "title": "Arcade Archives 2: Midnight Landing",
+            "releaseDate": "23/10/2025",
+            "developers": ["Taito"],
+            "publishers": ["Hamster Corporation"],
+            "size": 101711872,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-MIDNIGHT-LANDING-2946302.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-moon-shuttle",
+            "title": "Arcade Archives 2: Moon Shuttle",
+            "releaseDate": "25/06/2026",
+            "developers": ["Nichibutsu"],
+            "publishers": ["Hamster Corporation"],
+            "size": 88080384,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-MOON-SHUTTLE-3128642.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-mouser",
+            "title": "Arcade Archives 2: Mouser",
+            "releaseDate": "23/07/2026",
+            "developers": ["Universal Entertainment"],
+            "publishers": ["Hamster Corporation"],
+            "size": 126877696,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-MOUSER-3146991.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-mr-do",
+            "title": "Arcade Archives 2: Mr. Do!",
+            "releaseDate": "15/05/2026",
+            "developers": ["Universal Entertainment"],
+            "publishers": ["Hamster Corporation"],
+            "size": 159383552,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-Mr-Do--3101201.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-mr-dos-castle",
+            "title": "Arcade Archives 2: Mr. Do!'s Castle",
+            "releaseDate": "17/09/2026",
+            "developers": [],
+            "publishers": ["Hamster"],
+            "size": 111149056,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-Mr-Do-s-Castle-3201409.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-ninja-emaki",
+            "title": "Arcade Archives 2: Ninja Emaki",
+            "releaseDate": "20/08/2026",
+            "developers": ["Nichibutsu"],
+            "publishers": ["Hamster Corporation"],
+            "size": 137363456,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-NINJA-EMAKI-3179329.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-pinball-action",
+            "title": "Arcade Archives 2: Pinball Action",
+            "releaseDate": "13/08/2026",
+            "developers": ["Tehkan"],
+            "publishers": ["Hamster Corporation"],
+            "size": 179306496,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-PINBALL-ACTION-3174785.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-plump-pop",
+            "title": "Arcade Archives 2: Plump Pop",
+            "releaseDate": "05/03/2026",
+            "developers": ["Taito"],
+            "publishers": ["Hamster Corporation"],
+            "size": 104857600,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-PLUMP-POP-3043281.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-polaris",
+            "title": "Arcade Archives 2: Polaris",
+            "releaseDate": "09/04/2026",
+            "developers": ["Taito"],
+            "publishers": ["Hamster Corporation"],
+            "size": 104857600,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-POLARIS-3069315.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-quester",
+            "title": "Arcade Archives 2: Quester",
+            "releaseDate": "29/01/2026",
+            "developers": ["Namco"],
+            "publishers": ["Hamster Corporation"],
+            "size": 140509184,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-QUESTER-3017083.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-rack-em-up",
+            "title": "Arcade Archives 2: Rack 'Em Up",
+            "releaseDate": "11/06/2026",
+            "developers": ["Konami"],
+            "publishers": ["Hamster Corporation"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-RACK-EM-UP-3119739.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-radical-radial",
+            "title": "Arcade Archives 2: Radical Radial",
+            "releaseDate": "17/12/2026",
+            "developers": [],
+            "publishers": ["Hamster Corporation"],
+            "size": 154140672,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-RADICAL-RADIAL-3269932.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-rainbow-islands",
+            "title": "Arcade Archives 2: Rainbow Islands",
+            "releaseDate": "26/11/2026",
+            "developers": [],
+            "publishers": ["Hamster Corporation"],
+            "size": 195035136,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-RAINBOW-ISLANDS-3253024.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-rave-racer",
+            "title": "Arcade Archives 2: Rave Racer",
+            "releaseDate": "26/02/2026",
+            "developers": ["Namco"],
+            "publishers": ["Hamster Corporation"],
+            "size": 319815680,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-Rave-Racer-3039014.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-rezon",
+            "title": "Arcade Archives 2: Rezon",
+            "releaseDate": "12/11/2026",
+            "developers": [],
+            "publishers": ["Hamster Corporation"],
+            "size": 163577856,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-REZON-3242221.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-ridge-racer",
+            "title": "Arcade Archives 2: Ridge Racer",
+            "releaseDate": "05/06/2025",
+            "developers": ["Namco"],
+            "publishers": ["Hamster Corporation"],
+            "size": 286261248,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-RIDGE-RACER-2835912.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-ridge-racer-2",
+            "title": "Arcade Archives 2: Ridge Racer 2",
+            "releaseDate": "17/12/2026",
+            "developers": [],
+            "publishers": ["Hamster Corporation"],
+            "size": 254803968,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-RIDGE-RACER-2-3269970.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-rocn-rope",
+            "title": "Arcade Archives 2: Roc'n Rope",
+            "releaseDate": "11/12/2025",
+            "developers": ["Konami"],
+            "publishers": ["Hamster Corporation"],
+            "size": 85983232,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-ROC-N-ROPE-2986479.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-scion",
+            "title": "Arcade Archives 2: Scion",
+            "releaseDate": "30/10/2025",
+            "developers": ["Seibu Kaihatsu"],
+            "publishers": ["Hamster Corporation"],
+            "size": 100663296,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-SCION-2951461.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-scrambled-egg",
+            "title": "Arcade Archives 2: Scrambled Egg",
+            "releaseDate": "28/08/2025",
+            "developers": ["Technōs Japan"],
+            "publishers": ["Hamster Corporation"],
+            "size": 136314880,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-SCRAMBLED-EGG-2904291.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-seicross",
+            "title": "Arcade Archives 2: Seicross",
+            "releaseDate": "19/11/2026",
+            "developers": [],
+            "publishers": ["Hamster Corporation"],
+            "size": 146800640,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-SEICROSS-3248668.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-shot-rider",
+            "title": "Arcade Archives 2: Shot Rider",
+            "releaseDate": "12/11/2026",
+            "developers": [],
+            "publishers": ["Hamster Corporation"],
+            "size": 98566144,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-SHOT-RIDER-3242024.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-space-chaser",
+            "title": "Arcade Archives 2: Space Chaser",
+            "releaseDate": "10/12/2026",
+            "developers": [],
+            "publishers": ["Hamster Corporation"],
+            "size": 133169152,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-SPACE-CHASER-3264856.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-space-cyclone",
+            "title": "Arcade Archives 2: Space Cyclone",
+            "releaseDate": "18/06/2026",
+            "developers": ["Taito"],
+            "publishers": ["Hamster Corporation"],
+            "size": 109051904,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-SPACE-CYCLONE-3124790.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-space-invaders",
+            "title": "Arcade Archives 2: Space Invaders",
+            "releaseDate": "25/12/2025",
+            "developers": ["Taito"],
+            "publishers": ["Hamster Corporation"],
+            "size": 138412032,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-SPACE-INVADERS-2994836.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-space-invaders-part-2",
+            "title": "Arcade Archives 2: Space Invaders Part 2",
+            "releaseDate": "01/01/2026",
+            "developers": ["Taito"],
+            "publishers": ["Hamster Corporation"],
+            "size": 153092096,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-SPACE-INVADERS-PART-II-2996489.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-steel-worker",
+            "title": "Arcade Archives 2: Steel Worker",
+            "releaseDate": "18/09/2025",
+            "developers": ["Taito"],
+            "publishers": ["Hamster Corporation"],
+            "size": 85983232,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-STEEL-WORKER-2923748.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-stinger",
+            "title": "Arcade Archives 2: Stinger",
+            "releaseDate": "15/10/2026",
+            "developers": [],
+            "publishers": ["Hamster Corporation"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-STINGER-3222729.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-swimmer",
+            "title": "Arcade Archives 2: Swimmer",
+            "releaseDate": "29/10/2026",
+            "developers": [],
+            "publishers": ["Hamster Corporation"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-SWIMMER-3232184.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-syvalion",
+            "title": "Arcade Archives 2: Syvalion",
+            "releaseDate": "16/07/2026",
+            "developers": ["Taito"],
+            "publishers": ["Hamster Corporation"],
+            "size": 166723584,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-SYVALION-3141585.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-tag-team-wrestling",
+            "title": "Arcade Archives 2: Tag Team Wrestling",
+            "releaseDate": "21/05/2026",
+            "developers": ["Technōs Japan"],
+            "publishers": ["Hamster Corporation"],
+            "size": 109051904,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-TAG-TEAM-WRESTLING-3105806.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-tatakae-big-fighter",
+            "title": "Arcade Archives 2: Tatakae! Big Fighter",
+            "releaseDate": "28/05/2026",
+            "developers": ["Nichibutsu"],
+            "publishers": ["Hamster Corporation"],
+            "size": 192937984,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-Tatakae-Big-Fighter-3109639.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-tecmo-cup",
+            "title": "Arcade Archives 2: Tecmo Cup",
+            "releaseDate": "03/12/2026",
+            "developers": [],
+            "publishers": ["Hamster Corporation"],
+            "size": 155189248,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-TECMO-CUP-3259385.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-tekken",
+            "title": "Arcade Archives 2: Tekken",
+            "releaseDate": "25/06/2026",
+            "developers": ["Namco"],
+            "publishers": ["Hamster Corporation"],
+            "size": 495976448,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-TEKKEN-3128997.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-the-outfoxies",
+            "title": "Arcade Archives 2: The Outfoxies",
+            "releaseDate": "18/12/2025",
+            "developers": ["Namco"],
+            "publishers": ["Hamster Corporation"],
+            "size": 210763776,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-THE-OUTFOXIES-2992455.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-thundercade",
+            "title": "Arcade Archives 2: Thundercade",
+            "releaseDate": "15/10/2026",
+            "developers": [],
+            "publishers": ["Hamster Corporation"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-THUNDERCADE-3222663.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-tokyo-wars",
+            "title": "Arcade Archives 2: Tokyo Wars",
+            "releaseDate": "06/11/2025",
+            "developers": ["Namco"],
+            "publishers": ["Hamster Corporation"],
+            "size": 252706816,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-TOKYO-WARS-2957900.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-top-speed",
+            "title": "Arcade Archives 2: Top Speed",
+            "releaseDate": "05/02/2026",
+            "developers": ["Taito"],
+            "publishers": ["Hamster Corporation"],
+            "size": 133169152,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-TOP-SPEED-3022208.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-tx-1",
+            "title": "Arcade Archives 2: TX-1",
+            "releaseDate": "30/07/2026",
+            "developers": ["Tatsumi"],
+            "publishers": ["Hamster Corporation"],
+            "size": 149946368,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-TX-1-3151530.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-tx-1-v-8",
+            "title": "Arcade Archives 2: TX-1 V.8",
+            "releaseDate": "19/11/2026",
+            "developers": [],
+            "publishers": ["Hamster Corporation"],
+            "size": 104857600,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-TX-1-V-8-3248608.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-vball",
+            "title": "Arcade Archives 2: V'Ball",
+            "releaseDate": "13/08/2026",
+            "developers": ["Technōs Japan"],
+            "publishers": ["Hamster Corporation"],
+            "size": 126877696,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-V-BALL-3174751.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-video-hustler",
+            "title": "Arcade Archives 2: Video Hustler",
+            "releaseDate": "11/09/2025",
+            "developers": ["Konami"],
+            "publishers": ["Hamster Corporation"],
+            "size": 79691776,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-VIDEO-HUSTLER-2917697.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-wiz",
+            "title": "Arcade Archives 2: Wiz",
+            "releaseDate": "03/09/2026",
+            "developers": ["Seibu Kaihatsu"],
+            "publishers": ["Hamster Corporation"],
+            "size": 136314880,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-Wiz-3189640.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-xevious-3d-g",
+            "title": "Arcade Archives 2: Xevious 3D/G",
+            "releaseDate": "24/09/2026",
+            "developers": [],
+            "publishers": ["Hamster"],
+            "size": 316669952,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-XEVIOUS-3D-G-3207696.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "arcade-archives-2-xx-mission",
+            "title": "Arcade Archives 2: XX Mission",
+            "releaseDate": "17/12/2026",
+            "developers": [],
+            "publishers": ["Hamster Corporation"],
+            "size": 144703488,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Arcade-Archives-2-XX-MISSION-3273331.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "armatus",
+            "title": "Armatus",
+            "releaseDate": "07/01/2027",
+            "developers": [],
+            "publishers": ["Fictions"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Armatus-3224362.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "asdivine-knot-nintendo-switch-2-edition",
+            "title": "Asdivine Knot – Nintendo Switch 2 Edition",
+            "releaseDate": "03/09/2026",
+            "developers": ["Kemco"],
+            "publishers": ["Kemco"],
+            "size": 510656512,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Asdivine-Knot-Nintendo-Switch-2-Edition-3184243.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "asphalt-legends-nintendo-switch-2-edition",
+            "title": "Asphalt Legends – Nintendo Switch 2 Edition",
+            "releaseDate": "16/02/2026",
+            "developers": ["Gameloft"],
+            "publishers": ["Gameloft"],
+            "size": 3758096384,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Asphalt-Legends-Nintendo-Switch-2-Edition-3029189.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "assassins-creed-shadows",
+            "title": "Assassin's Creed Shadows",
+            "releaseDate": "02/12/2025",
+            "developers": ["Ubisoft Quebec"],
+            "publishers": ["Ubisoft"],
+            "size": 74038902784,
+            "gameCodes": { "jp": "LP-AAG9B" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Assassin-s-Creed-Shadows-2967695.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "astral-ascent-nintendo-switch-2-edition",
+            "title": "Astral Ascent – Nintendo Switch 2 Edition",
+            "releaseDate": "08/10/2026",
+            "developers": [],
+            "publishers": ["MP2 Games"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Astral-Ascent-Nintendo-Switch-2-Edition-3217666.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "atelier-karia-the-night-kingdom-and-the-guide-of-memories",
+            "title": "Atelier Karia: The Night Kingdom & the Guide of Memories",
+            "releaseDate": "25/02/2027",
+            "developers": ["Gust"],
+            "publishers": ["Koei Tecmo"],
+            "size": null,
+            "localizedTitles": {
+                "fr": "Atelier Karia : Le Royaume de la Nuit et le Guide des Souvenirs"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "atelier-ryza-2-lost-legends-and-the-secret-fairy-dx",
+            "title": "Atelier Ryza 2: Lost Legends & the Secret Fairy DX",
+            "releaseDate": "13/11/2025",
+            "developers": [],
+            "publishers": ["Koei Tecmo"],
+            "size": 19756849562,
+            "sizeApproximate": true,
+            "localizedTitles": {
+                "fr": "Atelier Ryza 2 : Les Légendes Oubliées & Le Secret de la Fée DX"
+            },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Atelier-Ryza-2-Les-Legendes-Oubliees-Le-Secret-de-la-Fee-DX-2939828.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "atelier-ryza-3-alchemist-of-the-end-and-the-secret-key-dx",
+            "title": "Atelier Ryza 3: Alchemist of the End & the Secret Key DX",
+            "releaseDate": "13/11/2025",
+            "developers": [],
+            "publishers": ["Koei Tecmo"],
+            "size": 23192823398,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Atelier-Ryza-3-Alchemist-of-the-End-the-Secret-Key-DX-2939881.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "atelier-ryza-ever-darkness-and-the-secret-hideout-dx",
+            "title": "Atelier Ryza: Ever Darkness & the Secret Hideout DX",
+            "releaseDate": "13/11/2025",
+            "developers": [],
+            "publishers": ["Koei Tecmo"],
+            "size": 16750372454,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Atelier-Ryza-Ever-Darkness-the-Secret-Hideout-DX-2939917.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "atelier-ryza-secret-trilogy-deluxe-pack",
+            "title": "Atelier Ryza Secret Trilogy Deluxe Pack",
+            "releaseDate": "13/11/2025",
+            "developers": [],
+            "publishers": ["Koei Tecmo"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Atelier-Ryza-Secret-Trilogy-Deluxe-Pack-2943805.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "atelier-yumia-the-alchemist-of-memories-and-the-envisioned-land-nintendo-switch-2-edition",
+            "title": "Atelier Yumia: The Alchemist of Memories & the Envisioned Land – Nintendo Switch 2 Edition",
+            "releaseDate": "09/06/2026",
+            "developers": [],
+            "publishers": ["Koei Tecmo"],
+            "size": 19649475379,
+            "sizeApproximate": true,
+            "localizedTitles": {
+                "fr": "Atelier Yumia : L'Alchimiste des Souvenirs et la Terre Rêvée – Nintendo Switch 2 Edition"
+            },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Atelier-Yumia-L-Alchimiste-des-Souvenirs-et-la-Terre-Revee-Nintendo-Switch-2-Edition-3118092.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "attack-on-titan-3",
+            "title": "Attack on Titan 3",
+            "releaseDate": "10/12/2026",
+            "developers": ["Omega Force"],
+            "publishers": ["Koei Tecmo"],
+            "size": null,
+            "localizedTitles": {
+                "fr": "A.O.T. 3"
+            },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/A-O-T-3-3231929.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "attack-on-titan-3-steelbook-edition",
+            "title": "Attack on Titan 3 – Steelbook Edition",
+            "releaseDate": "10/12/2026",
+            "developers": ["Omega Force"],
+            "publishers": ["Koei Tecmo"],
+            "size": null,
+            "localizedTitles": {
+                "fr": "A.O.T. 3 – Steelbook Edition"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "avatar-legends-the-fighting-game",
+            "title": "Avatar Legends: The Fighting Game",
+            "releaseDate": "29/10/2026",
+            "retailReleaseDate": "03/2027",
+            "developers": ["Gameplay Group International"],
+            "publishers": ["GameMill Entertainment"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Avatar-Legends-The-Fighting-Game-3232067.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "avatar-legends-the-fighting-game-deluxe-edition",
+            "title": "Avatar Legends: The Fighting Game – Deluxe Edition",
+            "releaseDate": "03/2027",
+            "developers": ["Gameplay Group International"],
+            "publishers": ["GameMill Entertainment"],
+            "size": null,
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "azure-striker-gunvolt-trilogy-enhanced-nintendo-switch-2-edition",
+            "title": "Azure Striker Gunvolt Trilogy Enhanced – Nintendo Switch 2 Edition",
+            "releaseDate": "22/10/2026",
+            "developers": [],
+            "publishers": ["Inti Creates"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Azure-Striker-Gunvolt-Trilogy-Enhanced-Nintendo-Switch-2-Edition-3216846.html"
+            },
+            "gameTypes": ["digital"]
+        }
+    ]
+}

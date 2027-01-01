@@ -1,0 +1,195 @@
+{
+    "games": [
+        {
+            "id": "yakuza-0-directors-cut",
+            "title": "Yakuza 0: Director's Cut",
+            "releaseDate": "05/06/2025",
+            "developers": ["RGG Studio"],
+            "publishers": ["Sega"],
+            "size": 49995055104,
+            "gameCodes": { "eu": "LP-AAGRA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Yakuza-0-Director-s-Cut-2792121.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "yakuza-kiwami",
+            "title": "Yakuza Kiwami",
+            "releaseDate": "13/11/2025",
+            "retailReleaseDate": "08/12/2025",
+            "developers": ["RGG Studio"],
+            "publishers": ["Sega"],
+            "size": 21710766080,
+            "gameCodes": { "jp": "LP-AA3DA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Yakuza-Kiwami-2924782.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "yakuza-kiwami-2",
+            "title": "Yakuza Kiwami 2",
+            "releaseDate": "13/11/2025",
+            "retailReleaseDate": "08/12/2025",
+            "developers": ["RGG Studio"],
+            "publishers": ["Sega"],
+            "size": 30241980416,
+            "gameCodes": { "jp": "LP-AA3EA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Yakuza-Kiwami-2-2924802.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "yakuza-kiwami-3-and-dark-ties",
+            "title": "Yakuza Kiwami 3 & Dark Ties",
+            "releaseDate": "12/02/2026",
+            "developers": ["RGG Studio"],
+            "publishers": ["Sega"],
+            "size": 41468035072,
+            "gameCodes": { "eu": "LP-AA59A" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Yakuza-Kiwami-3-Dark-Ties-2924805.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "yakuza-kiwami-and-yakuza-kiwami-2-bundle",
+            "title": "Yakuza Kiwami & Yakuza Kiwami 2 Bundle",
+            "releaseDate": "13/11/2025",
+            "developers": [],
+            "publishers": ["Sega"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Yakuza-Kiwami-Yakuza-Kiwami-2-Bundle-2924801.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "yeah-you-want-those-games-right-so-here-you-go-now-lets-see-you-clear-them",
+            "title": "Yeah! You Want \"Those Games,\" Right? So Here You Go! Now, Let's See You Clear Them!",
+            "releaseDate": "03/12/2026",
+            "developers": [],
+            "publishers": ["D3 Publisher"],
+            "size": 571473920,
+            "sizeApproximate": true,
+            "localizedTitles": {
+                "fr": "Hé ! Vous les vouliez « Ces jeux », hein ? Eh bien, les voilà ! À vous de jouer maintenant !"
+            },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/HE-VOUS-LES-VOULIEZ-CES-JEUX-HEIN-EH-BIEN-LES-VOILA-A-VOUS-DE-JOUER-MAINTENANT--3252184.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "yeah-you-want-those-games-right-so-here-you-go-now-lets-see-you-clear-them-2",
+            "title": "Yeah! You Want \"Those Games,\" Right? So Here You Go! Now, Let's See You Clear Them! 2",
+            "releaseDate": "03/12/2026",
+            "developers": [],
+            "publishers": ["D3 Publisher"],
+            "size": 1007681536,
+            "sizeApproximate": true,
+            "localizedTitles": {
+                "fr": "Hé ! Vous les vouliez « Ces jeux », hein ? Eh bien, les voilà ! À vous de jouer maintenant ! 2"
+            },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/HE-VOUS-LES-VOULIEZ-CES-JEUX-HEIN-EH-BIEN-LES-VOILA-A-VOUS-DE-JOUER-MAINTENANT-2-3239325.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "yooka-laylee-and-the-impossible-lair-definitive-edition",
+            "title": "Yooka-Laylee and the Impossible Lair: Definitive Edition",
+            "releaseDate": "15/12/2026",
+            "developers": ["Playtonic Games"],
+            "publishers": ["Playtonic Friends"],
+            "size": 6442450944,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Yooka-Laylee-and-the-Impossible-Lair-Definitive-Edition-3252242.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "yooka-replaylee",
+            "title": "Yooka-Replaylee",
+            "releaseDate": "09/10/2025",
+            "retailReleaseDate": "18/12/2025",
+            "developers": ["Playtonic Games"],
+            "publishers": ["PM Studios"],
+            "size": 13592690688,
+            "gameCodes": { "jp": "LB-AAXZA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Yooka-Replaylee-2925507.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "yoshi-and-the-mysterious-book",
+            "title": "Yoshi and the Mysterious Book",
+            "releaseDate": "21/05/2026",
+            "developers": ["Good-Feel"],
+            "publishers": ["Nintendo"],
+            "size": 21260088115,
+            "sizeApproximate": true,
+            "gameCodes": { "jp": "LB-AAKGA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Yoshi-and-the-Mysterious-Book-2915259.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "ys-viii-lacrimosa-of-dana",
+            "title": "Ys VIII: Lacrimosa of DANA",
+            "releaseDate": "25/02/2027",
+            "developers": [],
+            "publishers": ["NIS America"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Ys-VIII-Lacrimosa-of-DANA-3225402.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "ys-x-proud-nordics",
+            "title": "Ys X: Proud Nordics",
+            "releaseDate": "20/02/2026",
+            "developers": ["Nihon Falcom"],
+            "publishers": ["NIS America"],
+            "size": 9771050598,
+            "sizeApproximate": true,
+            "gameCodes": { "jp": "LP-AAT7A" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Ys-X-Proud-Nordics-2997922.html"
+            },
+            "gameTypes": ["gameKeyCard"],
+            "regionalEditions": {
+                "jp": { "releaseDate": "31/07/2025" }
+            }
+        },
+        {
+            "id": "ys-x-proud-nordics-deluxe-edition",
+            "title": "Ys X: Proud Nordics – Deluxe Edition",
+            "releaseDate": "20/02/2026",
+            "developers": ["Nihon Falcom"],
+            "publishers": ["NIS America"],
+            "size": 9771050598,
+            "sizeApproximate": true,
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "yu-gi-oh-tag-force-gx",
+            "title": "Yu-Gi-Oh! Tag Force GX",
+            "releaseDate": "16/02/2027",
+            "developers": ["Konami"],
+            "publishers": ["Konami"],
+            "size": null,
+            "gameCodes": { "jp": "LP-AB3SA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Yu-Gi-Oh-TAG-FORCE-GX-3184806.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        }
+    ]
+}

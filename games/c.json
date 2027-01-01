@@ -1,0 +1,1089 @@
+{
+    "games": [
+        {
+            "id": "cairn",
+            "title": "Cairn",
+            "releaseDate": "2027",
+            "developers": ["The Game Bakers"],
+            "publishers": ["The Game Bakers"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Cairn-3184269.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "call-of-duty-modern-warfare-4",
+            "title": "Call of Duty: Modern Warfare 4",
+            "releaseDate": "16/10/2026",
+            "retailReleaseDate": "23/10/2026",
+            "developers": ["Infinity Ward"],
+            "publishers": ["Activision"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Call-of-Duty-Modern-Warfare-4-3108128.html"
+            },
+            "gameTypes": ["codeInABox"],
+            "regionalEditions": {
+                "jp": { "releaseDate": "17/10/2026" }
+            }
+        },
+        {
+            "id": "call-of-the-elder-gods",
+            "title": "Call of the Elder Gods",
+            "releaseDate": "12/05/2026",
+            "developers": ["Out of the Blue"],
+            "publishers": ["Kwalee"],
+            "size": 17024679936,
+            "gameCodes": { "jp": "LP-AA2LA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Call-of-the-Elder-Gods-3067826.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "card-and-casino",
+            "title": "Card & Casino",
+            "releaseDate": "23/04/2026",
+            "developers": [],
+            "publishers": ["D3 Publisher"],
+            "size": 1503238554,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/CARD-CASINO-3079953.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "card-en-ciel-nintendo-switch-2-edition",
+            "title": "Card-en-Ciel – Nintendo Switch 2 Edition",
+            "releaseDate": "29/01/2026",
+            "developers": ["Inti Creates"],
+            "publishers": ["Inti Creates"],
+            "size": 5030019072,
+            "gameCodes": { "jp": "LN-BDPNA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Card-en-Ciel-Nintendo-Switch-2-Edition-3015354.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "carmageddon-rogue-shift",
+            "title": "Carmageddon: Rogue Shift",
+            "releaseDate": "06/02/2026",
+            "developers": [],
+            "publishers": ["34BigThings"],
+            "size": 13421772800,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Carmageddon-Rogue-Shift-3004784.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "carpet-cleaning-simulator",
+            "title": "Carpet Cleaning Simulator",
+            "releaseDate": "19/11/2026",
+            "developers": [],
+            "publishers": ["Regista"],
+            "size": 2362232013,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Carpet-Cleaning-Simulator-3248402.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "cast-n-chill-nintendo-switch-2-edition",
+            "title": "Cast n Chill – Nintendo Switch 2 Edition",
+            "releaseDate": "18/12/2025",
+            "developers": ["Wombat Brawler"],
+            "publishers": ["Wombat Brawler"],
+            "size": 631242752,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Cast-n-Chill-Nintendo-Switch-2-Edition-2981218.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "castlebound",
+            "title": "Castlebound",
+            "releaseDate": "11/11/2026",
+            "developers": ["Ogre Pixel"],
+            "publishers": ["Ogre Pixel"],
+            "size": 3113851290,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Castlebound-3232619.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "caves-of-qud",
+            "title": "Caves of Qud",
+            "releaseDate": null,
+            "developers": ["Freehold Games"],
+            "publishers": ["Kitfox Games", "Lost in Cult"],
+            "size": null,
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "chillin-by-the-fire",
+            "title": "Chillin' by the Fire",
+            "releaseDate": "31/07/2025",
+            "developers": ["Oink Games"],
+            "publishers": ["Oink Games"],
+            "size": 493879296,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Chillin-by-the-Fire-2881358.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "chippy-and-noppo-nintendo-switch-2-edition",
+            "title": "Chippy & Noppo – Nintendo Switch 2 Edition",
+            "releaseDate": "21/05/2026",
+            "developers": [],
+            "publishers": ["peakvox", "O-TWO"],
+            "size": 2040109466,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Chippy-Noppo-Nintendo-Switch-2-Edition-3104859.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "chit-chat-party",
+            "title": "Chit Chat Party!",
+            "releaseDate": "16/09/2026",
+            "developers": [],
+            "publishers": ["GungHo Online Entertainment"],
+            "size": 1717986918,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Chit-Chat-Party--3199705.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "chivalware",
+            "title": "Chivalware",
+            "releaseDate": "05/11/2026",
+            "developers": [],
+            "publishers": ["Dotemu"],
+            "size": 340787200,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Chivalware-3199668.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "chromagun-2-dye-hard",
+            "title": "ChromaGun 2: Dye Hard",
+            "releaseDate": "12/02/2026",
+            "developers": ["Pixel Maniacs"],
+            "publishers": ["PM Studios"],
+            "size": 10644094976,
+            "gameCodes": { "jp": "LB-AAXYA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/ChromaGun-2-Dye-Hard-2969559.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "citadelum",
+            "title": "Citadelum",
+            "releaseDate": "22/01/2026",
+            "developers": [],
+            "publishers": ["Abylight"],
+            "size": 3435973837,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Citadelum-3000009.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "cities-skylines-expanded-edition",
+            "title": "Cities: Skylines – Expanded Edition",
+            "releaseDate": "28/10/2026",
+            "developers": [],
+            "publishers": ["Paradox Interactive"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Cities-Skylines-Expanded-Edition-3216764.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "citizen-sleeper-2-starward-vector-nintendo-switch-2-edition",
+            "title": "Citizen Sleeper 2: Starward Vector – Nintendo Switch 2 Edition",
+            "releaseDate": "25/06/2026",
+            "developers": ["Jump Over the Age"],
+            "publishers": ["Fellow Traveller"],
+            "size": 1674575872,
+            "gameCodes": { "jp": "LN-BJ26A" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Citizen-Sleeper-2-Starward-Vector-Nintendo-Switch-2-Edition-3116399.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "citizen-sleeper-nintendo-switch-2-edition",
+            "title": "Citizen Sleeper – Nintendo Switch 2 Edition",
+            "releaseDate": "25/06/2026",
+            "developers": [],
+            "publishers": ["Fellow Traveller"],
+            "size": 1717986918,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Citizen-Sleeper-Nintendo-Switch-2-Edition-3116427.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "city-hunter",
+            "title": "City Hunter",
+            "releaseDate": "25/02/2026",
+            "developers": [],
+            "publishers": ["Clouded Leopard Entertainment"],
+            "size": 790626304,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/City-Hunter-3031931.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "clive-barkers-hellraiser-revival",
+            "title": "Clive Barker's Hellraiser: Revival",
+            "releaseDate": "08/10/2026",
+            "developers": ["Boss Team Games"],
+            "publishers": ["Saber Interactive"],
+            "size": 45225082880,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Clive-Barker-s-Hellraiser-Revival-3201201.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "cloverpit",
+            "title": "CloverPit",
+            "releaseDate": "13/08/2026",
+            "developers": [],
+            "publishers": ["Future Friends Games"],
+            "size": 238026752,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/CloverPit-3152631.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "coffee-talk-tokyo",
+            "title": "Coffee Talk Tokyo",
+            "releaseDate": "21/05/2026",
+            "retailReleaseDate": "04/09/2026",
+            "developers": ["Toge Productions"],
+            "publishers": ["Chorus Worldwide Games"],
+            "size": 938475520,
+            "sizeApproximate": true,
+            "gameCodes": { "jp": "LB-ABY2A" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Coffee-Talk-Tokyo-3100360.html"
+            },
+            "gameTypes": ["physical"],
+            "regionalEditions": {
+                "jp": { "retailReleaseDate": "27/08/2026" }
+            }
+        },
+        {
+            "id": "colorbound-nintendo-switch-2-edition",
+            "title": "Colorbound – Nintendo Switch 2 Edition",
+            "releaseDate": "12/10/2026",
+            "developers": [],
+            "publishers": ["Whitethorn Games"],
+            "size": 347078656,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Colorbound-Nintendo-Switch-2-Edition-3219882.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "commandos-origins-deluxe-edition",
+            "title": "Commandos: Origins – Deluxe Edition",
+            "releaseDate": "15/12/2026",
+            "developers": ["Claymore Game Studios"],
+            "publishers": ["Kalypso Media"],
+            "size": 15784004813,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Commandos-Origins-Deluxe-Edition-3267023.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "console-archives-bokosuka-wars",
+            "title": "Console Archives: Bokosuka Wars",
+            "releaseDate": "25/06/2026",
+            "developers": ["ASCII"],
+            "publishers": ["Hamster Corporation"],
+            "size": 80740352,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Console-Archives-BOKOSUKA-WARS-3128650.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "console-archives-bubble-bobble",
+            "title": "Console Archives: Bubble Bobble",
+            "releaseDate": "26/08/2026",
+            "developers": ["Taito"],
+            "publishers": ["Hamster Corporation"],
+            "size": 102760448,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Console-Archives-BUBBLE-BOBBLE-3182163.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "console-archives-chackn-pop",
+            "title": "Console Archives: Chack'n Pop",
+            "releaseDate": "01/10/2026",
+            "developers": [],
+            "publishers": ["Hamster Corporation"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Console-Archives-Chack-n-Pop-3213430.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "console-archives-cool-boarders",
+            "title": "Console Archives: Cool Boarders",
+            "releaseDate": "05/02/2026",
+            "developers": ["UEP Systems"],
+            "publishers": ["Hamster Corporation"],
+            "size": 429916160,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Console-Archives-Cool-Boarders-3016638.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "console-archives-crazy-climber",
+            "title": "Console Archives: Crazy Climber",
+            "releaseDate": "17/09/2026",
+            "developers": [],
+            "publishers": ["Hamster"],
+            "size": 80740352,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Console-Archives-CRAZY-CLIMBER-3201237.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "console-archives-dezaemon",
+            "title": "Console Archives: Dezaemon",
+            "releaseDate": "19/02/2026",
+            "developers": ["Atena"],
+            "publishers": ["Hamster Corporation"],
+            "size": 137363456,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Console-Archives-Dezaemon-3032872.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "console-archives-doraemon",
+            "title": "Console Archives: Doraemon",
+            "releaseDate": "30/07/2026",
+            "developers": ["Hudson Soft"],
+            "publishers": ["Hamster Corporation"],
+            "size": 89128960,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Console-Archives-Doraemon-3151545.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "console-archives-elevator-action",
+            "title": "Console Archives: Elevator Action",
+            "releaseDate": "05/11/2026",
+            "developers": [],
+            "publishers": ["Hamster Corporation"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Console-Archives-ELEVATOR-ACTION-3236586.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "console-archives-firework-thrower-kantaros-53-stations-of-the-tokaido",
+            "title": "Console Archives: Firework Thrower Kantaro's 53 Stations of the Tokaido",
+            "releaseDate": "04/06/2026",
+            "developers": ["Sunsoft"],
+            "publishers": ["Hamster Corporation"],
+            "size": 73400320,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Console-Archives-Firework-Thrower-Kantaro-s-53-Stations-of-the-Tokaido-3114396.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "console-archives-front-line",
+            "title": "Console Archives: Front Line",
+            "releaseDate": "10/12/2026",
+            "developers": [],
+            "publishers": ["Hamster Corporation"],
+            "size": 80740352,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Console-Archives-FRONT-LINE-3264731.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "console-archives-geki-oh-shienryu",
+            "title": "Console Archives: Geki-Oh ShienRyu",
+            "releaseDate": "28/05/2026",
+            "developers": ["Warashi"],
+            "publishers": ["Hamster Corporation"],
+            "size": 829423616,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Console-Archives-Geki-Oh-ShienRyu-3109923.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "console-archives-heavy-barrel",
+            "title": "Console Archives: Heavy Barrel",
+            "releaseDate": "03/12/2026",
+            "developers": [],
+            "publishers": ["Hamster Corporation"],
+            "size": 91226112,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Console-Archives-HEAVY-BARREL-3259341.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "console-archives-hercules-no-eikou-ii-taitan-no-metsubou",
+            "title": "Console Archives: Hercules no Eikou II: Taitan no Metsubou",
+            "releaseDate": "16/07/2026",
+            "developers": ["Data East"],
+            "publishers": ["Hamster Corporation"],
+            "size": 111149056,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Console-Archives-Hercules-no-eikou-II-Taitan-no-metsubou-3141587.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "console-archives-ishin-no-arashi",
+            "title": "Console Archives: Ishin no Arashi",
+            "releaseDate": "16/04/2026",
+            "developers": ["Koei"],
+            "publishers": ["Hamster Corporation"],
+            "size": 205520896,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Console-Archives-Ishin-no-Arashi-3074999.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "console-archives-karate-champ",
+            "title": "Console Archives: Karate Champ",
+            "releaseDate": "24/09/2026",
+            "developers": [],
+            "publishers": ["Hamster"],
+            "size": 80740352,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Console-Archives-KARATE-CHAMP-3207731.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "console-archives-lempereur",
+            "title": "Console Archives: L'Empereur",
+            "releaseDate": "11/06/2026",
+            "developers": ["Koei"],
+            "publishers": ["Hamster Corporation"],
+            "size": 174063616,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Console-Archives-L-Empereur-3119695.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "console-archives-magmax",
+            "title": "Console Archives: MagMax",
+            "releaseDate": "07/05/2026",
+            "developers": ["Nichibutsu"],
+            "publishers": ["Hamster Corporation"],
+            "size": 76546048,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Console-Archives-MAGMAX-3096679.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "console-archives-marl-jong",
+            "title": "Console Archives: Marl Jong",
+            "releaseDate": "29/10/2026",
+            "developers": [],
+            "publishers": ["Hamster Corporation"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Console-Archives-MARL-JONG-3232299.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "console-archives-master-of-monsters-disciples-of-gaia",
+            "title": "Console Archives: Master of Monsters: Disciples of Gaia",
+            "releaseDate": "14/05/2026",
+            "developers": ["SystemSoft"],
+            "publishers": ["Hamster Corporation"],
+            "size": 472907776,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Console-Archives-Master-of-Monsters-Disciples-of-Gaia-3100818.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "console-archives-mezase-senkyu-oh",
+            "title": "Console Archives: Mezase! Senkyu-Oh",
+            "releaseDate": "26/11/2026",
+            "developers": [],
+            "publishers": ["Hamster Corporation"],
+            "size": 210763776,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Console-Archives-Mezase-SENKYU-OH-3253528.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "console-archives-monster-rancher-hop-a-bout",
+            "title": "Console Archives: Monster Rancher Hop A Bout",
+            "releaseDate": null,
+            "developers": ["Tecmo"],
+            "publishers": ["Hamster Corporation"],
+            "size": null,
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "console-archives-nekozamurai",
+            "title": "Console Archives: Nekozamurai",
+            "releaseDate": "17/12/2026",
+            "developers": [],
+            "publishers": ["Hamster Corporation"],
+            "size": 2254857830,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Console-Archives-NEKOZAMURAI-3269989.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "console-archives-ninja-gaiden-ii-the-dark-sword-of-chaos",
+            "title": "Console Archives: Ninja Gaiden II: The Dark Sword of Chaos",
+            "releaseDate": "05/02/2026",
+            "developers": ["Tecmo"],
+            "publishers": ["Hamster Corporation"],
+            "size": 120586240,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Console-Archives-NINJA-GAIDEN-II-THE-DARK-SWORD-OF-CHAOS-3016653.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "console-archives-ninja-gaiden-iii-the-ancient-ship-of-doom",
+            "title": "Console Archives: Ninja Gaiden III: The Ancient Ship of Doom",
+            "releaseDate": "23/04/2026",
+            "developers": ["Tecmo"],
+            "publishers": ["Hamster Corporation"],
+            "size": 119537664,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Console-Archives-NINJA-GAIDEN-III-THE-ANCIENT-SHIP-OF-DOOM-3080775.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "console-archives-ninja-kid-ii",
+            "title": "Console Archives: Ninja-Kid II",
+            "releaseDate": "19/03/2026",
+            "developers": ["APL"],
+            "publishers": ["Hamster Corporation"],
+            "size": 71303168,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Console-Archives-Ninja-Kid-II-3055546.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "console-archives-nobunaga-oda-den",
+            "title": "Console Archives: Nobunaga Oda Den",
+            "releaseDate": "12/11/2026",
+            "developers": [],
+            "publishers": ["Hamster Corporation"],
+            "size": 348127232,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Console-Archives-Nobunaga-Oda-den-3242036.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "console-archives-nobunagas-ambition",
+            "title": "Console Archives: Nobunaga's Ambition",
+            "releaseDate": "05/03/2026",
+            "developers": ["Koei"],
+            "publishers": ["Hamster Corporation"],
+            "size": 177209344,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Console-Archives-NOBUNAGA-S-AMBITION-3043180.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "console-archives-nobunagas-ambition-ii",
+            "title": "Console Archives: Nobunaga's Ambition II",
+            "releaseDate": "10/09/2026",
+            "developers": ["Koei"],
+            "publishers": ["Hamster Corporation"],
+            "size": 175112192,
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "console-archives-raiden-dx",
+            "title": "Console Archives: Raiden DX",
+            "releaseDate": "24/12/2026",
+            "developers": [],
+            "publishers": ["Hamster Corporation"],
+            "size": 374341632,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Console-Archives-RAIDEN-DX-3276118.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "console-archives-raiden-project",
+            "title": "Console Archives: Raiden Project",
+            "releaseDate": "22/10/2026",
+            "developers": [],
+            "publishers": ["Hamster Corporation"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Console-Archives-RAIDEN-PROJECT-3226745.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "console-archives-rhapsody-ii-ballad-of-the-little-princess",
+            "title": "Console Archives: Rhapsody II: Ballad of the Little Princess",
+            "releaseDate": "20/08/2026",
+            "developers": ["Nippon Ichi Software"],
+            "publishers": ["Hamster Corporation"],
+            "size": 720371712,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Console-Archives-Rhapsody-II-Ballad-of-the-Little-Princess-3179293.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "console-archives-rhapsody-a-musical-adventure",
+            "title": "Console Archives: Rhapsody: A Musical Adventure",
+            "releaseDate": "09/07/2026",
+            "developers": ["Nippon Ichi Software"],
+            "publishers": ["Hamster Corporation"],
+            "size": 887095296,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Console-Archives-Rhapsody-A-Musical-Adventure-3137663.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "console-archives-ripple-island",
+            "title": "Console Archives: Ripple Island",
+            "releaseDate": "08/10/2026",
+            "developers": [],
+            "publishers": ["Hamster Corporation"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Console-Archives-Ripple-Island-3217572.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "console-archives-rohga-armor-force",
+            "title": "Console Archives: Rohga: Armor Force",
+            "releaseDate": "30/04/2026",
+            "developers": ["Data East"],
+            "publishers": ["Hamster Corporation"],
+            "size": 662700032,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Console-Archives-ROHGA-ARMOR-FORCE-3092319.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "console-archives-seicross",
+            "title": "Console Archives: Seicross",
+            "releaseDate": "09/04/2026",
+            "developers": ["Nichibutsu"],
+            "publishers": ["Hamster Corporation"],
+            "size": 76546048,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Console-Archives-SEICROSS-3069311.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "console-archives-sonic-wings-special",
+            "title": "Console Archives: Sonic Wings Special",
+            "releaseDate": "12/03/2026",
+            "developers": ["Video System"],
+            "publishers": ["Hamster Corporation"],
+            "size": 309329920,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Console-Archives-SONIC-WINGS-Special-3049296.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "console-archives-t-r-a-g-tactical-rescue-assault-group-mission-of-mercy",
+            "title": "Console Archives: T.R.A.G.: Tactical Rescue Assault Group - Mission of Mercy",
+            "releaseDate": "02/07/2026",
+            "developers": ["Sunsoft"],
+            "publishers": ["Hamster Corporation"],
+            "size": 1619001344,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Console-Archives-T-R-A-G-Tactical-Rescue-Assault-Group-Mission-of-Mercy-3132942.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "console-archives-terra-cresta",
+            "title": "Console Archives: Terra Cresta",
+            "releaseDate": "26/03/2026",
+            "developers": ["Nichibutsu"],
+            "publishers": ["Hamster Corporation"],
+            "size": 76546048,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Console-Archives-TERRA-CRESTA-3060653.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "console-archives-the-conveni",
+            "title": "Console Archives: The Conveni",
+            "releaseDate": "23/07/2026",
+            "developers": ["Human Entertainment"],
+            "publishers": ["Hamster Corporation"],
+            "size": 222298112,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Console-Archives-THE-CONVENI-3146715.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "console-archives-the-conveni-2",
+            "title": "Console Archives: The Conveni 2",
+            "releaseDate": "03/09/2026",
+            "developers": ["Human Entertainment"],
+            "publishers": ["Hamster Corporation"],
+            "size": 319815680,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Console-Archives-THE-CONVENI-2-3189677.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "console-archives-the-drug-store",
+            "title": "Console Archives: The Drug Store",
+            "releaseDate": "15/10/2026",
+            "developers": [],
+            "publishers": ["Hamster Corporation"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Console-Archives-THE-DRUG-STORE-3222569.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "console-archives-the-firemen-2-pete-danny",
+            "title": "Console Archives: The Firemen 2: Pete & Danny",
+            "releaseDate": "19/11/2026",
+            "developers": [],
+            "publishers": ["Hamster Corporation"],
+            "size": 568328192,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Console-Archives-THE-FIREMEN-2-Pete-Danny-3248390.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "console-archives-the-legend-of-kage",
+            "title": "Console Archives: The Legend of Kage",
+            "releaseDate": "18/06/2026",
+            "developers": ["Taito"],
+            "publishers": ["Hamster Corporation"],
+            "size": 87031808,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Console-Archives-THE-LEGEND-OF-KAGE-3124953.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "console-archives-toujinmakyouden-hercules-no-eikou",
+            "title": "Console Archives: Toujinmakyouden Hercules no eikou",
+            "igdbTitle": "Console Archives: Toujin Makyou-den - Heracles no Eikou",
+            "releaseDate": "21/05/2026",
+            "developers": ["Data East"],
+            "publishers": ["Hamster Corporation"],
+            "size": 90177536,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Console-Archives-Toujinmakyouden-Hercules-no-eikou-3105810.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "console-archives-touki-denshou-angel-eyes",
+            "title": "Console Archives: Touki Denshou Angel Eyes",
+            "releaseDate": "13/08/2026",
+            "developers": ["Tecmo"],
+            "publishers": ["Hamster Corporation"],
+            "size": 595591168,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Console-Archives-TOUKI-DENSHOU-ANGEL-EYES-3174251.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "console-archives-ufo-a-day-in-the-life",
+            "title": "Console Archives: UFO: A Day in the Life",
+            "releaseDate": "06/08/2026",
+            "developers": ["ASCII"],
+            "publishers": ["Hamster Corporation"],
+            "size": 552599552,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Console-Archives-UFO-A-day-in-the-life-3156789.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "constance",
+            "title": "Constance",
+            "releaseDate": "30/07/2026",
+            "developers": [],
+            "publishers": ["BTF"],
+            "size": 3006477107,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Constance-3147357.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "content-warning",
+            "title": "Content Warning",
+            "releaseDate": "01/04/2026",
+            "developers": ["Landfall"],
+            "publishers": ["Landfall"],
+            "size": 756023296,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Content-Warning-3063987.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "coral-island",
+            "title": "Coral Island",
+            "releaseDate": "07/12/2026",
+            "developers": ["Stairway Games"],
+            "publishers": ["Balor Games"],
+            "size": 17931488461,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Coral-Island-3246461.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "core-keeper-nintendo-switch-2-edition",
+            "title": "Core Keeper – Nintendo Switch 2 Edition",
+            "releaseDate": "28/01/2026",
+            "developers": [],
+            "publishers": ["Fireshine Games"],
+            "size": 1610612736,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Core-Keeper-Nintendo-Switch-2-Edition-3015088.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "cotton-reboot",
+            "title": "Cotton Reboot!",
+            "releaseDate": "22/10/2026",
+            "retailReleaseDate": "10/12/2026",
+            "developers": [],
+            "publishers": ["Clear River Games"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Cotton-Reboot--3217753.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "cotton-rock-with-you-oriental-night-dreams",
+            "title": "Cotton Rock with You: Oriental Night Dreams",
+            "releaseDate": "06/08/2026",
+            "developers": ["Success"],
+            "publishers": ["Success"],
+            "size": null,
+            "gameCodes": { "jp": "LB-ABM4A" },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "cozy-grove-camp-spirit-nintendo-switch-2-edition",
+            "title": "Cozy Grove: Camp Spirit – Nintendo Switch 2 Edition",
+            "releaseDate": "15/07/2026",
+            "developers": ["The Quantum Astrophysicists Guild"],
+            "publishers": ["The Quantum Astrophysicists Guild"],
+            "size": 3328599654,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Cozy-Grove-Camp-Spirit-Nintendo-Switch-2-Edition-3115336.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "cozy-grove-nintendo-switch-2-edition",
+            "title": "Cozy Grove – Nintendo Switch 2 Edition",
+            "releaseDate": "12/03/2026",
+            "developers": ["The Quantum Astrophysicists Guild"],
+            "publishers": ["The Quantum Astrophysicists Guild"],
+            "size": 1288490189,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Cozy-Grove-Nintendo-Switch-2-Edition-3048300.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "crisis-core-final-fantasy-vii-reunion",
+            "title": "Crisis Core –Final Fantasy VII– Reunion",
+            "releaseDate": "09/09/2026",
+            "developers": [],
+            "publishers": ["Square Enix"],
+            "size": 15998753178,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/CRISIS-CORE-FINAL-FANTASY-VII-REUNION-3184024.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "cronos-the-new-dawn",
+            "title": "Cronos: The New Dawn",
+            "releaseDate": "05/09/2025",
+            "developers": ["Bloober Team"],
+            "publishers": ["Bloober Team", "Bandai Namco Entertainment"],
+            "size": 18711838720,
+            "gameCodes": { "jp": "LP-AA2WA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Cronos-The-New-Dawn-2883430.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "crymelight",
+            "title": "Crymelight",
+            "releaseDate": "04/11/2026",
+            "developers": [],
+            "publishers": ["FuRyu"],
+            "size": 95420416,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/CRYMELIGHT-3199777.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "culdcept-begins-nintendo-switch-2-edition",
+            "title": "Culdcept Begins – Nintendo Switch 2 Edition",
+            "releaseDate": "16/07/2026",
+            "retailReleaseDate": "17/09/2026",
+            "developers": ["Neos Corporation"],
+            "publishers": ["Neos Corporation"],
+            "size": 3557818368,
+            "gameCodes": { "jp": "LN-BQ4PA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Culdcept-BEGINS-Nintendo-Switch-2-Edition-3116877.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "culdcept-begins-nintendo-switch-2-edition-steelbook-edition",
+            "title": "Culdcept Begins – Nintendo Switch 2 Edition – Steelbook Edition",
+            "releaseDate": "16/07/2026",
+            "retailReleaseDate": "17/09/2026",
+            "developers": ["Neos Corporation"],
+            "publishers": ["Neos Corporation"],
+            "size": 3557818368,
+            "gameCodes": { "jp": "LN-BQ4PA" },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "cult-of-the-lamb-nintendo-switch-2-edition",
+            "title": "Cult of the Lamb – Nintendo Switch 2 Edition",
+            "releaseDate": "22/10/2026",
+            "developers": [],
+            "publishers": ["Devolver Digital"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Cult-of-the-Lamb-Nintendo-Switch-2-Edition-3226966.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "curse-of-resthaven",
+            "title": "Curse of Resthaven",
+            "releaseDate": "12/11/2026",
+            "developers": [],
+            "publishers": ["Digital Bandidos"],
+            "size": 3543348019,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Curse-of-Resthaven-3242133.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "cyberpunk-2077-ultimate-edition",
+            "title": "Cyberpunk 2077: Ultimate Edition",
+            "releaseDate": "05/06/2025",
+            "developers": ["CD Projekt Red"],
+            "publishers": ["CD Projekt"],
+            "size": 65060995072,
+            "gameCodes": { "jp": "LB-AAE7B" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Cyberpunk-2077-Ultimate-Edition-2791954.html"
+            },
+            "gameTypes": ["physical"]
+        }
+    ]
+}

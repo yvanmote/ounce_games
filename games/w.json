@@ -1,0 +1,267 @@
+{
+    "games": [
+        {
+            "id": "waltz-and-jam",
+            "title": "Waltz and Jam",
+            "releaseDate": "03/12/2026",
+            "developers": [],
+            "publishers": ["Flyway Games"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Waltz-and-Jam-3217729.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "wanderstop",
+            "title": "Wanderstop",
+            "releaseDate": "23/06/2026",
+            "retailReleaseDate": "28/08/2026",
+            "developers": ["Ivy Road"],
+            "publishers": ["Annapurna Interactive", "PM Studios"],
+            "size": 5905580032,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Wanderstop-3117498.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "warframe",
+            "title": "Warframe",
+            "releaseDate": "25/03/2026",
+            "developers": ["Digital Extremes"],
+            "publishers": ["Digital Extremes"],
+            "size": 48103633715,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Warframe-3059463.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "warhammer-40-000-boltgun",
+            "title": "Warhammer 40,000: Boltgun",
+            "releaseDate": "14/10/2026",
+            "developers": [],
+            "publishers": ["Focus Entertainment"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Warhammer-40-000-Boltgun-3221644.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "warhammer-40-000-boltgun-2",
+            "title": "Warhammer 40,000: Boltgun 2",
+            "releaseDate": "19/11/2026",
+            "developers": ["Auroch Digital"],
+            "publishers": ["Devolver Digital"],
+            "size": 8482560410,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Warhammer-40-000-Boltgun-2-3240678.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "warhammer-40000-rogue-trader",
+            "title": "Warhammer 40,000: Rogue Trader",
+            "releaseDate": "11/12/2025",
+            "developers": ["Owlcat Games"],
+            "publishers": ["Owlcat Games"],
+            "size": 34574486733,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Warhammer-40-000-Rogue-Trader-2980458.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "warhammer-40000-rogue-trader-voidfarer-edition",
+            "title": "Warhammer 40,000: Rogue Trader – Voidfarer Edition",
+            "releaseDate": "11/12/2025",
+            "developers": ["Owlcat Games"],
+            "publishers": ["Owlcat Games"],
+            "size": 34574486733,
+            "sizeApproximate": true,
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "warhammer-survivors",
+            "title": "Warhammer Survivors",
+            "releaseDate": "10/11/2026",
+            "developers": [],
+            "publishers": ["Auroch Digital"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Warhammer-Survivors-3219123.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "warrior-cats-clans-of-the-forest",
+            "title": "Warrior Cats: Clans of the Forest",
+            "releaseDate": "23/10/2026",
+            "developers": [],
+            "publishers": ["Trailmark Games"],
+            "size": 3006477107,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Warrior-Cats-Clans-of-the-Forest-3186554.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "warrior-cats-clans-of-the-forest-wild-edition",
+            "title": "Warrior Cats: Clans of the Forest – Wild Edition",
+            "releaseDate": "23/10/2026",
+            "developers": ["Trailmark Games"],
+            "publishers": ["Trailmark Games"],
+            "size": 3006477107,
+            "sizeApproximate": true,
+            "localizedTitles": {
+                "fr": "La Guerre des Clans : Les Clans de la Forêt – Édition Sauvage"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "what-have-you-done-father",
+            "title": "What have you done, father?",
+            "releaseDate": "10/09/2026",
+            "developers": [],
+            "publishers": ["Making Port"],
+            "size": 4402341478,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/What-have-you-done-father-3187750.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "where-the-seeds-fall",
+            "title": "Where the Seeds Fall",
+            "releaseDate": "05/11/2026",
+            "developers": [],
+            "publishers": ["Cygames"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Where-the-Seeds-Fall-3235714.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "wild-hearts-s",
+            "title": "Wild Hearts S",
+            "releaseDate": "25/07/2025",
+            "developers": ["Omega Force"],
+            "publishers": ["Koei Tecmo"],
+            "size": 35908485120,
+            "gameCodes": { "jp": "LP-AAGVA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/WILD-HEARTS-S-2848001.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "winds-of-viridia",
+            "title": "Winds of Viridia",
+            "releaseDate": "2027",
+            "developers": [],
+            "publishers": ["Shark Jump"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Winds-of-Viridia-3226289.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "witchbrook",
+            "title": "Witchbrook",
+            "releaseDate": "28/01/2027",
+            "developers": [],
+            "publishers": ["Chucklefish"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Witchbrook-3225362.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "wo-long-2-wings-of-ember",
+            "title": "Wo Long 2: Wings of Ember",
+            "releaseDate": "04/03/2027",
+            "developers": ["Team Ninja"],
+            "publishers": ["Koei Tecmo"],
+            "size": null,
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "wo-long-fallen-dynasty-complete-edition",
+            "title": "Wo Long: Fallen Dynasty Complete Edition",
+            "releaseDate": "03/09/2026",
+            "developers": ["Team Ninja"],
+            "publishers": ["Koei Tecmo"],
+            "size": 41553808589,
+            "sizeApproximate": true,
+            "gameCodes": { "jp": "LB-AAEUA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Wo-Long-Fallen-Dynasty-Complete-Edition-3144155.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "wobbly-life-nintendo-switch-2-edition",
+            "title": "Wobbly Life – Nintendo Switch 2 Edition",
+            "releaseDate": "20/08/2026",
+            "developers": [],
+            "publishers": ["Curve Digital"],
+            "size": 6871947674,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-a-telecharger-sur-Nintendo-Switch/Wobbly-Life-Nintendo-Switch-2-Edition-3154550.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "woodo-nintendo-switch-2-edition",
+            "title": "Woodo – Nintendo Switch 2 Edition",
+            "releaseDate": "16/09/2026",
+            "developers": [],
+            "publishers": ["Daedalic Entertainment"],
+            "size": 3221225472,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Woodo-Nintendo-Switch-2-Edition-3185186.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "wwe-2k25",
+            "title": "WWE 2K25",
+            "releaseDate": "23/07/2025",
+            "developers": ["Visual Concepts"],
+            "publishers": ["2K"],
+            "size": 83000242995,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/WWE-2K25-Edition-standard-2864726.html"
+            },
+            "gameTypes": ["codeInABox"]
+        },
+        {
+            "id": "wwe-2k26",
+            "title": "WWE 2K26",
+            "releaseDate": "13/03/2026",
+            "developers": ["Visual Concepts"],
+            "publishers": ["2K"],
+            "size": 96636764160,
+            "sizeApproximate": true,
+            "gameCodes": { "eu": "LP-ABBSA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/WWE-2K26-Edition-standard-3018249.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        }
+    ]
+}

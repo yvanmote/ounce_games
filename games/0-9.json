@@ -1,0 +1,55 @@
+{
+    "games": [
+        {
+            "id": "1000xresist-nintendo-switch-2-edition",
+            "title": "1000xRESIST – Nintendo Switch 2 Edition",
+            "releaseDate": "20/08/2026",
+            "retailReleaseDate": "12/02/2027",
+            "developers": ["sunset visitor"],
+            "publishers": ["Fellow Traveller"],
+            "size": 14710262989,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-a-telecharger-sur-Nintendo-Switch/1000xRESIST-Nintendo-Switch-2-Edition-3176700.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "007-first-light",
+            "title": "007 First Light",
+            "releaseDate": "18/03/2027",
+            "developers": ["IO Interactive"],
+            "publishers": ["IO Interactive"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/007-First-Light-2792136.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "007-first-light-deluxe-edition",
+            "title": "007 First Light – Deluxe Edition",
+            "releaseDate": "18/03/2027",
+            "developers": ["IO Interactive"],
+            "publishers": ["IO Interactive"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/007-First-Light-Edition-Deluxe-2792136.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "4pgp-nintendo-switch-2-edition",
+            "title": "4PGP – Nintendo Switch 2 Edition",
+            "releaseDate": "05/02/2026",
+            "developers": [],
+            "publishers": ["3goo"],
+            "size": 1503238554,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/4PGP-Nintendo-Switch-2-Edition-2995035.html"
+            },
+            "gameTypes": ["digital"]
+        }
+    ]
+}

@@ -1,0 +1,499 @@
+{
+    "games": [
+        {
+            "id": "factorio-nintendo-switch-2-edition",
+            "title": "Factorio – Nintendo Switch 2 Edition",
+            "releaseDate": "22/12/2025",
+            "developers": ["Wube Software"],
+            "publishers": ["Wube Software"],
+            "size": 2791728742,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Factorio-Nintendo-Switch-2-Edition-2986840.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "fading-echo",
+            "title": "Fading Echo",
+            "releaseDate": "17/09/2026",
+            "developers": [],
+            "publishers": ["New Tales"],
+            "size": 8375186227,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Fading-Echo-3184745.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "fallout-4-anniversary-edition",
+            "title": "Fallout 4: Anniversary Edition",
+            "releaseDate": "24/02/2026",
+            "retailReleaseDate": "28/04/2026",
+            "developers": ["Bethesda Game Studios"],
+            "publishers": ["Bethesda Softworks"],
+            "size": 68977426432,
+            "localizedTitles": {
+                "fr": "Fallout 4 : Édition anniversaire"
+            },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Fallout-4-Anniversary-Edition-3016467.html"
+            },
+            "gameTypes": ["codeInABox"]
+        },
+        {
+            "id": "fangtopia",
+            "title": "Fangtopia",
+            "releaseDate": "26/10/2026",
+            "developers": [],
+            "publishers": ["Secret Mode"],
+            "size": 2147483648,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Fangtopia-3225414.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "fantasy-life-i-the-girl-who-steals-time-nintendo-switch-2-edition",
+            "title": "Fantasy Life i: The Girl Who Steals Time – Nintendo Switch 2 Edition",
+            "releaseDate": "05/06/2025",
+            "developers": ["Level-5"],
+            "publishers": ["Level-5"],
+            "size": 15387852800,
+            "localizedTitles": {
+                "fr": "Fantasy Life i : La voleuse de temps – Nintendo Switch 2 Edition"
+            },
+            "gameCodes": { "jp": "LN-A8C8A" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/FANTASY-LIFE-i-La-voleuse-de-temps-Nintendo-Switch-2-Edition-2842900.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "faraway",
+            "title": "Faraway",
+            "releaseDate": "05/11/2026",
+            "developers": [],
+            "publishers": ["Annapurna Interactive"],
+            "size": 481296384,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Faraway-3226584.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "faraway-train",
+            "title": "Faraway Train",
+            "releaseDate": "02/12/2026",
+            "developers": [],
+            "publishers": ["Amata"],
+            "size": 6549825126,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/FARAWAY-TRAIN-3258162.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "farming-simulator-signature-edition",
+            "title": "Farming Simulator: Signature Edition",
+            "releaseDate": "09/12/2025",
+            "developers": ["Giants Software"],
+            "publishers": ["Giants Software"],
+            "size": 24157093888,
+            "gameCodes": { "jp": "LP-AA2MA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Farming-Simulator-Signature-Edition-2933918.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "fashion-mall-story-nintendo-switch-2-edition",
+            "title": "Fashion Mall Story – Nintendo Switch 2 Edition",
+            "releaseDate": "24/12/2026",
+            "developers": ["Kairosoft"],
+            "publishers": ["Kairosoft"],
+            "size": 189792256,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Fashion-Mall-Story-Nintendo-Switch-2-Edition-3271542.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "fast-fusion",
+            "title": "Fast Fusion",
+            "releaseDate": "05/06/2025",
+            "developers": ["Shin'en Multimedia"],
+            "publishers": ["Shin'en Multimedia"],
+            "size": 4080218931,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Fast-Fusion-2807412.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "fatal-frame-ii-crimson-butterfly-remake",
+            "title": "Fatal Frame II: Crimson Butterfly Remake",
+            "releaseDate": "12/03/2026",
+            "developers": ["Team Ninja"],
+            "publishers": ["Koei Tecmo"],
+            "size": 29365370880,
+            "gameCodes": { "eu": "LP-ABC6A" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/FATAL-FRAME-II-Crimson-Butterfly-REMAKE--3014309.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "fatal-fury-city-of-the-wolves",
+            "title": "Fatal Fury: City of the Wolves",
+            "releaseDate": "22/10/2026",
+            "developers": [],
+            "publishers": ["SNK"],
+            "size": 143654912,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/FATAL-FURY-City-of-the-Wolves-edition-STANDARD-3183536.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "fate-extra-record",
+            "title": "Fate/Extra Record",
+            "releaseDate": "28/01/2027",
+            "developers": ["Type-Moon Studio BB", "Meteorise"],
+            "publishers": ["Aniplex", "Xseed Games"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Fate-EXTRA-Record-3260475.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "figment-1",
+            "title": "Figment 1",
+            "releaseDate": "19/11/2026",
+            "developers": ["Bedtime Digital Games"],
+            "publishers": ["Bedtime Digital Games"],
+            "size": 729808896,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Figment-1-3240703.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "figment-1-figment-2",
+            "title": "Figment 1 + Figment 2",
+            "releaseDate": "19/11/2026",
+            "developers": ["Bedtime Digital Games"],
+            "publishers": ["Bedtime Digital Games"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Figment-1-Figment-2-3256870.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "figment-2",
+            "title": "Figment 2",
+            "releaseDate": "19/11/2026",
+            "developers": ["Bedtime Digital Games"],
+            "publishers": ["Bedtime Digital Games"],
+            "size": 1395864371,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Figment-2-3240666.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "final-fantasy-resonance",
+            "title": "Final Fantasy Resonance",
+            "releaseDate": "22/10/2026",
+            "developers": ["Square Enix", "Lancarse"],
+            "publishers": ["Square Enix"],
+            "size": 13631488000,
+            "sizeApproximate": true,
+            "gameCodes": { "eu": "LP-ABV7A" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/FINAL-FANTASY-RESONANCE-3112375.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "final-fantasy-tactics-the-ivalice-chronicles-nintendo-switch-2-edition",
+            "title": "Final Fantasy Tactics: The Ivalice Chronicles – Nintendo Switch 2 Edition",
+            "releaseDate": "30/09/2025",
+            "developers": ["Square Enix Creative Business Unit III"],
+            "publishers": ["Square Enix"],
+            "size": 11103371264,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/FINAL-FANTASY-TACTICS-The-Ivalice-Chronicles-Nintendo-Switch-2-Edition-2881480.html"
+            },
+            "gameTypes": ["codeInABox"]
+        },
+        {
+            "id": "final-fantasy-vii-rebirth",
+            "title": "Final Fantasy VII Rebirth",
+            "releaseDate": "03/06/2026",
+            "developers": ["Square Enix Creative Business Unit I"],
+            "publishers": ["Square Enix"],
+            "size": 98268348416,
+            "gameCodes": { "eu": "LP-ABMTA", "jp": "LP-ABMTA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/FINAL-FANTASY-VII-REBIRTH-3016562.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "final-fantasy-vii-remake-intergrade",
+            "title": "Final Fantasy VII Remake Intergrade",
+            "releaseDate": "22/01/2026",
+            "developers": ["Square Enix Creative Business Unit I"],
+            "publishers": ["Square Enix"],
+            "size": 97105477632,
+            "gameCodes": { "eu": "LP-AAVBA", "jp": "LP-AAVBA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/FINAL-FANTASY-VII-REMAKE-INTERGRADE-2789733.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "final-fantasy-vii-revelation",
+            "title": "Final Fantasy VII Revelation",
+            "releaseDate": "08/04/2027",
+            "developers": ["Square Enix Creative Business Unit I"],
+            "publishers": ["Square Enix"],
+            "size": 139670323200,
+            "sizeApproximate": true,
+            "gameCodes": { "eu": "LP-ACNQA", "jp": "LP-ACNQA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/FINAL-FANTASY-VII-REVELATION-3127503.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "final-fantasy-vii-revelation-deluxe-edition",
+            "title": "Final Fantasy VII Revelation – Deluxe Edition",
+            "releaseDate": "08/04/2027",
+            "developers": ["Square Enix Creative Business Unit I"],
+            "publishers": ["Square Enix"],
+            "size": 139670323200,
+            "sizeApproximate": true,
+            "gameCodes": { "eu": "LP-ACNQA" },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "final-fantasy-vii-revelation-fnac-exclusive-steelbook-edition",
+            "title": "Final Fantasy VII Revelation – Fnac Exclusive Steelbook Edition",
+            "releaseDate": "08/04/2027",
+            "developers": ["Square Enix Creative Business Unit I"],
+            "publishers": ["Square Enix"],
+            "size": 139670323200,
+            "sizeApproximate": true,
+            "gameCodes": { "eu": "LP-ACNQA" },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "final-fantasy-vii-revelation-magic-card-edition",
+            "title": "Final Fantasy VII Revelation – Magic Card Edition",
+            "releaseDate": "08/04/2027",
+            "developers": ["Square Enix Creative Business Unit I"],
+            "publishers": ["Square Enix"],
+            "size": 139670323200,
+            "sizeApproximate": true,
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "final-fantasy-x-x-2-hd-remaster",
+            "title": "Final Fantasy X/X-2 HD Remaster",
+            "releaseDate": "23/07/2026",
+            "developers": ["Square Enix 1st Production Department", "Virtuos"],
+            "publishers": ["Square Enix"],
+            "size": 29432479744,
+            "gameCodes": { "jp": "LP-ABPVA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/FINAL-FANTASY-X-X-2-HD-Remaster-3117022.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "final-fantasy-xiv-online",
+            "title": "Final Fantasy XIV Online",
+            "releaseDate": "04/08/2026",
+            "developers": [],
+            "publishers": ["Square Enix"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/FINAL-FANTASY-XIV-Online-3144810.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "fire-emblem-fortunes-weave",
+            "title": "Fire Emblem: Fortune's Weave",
+            "releaseDate": "17/09/2026",
+            "developers": ["Intelligent Systems"],
+            "publishers": ["Nintendo"],
+            "size": 29477568512,
+            "gameCodes": { "jp": "LB-AACSA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Fire-Emblem-Fortune-s-Weave-2915498.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "fire-emblem-fortunes-weave-collectors-edition",
+            "title": "Fire Emblem: Fortune's Weave – Collector's Edition",
+            "releaseDate": "17/09/2026",
+            "developers": ["Intelligent Systems"],
+            "publishers": ["Nintendo"],
+            "size": 29477568512,
+            "localizedTitles": {
+                "fr": "Fire Emblem: Fortune's Weave – Collection Dagdanienne"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "fitness-boxing-3-your-personal-trainer-nintendo-switch-2-edition",
+            "title": "Fitness Boxing 3: Your Personal Trainer – Nintendo Switch 2 Edition",
+            "releaseDate": "16/07/2026",
+            "developers": ["Imagineer"],
+            "publishers": ["Nintendo"],
+            "size": 10736369664,
+            "gameCodes": { "jp": "LN-BDWKA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Fitness-Boxing-3-Your-Personal-Trainer-Nintendo-Switch-2-Edition-3106427.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "forever-ago",
+            "title": "Forever Ago",
+            "releaseDate": "08/10/2026",
+            "developers": [],
+            "publishers": ["Annapurna Interactive"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Forever-Ago-3213328.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "fortnite",
+            "title": "Fortnite",
+            "releaseDate": "05/06/2025",
+            "developers": ["Epic Games"],
+            "publishers": ["Epic Games"],
+            "size": 49344937984,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Fortnite-2805623.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "fortnite-darkfire-and-ice-bundle",
+            "title": "Fortnite – Darkfire & Ice Bundle",
+            "releaseDate": "05/12/2025",
+            "developers": ["Epic Games"],
+            "publishers": ["Epic Games"],
+            "size": 49344937984,
+            "localizedTitles": {
+                "fr": "Fortnite – Pack Feu et Glace Obscurs"
+            },
+            "gameTypes": ["codeInABox"]
+        },
+        {
+            "id": "fountains-nintendo-switch-2-edition",
+            "title": "Fountains – Nintendo Switch 2 Edition",
+            "releaseDate": "24/09/2026",
+            "developers": ["Crunching Koalas"],
+            "publishers": ["Crunching Koalas"],
+            "size": 463470592,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/FOUNTAINS-Nintendo-Switch-2-Edition-3209140.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "frog-sqwad",
+            "title": "Frog Sqwad",
+            "releaseDate": "28/10/2026",
+            "developers": [],
+            "publishers": ["Panic Stations"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Frog-Sqwad-3215944.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "fruit-mountain-party-nintendo-switch-2-edition",
+            "title": "Fruit Mountain Party – Nintendo Switch 2 Edition",
+            "releaseDate": "02/04/2026",
+            "developers": ["BeXide"],
+            "publishers": ["BeXide"],
+            "size": 879755264,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Fruit-Mountain-Party-Nintendo-Switch-2-Edition-3064716.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "full-metal-schoolgirl",
+            "title": "Full Metal Schoolgirl",
+            "releaseDate": "23/10/2025",
+            "retailReleaseDate": "2027",
+            "developers": ["Yuke's"],
+            "publishers": ["D3 Publisher", "Limited Run Games"],
+            "size": 5134876672,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/FULL-METAL-SCHOOLGIRL-2912398.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "funguys-swarm",
+            "title": "Funguys Swarm",
+            "releaseDate": "25/08/2026",
+            "developers": ["Stairway Games"],
+            "publishers": ["Stairway Games"],
+            "size": 2254857830,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Funguys-Swarm-3172074.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "fz-formation-z",
+            "title": "FZ: Formation Z",
+            "releaseDate": "21/05/2026",
+            "developers": ["Granzella"],
+            "publishers": ["Clear River Games"],
+            "size": 6742343680,
+            "gameCodes": { "jp": "LB-AA3NA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/FZ-Formation-Z-3096638.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "fz-formation-z-deluxe-edition",
+            "title": "FZ: Formation Z – Deluxe Edition",
+            "releaseDate": "09/06/2026",
+            "developers": ["Granzella"],
+            "publishers": ["Clear River Games"],
+            "size": 6742343680,
+            "gameTypes": ["physical"]
+        }
+    ]
+}

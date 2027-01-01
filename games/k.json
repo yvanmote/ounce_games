@@ -1,0 +1,233 @@
+{
+    "games": [
+        {
+            "id": "kena-bridge-of-spirits",
+            "title": "Kena: Bridge of Spirits",
+            "releaseDate": "26/03/2026",
+            "developers": ["Ember Lab"],
+            "publishers": ["Ember Lab"],
+            "size": 14280766259,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Kena-Bridge-of-Spirits-3054992.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "kernel-hearts",
+            "title": "Kernel Hearts",
+            "releaseDate": "17/09/2026",
+            "developers": [],
+            "publishers": ["Whitethorn Games"],
+            "size": 17824114278,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Kernel-Hearts-3201566.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "kingdom-come-deliverance-ii-royal-edition",
+            "title": "Kingdom Come: Deliverance II Royal Edition",
+            "releaseDate": "2027",
+            "developers": ["Warhorse Studios"],
+            "publishers": ["Deep Silver"],
+            "size": null,
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "kingdom-hearts-collection-i-iii",
+            "title": "Kingdom Hearts Collection [I–III]",
+            "releaseDate": "08/10/2026",
+            "developers": ["Square Enix"],
+            "publishers": ["Square Enix"],
+            "size": 135893142733,
+            "sizeApproximate": true,
+            "gameCodes": { "eu": "LP-ACE3A" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/KINGDOM-HEARTS-Collection-I-III--3111530.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "kingdom-hearts-hd-1-5-plus-2-5-remix",
+            "title": "Kingdom Hearts HD 1.5 + 2.5 Remix",
+            "releaseDate": "08/10/2026",
+            "developers": ["Square Enix"],
+            "publishers": ["Square Enix"],
+            "size": 57766051840,
+            "gameCodes": { "jp": "LP-AAQNA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/KINGDOM-HEARTS-HD-1-5-2-5-ReMIX-3109725.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "kingdom-hearts-hd-2-8-final-chapter-prologue",
+            "title": "Kingdom Hearts HD 2.8 Final Chapter Prologue",
+            "releaseDate": "08/10/2026",
+            "developers": ["Square Enix"],
+            "publishers": ["Square Enix"],
+            "size": 29593960448,
+            "gameCodes": { "jp": "LP-AAQQA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/KINGDOM-HEARTS-HD-2-8-Final-Chapter-Prologue-3111357.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "kingdom-hearts-iii",
+            "title": "Kingdom Hearts III",
+            "releaseDate": "08/10/2026",
+            "developers": ["Square Enix"],
+            "publishers": ["Square Enix"],
+            "size": 48533130445,
+            "sizeApproximate": true,
+            "gameCodes": { "jp": "LP-AAS3A" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/KINGDOM-HEARTS-III-Re-Mind-DLC--3111446.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "kingdom-hearts-iv",
+            "title": "Kingdom Hearts IV",
+            "releaseDate": "2027",
+            "developers": [],
+            "publishers": ["Square Enix"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/KINGDOM-HEARTS-IV-3112504.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "kingdoms-return-time-eating-fruit-and-the-ancient-monster-nintendo-switch-2-edition",
+            "title": "Kingdom's Return: Time-Eating Fruit and the Ancient Monster – Nintendo Switch 2 Edition",
+            "releaseDate": "23/04/2026",
+            "developers": ["Inti Creates"],
+            "publishers": ["Inti Creates"],
+            "size": 741343232,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Kingdom-s-Return-Time-Eating-Fruit-and-the-Ancient-Monster-Nintendo-Switch-2-Edition-3079948.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "kinki-spiritual-affairs-bureau",
+            "title": "Kinki Spiritual Affairs Bureau",
+            "releaseDate": "29/07/2026",
+            "developers": [],
+            "publishers": ["Amata"],
+            "size": 5690831667,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Kinki-Spiritual-Affairs-Bureau-3150294.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "kirby-air-riders",
+            "title": "Kirby Air Riders",
+            "releaseDate": "20/11/2025",
+            "developers": ["Bandai Namco Studios", "Sora Ltd."],
+            "publishers": ["Nintendo"],
+            "size": 23497539584,
+            "gameCodes": { "eu": "LB-AAABA", "jp": "LB-AAABA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Kirby-Air-Riders-2785805.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "kirby-and-the-forgotten-land-nintendo-switch-2-edition-plus-star-crossed-world",
+            "title": "Kirby and the Forgotten Land – Nintendo Switch 2 Edition + Star-Crossed World",
+            "releaseDate": "28/08/2025",
+            "developers": ["HAL Laboratory"],
+            "publishers": ["Nintendo"],
+            "size": 17907580928,
+            "localizedTitles": {
+                "fr": "Kirby et le monde oublié – Nintendo Switch 2 Edition + Le pays des étoiles filantes"
+            },
+            "gameCodes": { "jp": "LN-ARZGA" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/Kirby-et-le-monde-oublie-Nintendo-Switch-2-Edition-Le-pays-des-etoiles-filantes-2787773.html"
+            },
+            "gameTypes": ["physical"]
+        },
+        {
+            "id": "kirby-and-the-world-beyond",
+            "title": "Kirby and the World Beyond",
+            "releaseDate": "04/03/2027",
+            "developers": ["HAL Laboratory"],
+            "publishers": ["Nintendo"],
+            "size": null,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Kirby-and-the-World-Beyond-3188542.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "kitaria-fables-2",
+            "title": "Kitaria Fables 2",
+            "releaseDate": "22/04/2027",
+            "developers": [],
+            "publishers": ["PQube"],
+            "size": null,
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "kokutoto",
+            "title": "Kokutoto",
+            "releaseDate": "25/06/2026",
+            "developers": [],
+            "publishers": ["Tenda Games"],
+            "size": 524288000,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/KOKUTOTO-3123835.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "kuloniku-bowl-up",
+            "title": "KuloNiku: Bowl Up!",
+            "releaseDate": "25/11/2026",
+            "developers": [],
+            "publishers": ["Raw Fury"],
+            "size": 1503238554,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/KuloNiku-Bowl-Up--3244043.html"
+            },
+            "gameTypes": ["digital"]
+        },
+        {
+            "id": "kunitsu-gami-path-of-the-goddess",
+            "title": "Kunitsu-Gami: Path of the Goddess",
+            "releaseDate": "05/06/2025",
+            "developers": ["Capcom"],
+            "publishers": ["Capcom"],
+            "size": 10945036288,
+            "gameCodes": { "jp": "LP-AAG8A" },
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Jeux-Nintendo-Switch-2/Kunitsu-Gami-Path-of-the-Goddess-2807503.html"
+            },
+            "gameTypes": ["gameKeyCard"]
+        },
+        {
+            "id": "kuukiyomi-4-consider-it-nintendo-switch-2-edition",
+            "title": "Kuukiyomi 4: Consider It – Nintendo Switch 2 Edition",
+            "releaseDate": "19/09/2025",
+            "developers": [],
+            "publishers": ["G-Mode"],
+            "size": 713031680,
+            "sizeApproximate": true,
+            "links": {
+                "fr": "https://www.nintendo.com/fr-fr/Jeux/Nintendo-Switch-2-Edition/KUUKIYOMI-4-Consider-It-Nintendo-Switch-2-Edition-2931193.html"
+            },
+            "gameTypes": ["digital"]
+        }
+    ]
+}
